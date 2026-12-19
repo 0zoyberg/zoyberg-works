@@ -134,3 +134,26 @@ Final render 17:01: both files 28.80 s, 864 frames, H.264 yuv420p + AAC 48 kHz; 
 
 ## v2 step 5: mesh limit 80 -> 60 px (19.12, about 17:15-17:22)
 Mykhailo's decision after step 4. `MESH_MIN_FW = 60`: ROCK on stage (62-71 px wide, 6.54-16.56 s) now has the mesh too; dot radius there is the 0.4 px floor. Looked at his face at 4x in both formats before the render: separate dots, denser around the eyes and mouth, PASS. The mesh follows the tracked face, not the speaker, so it stays on ROCK also while SMITH shouts off camera (13.8-16.6 s, no brackets there). Nothing else changed. Final render 17:20: both files 28.80 s, 864 frames, mix -16.8 LUFS, LRA 5.1, peak -1.4 dBFS.
+
+# v3: hook re-cut (19.12, about 17:35-18:25)
+New brief from Mykhailo (hook, panel follows the speaker, readable gaze lines, emphasis on SMITH's line, loop). New script `build_video_v3.py` (copy of v2 with the changes below); `build_video_v2.py` and `out/lipread_v2*.mp4` are not touched. Same data, no re-tracking. Outputs: `out/lipread_v3.mp4`, `out/lipread_v3_9x16.mp4`, 6 stills `out/v3_still_*.png`, numbers in `data/v3_loudness.json`.
+
+## What changed
+1. Hook. The video opens on SMITH's "Yes." (source 19.22-19.94 s, 22 frames): open mouth, gaze lines and the SMITH tag from frame 0. Cut in the pause after "Wow dude." (ends 18.84) and before "It was" (starts 20.04), so no word is cut. Then one cut back to the walk-up at the camera cut (source 0.46 s). The 0.46 s of ROCK before that cut is dropped (it would be a second cut 0.5 s after the first one).
+2. Panel follows the voice again (`KEEP_PANEL_ON` empty): ROCK off camera at 17.86-18.84, 20.04-21.88, 26.88-28.42 s -> tag ROCK, his last tracked close-up at 40 %, his words in ACTIVE WORD; brackets and eye inset leave SMITH, the mesh and gaze lines stay (they follow tracked faces). ROCK is not in the picture in those seconds, so nothing can be tracked on him. This reverses the 16:50 decision "keep the panel on Smith"; v2 keeps that one.
+3. Gaze. Colour unchanged (#FFB020). In SMITH's close-up gaze.json says "looking_at ROCK" in 598 of 603 frames, but ROCK is never in that shot. So where the two lines leave the picture there is now a small picture of ROCK (his last tracked close-up, amber border) and a label "GAZE -> ROCK" under it; the lines end on the picture. End point = measured gaze, 1 s moving average (51 frames; with 0.5 s the picture slid 3.5 px per frame, now 2.0). The arrow is drawn, Helvetica has no arrow glyph. Shown only where the person is tracked, the data names the other person and that person is out of frame (runs of 15 frames or more).
+4. SMITH's long line (both times, 13.82-16.72 off camera and 22.08-26.88 on camera): each ACTIVE WORD starts 28 % larger and settles in 0.30 s. Gaze lines are on SMITH in all frames of the close-up.
+5. Length 28.87 s (866 frames): hook 0.73 s + source 0.46-28.56 s. No black frames (blackdetect: 0 in both files). Cuts added by me: one, hook -> walk-up.
+6. Last frame = source 28.56 s, SMITH's close-up with gaze lines; the 0.18 s stage shot after it is dropped. First and last frame are the same shot.
+
+## Checks
+- Preview of the whole cut, frames looked at in both formats: first frame, "Yes.", first frame after the cut, slap, ROCK on stage, SMITH off camera, ROCK off camera, word pop, close-up, last frame. Found and fixed before the final render: arrow glyph missing (box), enlarged word too close to its label, target picture sliding.
+- Final 18:16: 1920x1080 and 1080x1920, 30 fps, H.264 yuv420p + AAC 48 kHz, 866 frames, 28.867 s. PASS.
+- Sound vs source at four places (hook "Yes.", slap, SMITH's line, last line): lag 0.0 ms, corr 1.000 / 0.976 / 0.959 / 0.980. PASS.
+- Loudness (ebur128): voice -16.0 LUFS (LRA 6.2, TP -1.5), music -24.0 before ducking, -27.5 as mixed, mix -16.9 LUFS (LRA 5.4, peak -1.5 dBFS) in both files. Not listened to, measured only.
+
+## Where it differs from the brief, and why
+- "Do not add music": nothing was added. The CC0 track that v2 already has is kept at the same levels, laid over the new cut. `--no-music` renders voices only.
+- "Tracking follows whoever is speaking": true for the tag, close-up and ACTIVE WORD. Brackets cannot follow ROCK while he is off camera.
+- "Make sure the target is visible in frame": done with a picture of the target, because the two men are never in SMITH's close-up together.
+- 0.46 s at the start and 0.24 s at the end of the source are not in the cut.

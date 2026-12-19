@@ -1,0 +1,70 @@
+{
+ "timeline": [
+  [
+   19.22,
+   22
+  ],
+  [
+   0.46,
+   844
+  ]
+ ],
+ "duration_s": 28.867,
+ "speech_regions_s": [
+  [
+   0.09,
+   0.73
+  ],
+  [
+   4.22,
+   5.82
+  ],
+  [
+   6.76,
+   7.5
+  ],
+  [
+   9.22,
+   11.98
+  ],
+  [
+   13.94,
+   17.14
+  ],
+  [
+   17.98,
+   19.26
+  ],
+  [
+   19.58,
+   28.84
+  ]
+ ],
+ "voice_before": {
+  "I_LUFS": -18.3,
+  "LRA_LU": 6.2,
+  "true_peak_dBFS": -3.4
+ },
+ "voice_gain_dB": 2.3,
+ "voice": {
+  "I_LUFS": -16.0,
+  "LRA_LU": 6.2,
+  "true_peak_dBFS": -1.5
+ },
+ "music_level_before_ducking": {
+  "I_LUFS": -24.0,
+  "LRA_LU": 4.2,
+  "true_peak_dBFS": -9.1
+ },
+ "music_in_mix": {
+  "I_LUFS": -27.5,
+  "LRA_LU": 7.1,
+  "true_peak_dBFS": -10.9
+ },
+ "music": "src/music_vaporware_cc0_32s.flac",
+ "mix": {
+  "I_LUFS": -16.9,
+  "LRA_LU": 5.4,
+  "true_peak_dBFS": -1.5
+ }
+}
