@@ -121,3 +121,13 @@ Brief: `2026-12-19-lipread-oscars-v2-prompt.md`. New script `build_video_v2.py`;
 - "Graphs flat" without a lock: the MOUTH CONTOUR graph is flat. The AUDIO waveform keeps running, because the audio is real also when no face is tracked (slap, off-camera shout).
 - Three speaker-off-camera stretches inside SMITH's close-up (ROCK talks, 17.8-19.2, 20.1-22.0, 27.1-28.6 s): the brackets, mesh and inset leave SMITH and the panel shows ROCK's last close-up dimmed, as the brief defines "current speaker". SMITH's gaze lines stay.
 - `truth.json` itself is unchanged; two display times differ from it ("Oh" 4.00 -> 4.10 s, off-camera "Keep" 14.00 -> 13.82 s).
+
+## v2 step 4: changes after Mykhailo's review (19.12, about 16:50-17:05)
+Same data, no re-tracking, sound untouched. Preview of the whole clip, 4 frames looked at before the final render (Rock on stage 10.2 s, Smith close-up 23.4 s, Rock off camera 20.5 s, 9x16 bottom 20.5 / 25.7 / 28.0 s), plus a zoom on the typing and on the small-face mesh. PASS.
+1. Panel stays on SMITH while ROCK speaks off camera (`KEEP_PANEL_ON`). Rule per utterance: the speaker is not tracked at all during the line and the other person is tracked for at least 90 % of it. Three lines: 17.86-18.84, 20.04-21.88, 26.88-28.42 s. Tag, close-up, brackets, mesh, inset and MOUTH CONTOUR stay on SMITH from the cut at 16.56 s to 28.62 s. This replaces the fourth point of the list above.
+   - ROCK's words in these three lines are in the subtitles (and the transcript) but not in ACTIVE WORD: the panel reads SMITH's lips and these words do not come from them.
+   - The mirror case is unchanged: SMITH shouts off camera over ROCK's stage shot (13.8-16.6 s), panel shows SMITH's last close-up dimmed.
+2. Words type in letter by letter over their first 0.12 s (`TYPE_IN`), in the subtitles, in ACTIVE WORD and in the current transcript line. The subtitle box keeps the full width of its line from the first letter, so the text does not jump sideways.
+3. Face mesh on every tracked face wider than 80 px (`MESH_MIN_FW`), dot radius = close-up radius x face width / 291 px, not below 0.4 px, 25 % white, 0.2 s ramps. New: SMITH walking back to his seat (5.7-9.5 s, 80-131 px) and ROCK in the first 0.46 s (178 px). ROCK on stage is 62-71 px wide, under the 80 px limit: no mesh there.
+4. 9x16: `TRANSCRIPT` block under AUDIO, last 3 spoken lines (one line per utterance, 27 px), earlier ones black, the current one red, profanity masked. To make room the AUDIO graph went from 116 to 96 px high.
+Final render 17:01: both files 28.80 s, 864 frames, H.264 yuv420p + AAC 48 kHz; mix -16.8 LUFS, LRA 5.1, peak -1.4 dBFS (same as step 2). Frames pulled back from both final files: correct.

@@ -66,6 +66,12 @@ DISPLAY_START = {0: ("Oh", 4.10)}
 CONF_J0 = 0.012     # jitter (fraction of face width) at which confidence = 100/e
 GAZE_IN = (0.15, 0.25)   # in-plane gaze magnitude: lines fade in between these
 MANUAL_CENTRE = {1: 975.0}   # shot 1 (walk-up + slap) has no face track: fixed crop centre
+# the panel and the overlays stay on these people while the other one speaks off camera
+# (Mykhailo, 19.12: "keep the panel on Smith")
+KEEP_PANEL_ON = {"SMITH"}
+TYPE_IN = 0.12               # s: a word types in letter by letter over its first 0.12 s
+MESH_MIN_FW = 80.0           # px (source): face mesh on every tracked face wider than this
+MESH_REF_FW = 291.0          # px: Smith's close-up (median); dot radius scales with face width / this
 
 
 # ----------------------------------------------------------------------------- data
@@ -207,7 +213,18 @@ class Data:
         self.switch = []
         for k, u in enumerate(utts):
             lead = 0.25 if k == 0 else min(0.25, max(0.0, (u["start"] - utts[k - 1]["end"]) / 2))
-            self.switch.append((u["start"] - lead, u["speaker"]))
+            # a line spoken off camera over the other person's shot: if that person is listed in
+            # KEEP_PANEL_ON, the panel, tag and overlays stay on the person we can see, and the
+            # words are not shown as ACTIVE WORD (they are not read from the lips on screen)
+            fa, fb = int(u["start"] * SRC_FPS), min(N_SRC - 1, int(u["end"] * SRC_FPS))
+            other = [n for n in NAMES if n != u["speaker"]][0]
+            u["panel"] = u["speaker"]
+            if (other in KEEP_PANEL_ON and not self.P[u["speaker"]]["valid"][fa:fb + 1].any()
+                    and self.P[other]["valid"][fa:fb + 1].mean() >= 0.9):
+                u["panel"] = other
+            for i in u["idx"]:
+                words[i]["off_panel"] = u["panel"] != u["speaker"]
+            self.switch.append((u["start"] - lead, u["panel"]))
         self.spk = []
         for f in range(N_SRC):
             t = f / SRC_FPS
@@ -271,6 +288,31 @@ class Data:
                 a, cur = 0.0, None
             self.alpha[f], self.subj[f] = a, cur
             pa, ps = a, cur
+        # face mesh: every tracked face wider than MESH_MIN_FW, 0.2 s ramps, hard at cuts
+        self.mesh_a = {}
+        for n in NAMES:
+            ok = steady[n] & (self.P[n]["fw"] > MESH_MIN_FW)
+            ma = np.zeros(N_SRC)
+            f = 0
+            while f < N_SRC:
+                if not ok[f]:
+                    f += 1
+                    continue
+                g = f
+                while g < N_SRC and ok[g]:
+                    g += 1
+                if g - f >= 15:
+                    hard_in = f == 0 or self.shot[f] != self.shot[f - 1]
+                    hard_out = g == N_SRC or self.shot[g] != self.shot[g - 1]
+                    for h in range(f, g):
+                        v = 1.0
+                        if not hard_in:
+                            v = min(v, (h - f + 1) * step)
+                        if not hard_out:
+                            v = min(v, (g - h) * step)
+                        ma[h] = v
+                f = g
+            self.mesh_a[n] = ma
         # mouth-open signal of whoever is the speaker, 0 where that face is not tracked
         self.mouth_sig = np.array([self.P[self.spk[f]]["mouth"][f] if self.P[self.spk[f]]["valid"][f] else 0.0
                                    for f in range(N_SRC)])
@@ -334,6 +376,14 @@ class Data:
                         act = j
                 return k, act
         return None, None
+
+    def typed(self, i, t):
+        """How many characters of word i are on screen at time t (types in over TYPE_IN)."""
+        w = self.words[i]
+        if t < w["start"]:
+            return 0
+        n = len(w["txt"])
+        return min(n, int((t - w["start"]) / TYPE_IN * n) + 1)
 
     def word_at(self, t):
         for i, w in enumerate(self.words):
@@ -550,6 +600,7 @@ class Layout:
             self.inset = dict(w=240, h=104, x=32, bottom=44)
             self.line = 2
             self.mesh_r = 1.3
+            self.trans = None
         else:
             self.W, self.H = 1080, 1920
             self.clip = (0, 0, 1080, 960)
@@ -559,7 +610,7 @@ class Layout:
             self.title = (x, 998, 36)
             self.tag = dict(h=42, size=22, gap=18, pad=15)
             self.conf = dict(xr=xr, y=998, vsize=36, lsize=20)
-            self.div = [(x, xr, 1068), (538, xr, 1312), (x, xr, 1532)]
+            self.div = [(x, xr, 1068), (538, xr, 1312), (x, xr, 1532), (x, xr, 1720)]
             self.face = (x, 1096, 450, 400)
             self.lsize = 21
             self.lab_mouth = (538, 1096)
@@ -568,11 +619,12 @@ class Layout:
             self.word = dict(x=538, y=1372, size=104, maxw=494)
             self.bar = (538, 1492, 80, 7)
             self.lab_audio = (x, 1558)
-            self.g_audio = (x, 1606, 984, 116)
+            self.g_audio = (x, 1600, 984, 96)
             self.sub = dict(size=48, bottom=36, padx=26, pady=16, r=13)
             self.inset = dict(w=300, h=130, x=32, bottom=None)   # sits above the subtitle row
             self.line = 3
             self.mesh_r = 1.5
+            self.trans = dict(label=(x, 1742), x=x, y=1780, lh=37, size=27, n=3, maxw=984)
         self.scale = self.clip[3] / SRC_H
         self.cw_src = int(round(self.clip[2] / self.scale))
         self.base = self._base()
@@ -588,6 +640,8 @@ class Layout:
         put_text(c, *self.lab_mouth, "MOUTH CONTOUR", self.lsize, GREY, spacing=sp)
         put_text(c, *self.lab_word, "ACTIVE WORD", self.lsize, GREY, spacing=sp)
         put_text(c, *self.lab_audio, "AUDIO", self.lsize, GREY, spacing=sp)
+        if self.trans:
+            put_text(c, *self.trans["label"], "TRANSCRIPT", self.lsize, GREY, spacing=sp)
         vw = text_mask("00.0 %", self.conf["vsize"]).shape[1]
         self.conf_label_xr = self.conf["xr"] - vw - int(10 * self.u)
         put_text(c, self.conf_label_xr, self.conf["y"] + (self.conf["vsize"] - self.conf["lsize"]) * 0.62,
@@ -629,8 +683,8 @@ class Renderer:
                 if d["cx"][f] - half >= 0 and d["cx"][f] + half <= SRC_W:   # whole close-up inside the frame
                     self.last_face[n] = self.face_patch(frame, n, f)[0]
 
-    def subtitle(self, k, act):
-        key = (k, act)
+    def subtitle(self, k, act, vis):
+        key = (k, act, vis)
         if key not in self._sub_cache:
             S = self.L.sub
             words = [self.D.words[i]["txt"] for i in self.D.lines[k]["idx"]]
@@ -644,8 +698,11 @@ class Renderer:
             a = (rrect_mask(bw, bh, S["r"]).astype(np.float32) * 0.94).astype(np.uint8)
             x = float(S["padx"])
             for j, w in enumerate(words):
-                put_text(rgb, x, S["pady"] - int(0.06 * S["size"]), w, S["size"], SUB_HI if j == act else WHITE)
+                if vis[j]:
+                    put_text(rgb, x, S["pady"] - int(0.06 * S["size"]), w[:vis[j]], S["size"], SUB_HI if j == act else WHITE)
                 x += widths[j] + space
+            if len(self._sub_cache) > 600:
+                self._sub_cache.clear()
             self._sub_cache[key] = (rgb, a)
         return self._sub_cache[key]
 
@@ -664,13 +721,17 @@ class Renderer:
         def to(p):
             return ((p[0] - x0) * s, p[1] * s)
 
-        # ---- 3. face mesh (dots, white 25 %) on the speaker during close-ups
-        if subj and a > 0 and D.P[subj]["fw"][f] > 200:
+        # ---- 3. face mesh (dots, white 25 %) on every tracked face wider than MESH_MIN_FW
+        for n in NAMES:
+            ma = float(D.mesh_a[n][f])
+            if ma <= 0:
+                continue
+            r = max(0.4, L.mesh_r * D.P[n]["fw"][f] / MESH_REF_FW)
             m = np.zeros((ch_, cw_), np.uint8)
-            for p in D.P[subj]["lm"][f][:468]:
+            for p in D.P[n]["lm"][f][:468]:
                 q = to(p)
-                cv2.circle(m, (fx(q[0]), fx(q[1])), fx(L.mesh_r), 255, -1, cv2.LINE_AA, 4)
-            blend_full(clip, m, WHITE, 0.25 * a)
+                cv2.circle(m, (fx(q[0]), fx(q[1])), fx(r), 255, -1, cv2.LINE_AA, 4)
+            blend_full(clip, m, WHITE, 0.25 * ma)
 
         # ---- 2. gaze lines from both pupils to one target
         for n in NAMES:
@@ -712,8 +773,9 @@ class Renderer:
         k, act = D.line_at(t)
         S = L.sub
         sub_h = font(S["size"]).getmetrics()[0] + font(S["size"]).getmetrics()[1] + 2 * S["pady"] - int(0.12 * S["size"])
-        if k is not None:
-            rgb, am = self.subtitle(k, act)
+        vis = tuple(D.typed(i, t) for i in D.lines[k]["idx"]) if k is not None else ()
+        if any(vis):
+            rgb, am = self.subtitle(k, act, vis)
             bh, bw = am.shape
             bx, by = (cw_ - bw) // 2, ch_ - S["bottom"] - bh
             roi = clip[by:by + bh, bx:bx + bw].astype(np.float32)
@@ -817,16 +879,35 @@ class Renderer:
         Wd = L.word
         wi = D.word_at(t)
         bx, by, bw_, bh_ = L.bar
-        if wi is not None:
+        if wi is not None and not D.words[wi]["off_panel"]:
             txt = D.words[wi]["big"]
             size = Wd["size"]
             wpx = text_mask(txt, size).shape[1]
             if wpx > Wd["maxw"]:
                 size = int(size * Wd["maxw"] / wpx)
-            put_text(canvas, Wd["x"] - int(0.04 * size), Wd["y"] + (Wd["size"] - size) * 0.8, txt, size, ACCENT)
+            nt = min(len(txt), int(max(0.0, t - D.words[wi]["start"]) / TYPE_IN * len(txt)) + 1)
+            put_text(canvas, Wd["x"] - int(0.04 * size), Wd["y"] + (Wd["size"] - size) * 0.8, txt[:nt], size, ACCENT)
             canvas[by:by + bh_, bx:bx + bw_] = ACCENT
         else:
             canvas[by:by + bh_, bx:bx + bw_] = DIVIDER
+
+        # transcript (9x16): lines already spoken in black, the current one in red
+        if L.trans:
+            Tr = L.trans
+            started = [u for u in D.utts if t >= u["start"]]
+            for row, u in enumerate(started[-Tr["n"]:]):
+                full = " ".join(D.words[i]["txt"] for i in u["idx"])
+                size = Tr["size"]
+                wpx = text_mask(full, size).shape[1]
+                if wpx > Tr["maxw"]:
+                    size = int(size * Tr["maxw"] / wpx)
+                cur = u is started[-1] and t < u["end"] + 0.35
+                if cur:
+                    txt = " ".join(D.words[i]["txt"][:D.typed(i, t)] for i in u["idx"] if D.typed(i, t))
+                else:
+                    txt = full
+                if txt:
+                    put_text(canvas, Tr["x"], Tr["y"] + row * Tr["lh"], txt, size, ACCENT if cur else INK)
         return canvas
 
 
