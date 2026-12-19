@@ -67,3 +67,57 @@ Local time: America/Toronto, 2026-12-19.
 - SMITH and ROCK share a frame for about 3 s only. Gaze "looking at" while the other is off screen is an estimate (ray toward the other person's last seen position / the stage-seat axis), marked `mode` in `gaze.json` and "OFF-SCREEN" on screen.
 - The replay covers 17.3-28.5 s of the segment (Smith's on-camera lines), not the first shout, which happens off camera and cannot be lip-read.
 - The blind reader was a separate fresh session, not an Agent-tool subagent (those are not blind in this app, see step 3).
+
+# v2: clean re-edit (19.12, 14:42-15:05)
+
+Brief: `2026-12-19-lipread-oscars-v2-prompt.md`. New script `build_video_v2.py`; `build_video.py`, `out/lipread.mp4`, tracking, clip and blind reading untouched. Reused as they are: `src/segment.mp4`, `data/track.json`, `data/gaze.json`, `data/truth.json`. Not pushed.
+
+## v2 step 1: script, music, previews
+- 14:42 Read the 4 references. Layout taken from `ref_ui_lipread_superior.jpg` / `ref_ui_bubo_duel.jpg`: clip left, off-white panel right (title + red tag + confidence, face close-up with red lip contour, black mouth graph with red playhead, big red word, black waveform), subtitle = small black rounded box, white bold text, current word orange-red. Mesh = faint white dots (`ref_ui_facemesh_superior.jpg`), gaze = thin amber line from the eye (`ref_ui_gaze_mohsin.jpg`).
+- 14:44 Pupil check before any render: pupil = mean of iris landmarks 468-472 and 473-477 from `track.json`. Drew both points on 5 frames (f10 ROCK, f300 SMITH, f600 ROCK, f900 SMITH, f1250 SMITH) and looked: every point sits on the iris, also on the 65 px face. Repeatable with `--pupil-check`.
+- 14:47 Music. Pixabay answers 403 to a plain download (needs a browser session), so not used. OpenGameArt, CC0 filter, direct file links, no account: took "Vaporware" by The Cynic Project (CC0 1.0, uploaded 2019). Checked the first 40 s instead of trusting the tags: spectrogram is harmonic only, energy above 5 kHz is 0.3 % of the total, the only sharp onsets are the chord changes every 3.3 s. So pads + piano, no drums, no vocals. Used 1.0-29.8 s of the track, metadata removed, `src/music_vaporware_cc0_32s.flac`. Details in `music_credit.txt`. The second candidate ("First Light Particles", CC0, 2025) was dropped: newer upload, author less traceable.
+- 14:52 `build_video_v2.py`. One pass over the source renders both formats from the same decoded frame; text with Pillow (Helvetica Bold), lines with OpenCV sub-pixel AA, frames piped to libx264. 864 output frames = every source frame at t = i/30 (50 fps source).
+- How each item is done:
+  - Clip: the left 62 % is 1190x1080, so the 16:9 source is cropped to that window, not squeezed. The window follows the people (midpoint of SMITH and ROCK when both fit, else the speaker), fixed per shot when they hardly move, slow pan (1.2 s smoothing, twice) in the wide shot where SMITH walks off. Walk-up and slap have no face track: fixed window, centre x = 975, checked on 8 frames that both men stay inside.
+  - Brackets: 2 px white, around the speaker's face box (box averaged over 9 source frames = about 5 output frames), 0.2 s fade when the lock comes or goes inside a shot, no fade over a cut.
+  - Gaze: one amber line from each pupil to one common point, small dot on each pupil and on the end point, soft glow, no arrow, no label. End point = the other person's eye midpoint only when `gaze.json` says this person really looks at the other face in the frame; otherwise the point where the gaze ray leaves the visible picture. Direction = `track.json` gaze, averaged over 0.3 s.
+  - Mesh: 468 white dots at 25 %, speaker only, face wider than 200 px (so only SMITH's close-up).
+  - Eye inset: lower-left, thin white border, no label, speaker's eyes, same fade as the brackets. In 9x16 it sits just above the subtitle row because both do not fit side by side.
+  - Subtitles: words and times from `truth.json`, `f***ing` and `s***` masked, lines of at most 26 characters (12 lines), current word highlighted from its start time.
+  - Panel: tag = who is speaking now (from `truth.json`); face close-up 2.2 x face width with the outer-lip contour; MOUTH CONTOUR = `mouth_open` from `track.json` of the speaker, 6 s window, playhead at 20 %; ACTIVE WORD from `truth.json`; AUDIO = peak envelope of the real audio, same window and playhead.
+  - CONFIDENCE is measured, not invented: jitter = mean over the 40 lip landmarks of |p(t) - (p(t-1)+p(t+1))/2| after removing the common shift, divided by face width; confidence = 100 * exp(-jitter / 0.012), averaged over 0.3 s, shown 10 times a second. The constant 0.012 only sets the scale. Result: ROCK 81-93 % (5th-95th percentile), SMITH 74-97 %, lowest while SMITH shouts with the jaw moving fast. No lock = `00.0 %` in grey.
+  - No lock on the speaker: clip plays clean (brackets, mesh, inset off), panel shows that speaker's last valid close-up at 40 %, mouth graph flat.
+- 14:55 Preview pass 1 (17-27 s, both formats), looked at 6 frames of each. Gaze lines start on the pupils. Found: big word showed `G.I` without the last dot; 9x16 labels too small for a phone (16 px). Fixed: `G.I.` keeps its dots; 9x16 title 36 px, labels 21 px, tag 22 px.
+- 14:56 Preview pass 2 (0-17 s), 9 frames. Found three things. (1) At 5.74-5.92 s the panel showed SMITH's face under the ROCK tag: the ROCK track has 9 frames (287-295) right after the cut where SMITH walks in front of him. Fix for display only: a lock shorter than 0.3 s is ignored (`track.json` not changed). (2) SMITH's "last valid" close-up was a fragment at the frame edge (he is leaving the frame); now a close-up is kept only if the whole crop is inside the frame. (3) "Oh wow," came up 0.1 s before the slap lands: Whisper starts "Oh" (prob 0.13) at 4.00 s, on the slap sound itself (audio peak at 4.02 s); the voice starts at 4.10 s in the envelope. Display start of that one word moved to 4.10 s.
+- 14:57 Preview pass 3 (3.5-15.5 s), 4 frames of 16x9 and 3 of 9x16: all three fixed, nothing overlaps, slap frame is clean.
+- Also display-only: the off-camera "Keep" has zero length in `truth.json` (14.00-14.00); the shout starts at 13.82 s in the envelope, used for the highlight and for the voice cut.
+- 14:58 Commit `6cceb0e`.
+
+## v2 step 2: final render, sound, checks
+- 14:59 `--final`: 45 s for both files and 4 stills.
+- Sound, built in numpy, no synthetic sounds at all:
+  - Voice = the clip's own audio track from `src/segment.mp4` (44.1 kHz stereo). `src/segment_audio.wav` is the 16 kHz mono copy made for Whisper: same sound (correlation 1.000, offset 0 ms), but half the bandwidth, so the full track is used for quality.
+  - 6 voice regions = utterances from `truth.json` +- 0.15 s, 0.05 s raised-cosine fades: 3.95-5.55, 6.49-7.23, 8.95-11.71, 13.67-16.87, 17.71-18.99, 19.31-28.57 s. Outside them the original audio is 14 dB lower (room stays). The slap (4.02 s) falls inside the first region, so it is at full level.
+  - Speech normalised: -18.4 -> -16.0 LUFS (+2.4 dB), look-ahead limiter at -1.5 dBFS.
+  - Music -24.0 LUFS before ducking, 6 dB lower under the voice regions (0.25 s ramps), 1 s fade-in, 1.5 s fade-out.
+- Loudness, ffmpeg `ebur128` (also in `data/v2_loudness.json`):
+  | what | integrated | true peak |
+  |---|---|---|
+  | voice stem | -16.0 LUFS (LRA 5.9) | -1.5 dBFS |
+  | music before ducking | -24.0 LUFS | -9.1 dBFS |
+  | music as mixed (ducked, faded) | -27.4 LUFS | -10.9 dBFS |
+  | final mix, measured on both mp4 files | -16.8 LUFS (LRA 5.1) | -1.4 dBFS |
+  The mix reads lower than the voice stem only because music fills the pauses and more quiet blocks pass the meter's gate.
+  By window: SMITH's on-camera line 22.0-27.0 s voice -17.9, music under it -30.1 LUFS; ROCK's line 9.0-11.6 s voice -14.4 LUFS; pause 11.9-13.5 s room -33.9, music -26.0 LUFS.
+- This is a measurement, not a listening test: I cannot hear the file. Worth one listen for taste (music choice, level of the slap).
+- Checked the finished files, not the previews: ffprobe 1920x1080 and 1080x1920, 30 fps, H.264 yuv420p + AAC 48 kHz stereo, 864 frames, 28.80 s each. Voice in the final file against the source: offset 0.0 ms in two windows (corr 0.985 and 0.953), so the subtitles, which use the same time base, are in sync. Frames pulled from both mp4 files at 0.3, 4.0, 10.2, 12.5, 14.5, 16.2, 23.4, 27.5, 28.0 s: correct.
+- Stills (taken from the final render, lossless): `out/v2_still_1_slap.png` (4.00 s), `v2_still_2_smith_close.png` (23.40 s, gaze lines), `v2_still_3_rock_stage.png` (10.20 s), `v2_still_4_panel_word.png` (25.70 s).
+- Preview and stem files in `cache/v2/` and the downloaded originals moved to the Trash.
+
+## v2: where it differs from the brief, and why
+- Voice source is the audio track of `src/segment.mp4`, not `src/segment_audio.wav` (same recording, the wav is 16 kHz mono).
+- The gaze lines end on the other person's eyes only when the data says this person looks at them; two people in one frame is not enough. In this clip that is 0.1 s for SMITH and never visible for ROCK, so in practice every line runs to the edge of the picture.
+- ROCK has almost no gaze lines: on stage he faces the camera, the in-image part of his gaze is under 0.15 (median 0.13) and its direction flips between left and right. Lines are drawn only above 0.15-0.25. SMITH has them in all 791 frames.
+- "Graphs flat" without a lock: the MOUTH CONTOUR graph is flat. The AUDIO waveform keeps running, because the audio is real also when no face is tracked (slap, off-camera shout).
+- Three speaker-off-camera stretches inside SMITH's close-up (ROCK talks, 17.8-19.2, 20.1-22.0, 27.1-28.6 s): the brackets, mesh and inset leave SMITH and the panel shows ROCK's last close-up dimmed, as the brief defines "current speaker". SMITH's gaze lines stay.
+- `truth.json` itself is unchanged; two display times differ from it ("Oh" 4.00 -> 4.10 s, off-camera "Keep" 14.00 -> 13.82 s).
