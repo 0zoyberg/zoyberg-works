@@ -1,0 +1,9 @@
+URL: https://www.youtube.com/watch?v=Z8LtP1GsoeA
+Title: Will Smith slaps Chris Rock at the 2022 Oscars (Uncensored) (1080p HD)
+Channel: SimonTime
+Feed: international (Australia, Channel 7 "LIVE" bug bottom-right), audio not muted
+Resolution: 1920x1080, 50 fps (true 50p, verified with mpdecimate: 300 unique frames in 6 s), H.264 + AAC
+Duration: 153.67 s
+Downloaded: 2026-12-19 with yt-dlp 2026.08.19, format 299+140
+Segment: 80.30 s -> 109.10 s of the source (28.80 s) = src/segment.mp4
+Also checked: https://www.youtube.com/watch?v=myjEoDypUD8 (Guardian News, same feed, 1080p but 25 fps and a "Clip courtesy" caption burnt in) -> rejected
