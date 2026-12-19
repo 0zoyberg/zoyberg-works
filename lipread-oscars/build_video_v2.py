@@ -70,7 +70,7 @@ MANUAL_CENTRE = {1: 975.0}   # shot 1 (walk-up + slap) has no face track: fixed 
 # (Mykhailo, 19.12: "keep the panel on Smith")
 KEEP_PANEL_ON = {"SMITH"}
 TYPE_IN = 0.12               # s: a word types in letter by letter over its first 0.12 s
-MESH_MIN_FW = 80.0           # px (source): face mesh on every tracked face wider than this
+MESH_MIN_FW = 60.0           # px (source): face mesh on every tracked face wider than this
 MESH_REF_FW = 291.0          # px: Smith's close-up (median); dot radius scales with face width / this
 
 
