@@ -68,7 +68,7 @@ Local time: America/Toronto, 2026-12-19.
 - The replay covers 17.3-28.5 s of the segment (Smith's on-camera lines), not the first shout, which happens off camera and cannot be lip-read.
 - The blind reader was a separate fresh session, not an Agent-tool subagent (those are not blind in this app, see step 3).
 
-# v2: clean re-edit (19.12, 14:42-15:05)
+# v2: clean re-edit (19.12, about 14:42-15:00; step times are approximate, file times are the reference)
 
 Brief: `2026-12-19-lipread-oscars-v2-prompt.md`. New script `build_video_v2.py`; `build_video.py`, `out/lipread.mp4`, tracking, clip and blind reading untouched. Reused as they are: `src/segment.mp4`, `data/track.json`, `data/gaze.json`, `data/truth.json`. Not pushed.
 
