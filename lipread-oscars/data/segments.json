@@ -1,0 +1,176 @@
+{
+ "meta": {
+  "fps": 50.0,
+  "sample_step": 2,
+  "sheet_fps": 25.0,
+  "window_frames": 21,
+  "range_threshold": 0.15,
+  "merge_gap_s": 0.5,
+  "min_duration_s": 0.35,
+  "pad_s": 0.12,
+  "note": "person / low_res are for our own bookkeeping; the blind reader only gets the sheet images"
+ },
+ "segments": [
+  {
+   "person": "SMITH",
+   "start_frame": 322,
+   "end_frame": 356,
+   "start": 6.44,
+   "end": 7.14,
+   "low_res": false,
+   "face_w": 86.0,
+   "id": "seg01",
+   "sheet_frames": 18,
+   "sheets": [
+    {
+     "file": "seg01_sheet01.png",
+     "first_frame": 322,
+     "last_frame": 356,
+     "frames": 18,
+     "t_first": 6.44,
+     "t_last": 7.12
+    }
+   ]
+  },
+  {
+   "person": "ROCK",
+   "start_frame": 335,
+   "end_frame": 580,
+   "start": 6.7,
+   "end": 11.62,
+   "low_res": true,
+   "face_w": 65.4,
+   "id": "seg02",
+   "sheet_frames": 123,
+   "sheets": [
+    {
+     "file": "seg02_sheet01.png",
+     "first_frame": 335,
+     "last_frame": 405,
+     "frames": 36,
+     "t_first": 6.7,
+     "t_last": 8.1
+    },
+    {
+     "file": "seg02_sheet02.png",
+     "first_frame": 407,
+     "last_frame": 477,
+     "frames": 36,
+     "t_first": 8.14,
+     "t_last": 9.54
+    },
+    {
+     "file": "seg02_sheet03.png",
+     "first_frame": 479,
+     "last_frame": 549,
+     "frames": 36,
+     "t_first": 9.58,
+     "t_last": 10.98
+    },
+    {
+     "file": "seg02_sheet04.png",
+     "first_frame": 551,
+     "last_frame": 579,
+     "frames": 15,
+     "t_first": 11.02,
+     "t_last": 11.58
+    }
+   ]
+  },
+  {
+   "person": "SMITH",
+   "start_frame": 828,
+   "end_frame": 857,
+   "start": 16.56,
+   "end": 17.16,
+   "low_res": false,
+   "face_w": 287.3,
+   "id": "seg03",
+   "sheet_frames": 15,
+   "sheets": [
+    {
+     "file": "seg03_sheet01.png",
+     "first_frame": 828,
+     "last_frame": 856,
+     "frames": 15,
+     "t_first": 16.56,
+     "t_last": 17.12
+    }
+   ]
+  },
+  {
+   "person": "SMITH",
+   "start_frame": 950,
+   "end_frame": 1009,
+   "start": 19.0,
+   "end": 20.2,
+   "low_res": false,
+   "face_w": 292.4,
+   "id": "seg04",
+   "sheet_frames": 30,
+   "sheets": [
+    {
+     "file": "seg04_sheet01.png",
+     "first_frame": 950,
+     "last_frame": 1008,
+     "frames": 30,
+     "t_first": 19.0,
+     "t_last": 20.16
+    }
+   ]
+  },
+  {
+   "person": "SMITH",
+   "start_frame": 1054,
+   "end_frame": 1359,
+   "start": 21.08,
+   "end": 27.2,
+   "low_res": false,
+   "face_w": 292.6,
+   "id": "seg05",
+   "sheet_frames": 153,
+   "sheets": [
+    {
+     "file": "seg05_sheet01.png",
+     "first_frame": 1054,
+     "last_frame": 1124,
+     "frames": 36,
+     "t_first": 21.08,
+     "t_last": 22.48
+    },
+    {
+     "file": "seg05_sheet02.png",
+     "first_frame": 1126,
+     "last_frame": 1196,
+     "frames": 36,
+     "t_first": 22.52,
+     "t_last": 23.92
+    },
+    {
+     "file": "seg05_sheet03.png",
+     "first_frame": 1198,
+     "last_frame": 1268,
+     "frames": 36,
+     "t_first": 23.96,
+     "t_last": 25.36
+    },
+    {
+     "file": "seg05_sheet04.png",
+     "first_frame": 1270,
+     "last_frame": 1340,
+     "frames": 36,
+     "t_first": 25.4,
+     "t_last": 26.8
+    },
+    {
+     "file": "seg05_sheet05.png",
+     "first_frame": 1342,
+     "last_frame": 1358,
+     "frames": 9,
+     "t_first": 26.84,
+     "t_last": 27.16
+    }
+   ]
+  }
+ ]
+}

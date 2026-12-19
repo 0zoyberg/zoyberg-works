@@ -1,0 +1,737 @@
+{
+ "meta": {
+  "model": "faster-whisper medium.en, int8, beam 5, word timestamps",
+  "audio": "src/segment_audio.wav (16 kHz mono)",
+  "corrections": [
+   "tokens 'G' + '.I.' merged into one word 'G.I.'",
+   "'Janger.' (prob 0.18) -> 'Jane joke.' (the line is 'It was a G.I. Jane joke'; small.en also failed here: 'G. I. J. J.')",
+   "timing of 'Oh wow,' was 0.0-5.38 s (stretched over the silent walk-up); set to 4.00-4.70 / 4.70-5.40 s from the small.en pass and the audio envelope. Words unchanged."
+  ],
+  "speakers": "annotated by hand from the video (Whisper has no diarisation)",
+  "on_camera": "speaker's face is tracked for at least half of the word's duration",
+  "text": "Oh wow, wow. Will Smith just smacked the shit out of me. Keep my wife's name out your fucking mouth. Wow dude. Yes. It was a G.I. Jane joke. Keep my wife's name out your fucking mouth. I'm going to, okay?"
+ },
+ "words": [
+  {
+   "w": "Oh",
+   "start": 4.0,
+   "end": 4.7,
+   "prob": 0.13,
+   "speaker": "ROCK",
+   "on_camera": false,
+   "low_res": false,
+   "segment": null
+  },
+  {
+   "w": "wow,",
+   "start": 4.7,
+   "end": 5.4,
+   "prob": 0.76,
+   "speaker": "ROCK",
+   "on_camera": false,
+   "low_res": false,
+   "segment": null
+  },
+  {
+   "w": "wow.",
+   "start": 6.64,
+   "end": 7.08,
+   "prob": 0.82,
+   "speaker": "ROCK",
+   "on_camera": true,
+   "low_res": true,
+   "segment": "seg02"
+  },
+  {
+   "w": "Will",
+   "start": 9.1,
+   "end": 9.52,
+   "prob": 0.97,
+   "speaker": "ROCK",
+   "on_camera": true,
+   "low_res": true,
+   "segment": "seg02"
+  },
+  {
+   "w": "Smith",
+   "start": 9.52,
+   "end": 9.82,
+   "prob": 0.71,
+   "speaker": "ROCK",
+   "on_camera": true,
+   "low_res": true,
+   "segment": "seg02"
+  },
+  {
+   "w": "just",
+   "start": 9.82,
+   "end": 10.06,
+   "prob": 0.91,
+   "speaker": "ROCK",
+   "on_camera": true,
+   "low_res": true,
+   "segment": "seg02"
+  },
+  {
+   "w": "smacked",
+   "start": 10.06,
+   "end": 10.36,
+   "prob": 0.98,
+   "speaker": "ROCK",
+   "on_camera": true,
+   "low_res": true,
+   "segment": "seg02"
+  },
+  {
+   "w": "the",
+   "start": 10.36,
+   "end": 10.54,
+   "prob": 0.99,
+   "speaker": "ROCK",
+   "on_camera": true,
+   "low_res": true,
+   "segment": "seg02"
+  },
+  {
+   "w": "shit",
+   "start": 10.54,
+   "end": 10.68,
+   "prob": 0.96,
+   "speaker": "ROCK",
+   "on_camera": true,
+   "low_res": true,
+   "segment": "seg02"
+  },
+  {
+   "w": "out",
+   "start": 10.68,
+   "end": 10.88,
+   "prob": 1.0,
+   "speaker": "ROCK",
+   "on_camera": true,
+   "low_res": true,
+   "segment": "seg02"
+  },
+  {
+   "w": "of",
+   "start": 10.88,
+   "end": 11.0,
+   "prob": 0.93,
+   "speaker": "ROCK",
+   "on_camera": true,
+   "low_res": true,
+   "segment": "seg02"
+  },
+  {
+   "w": "me.",
+   "start": 11.0,
+   "end": 11.56,
+   "prob": 0.99,
+   "speaker": "ROCK",
+   "on_camera": true,
+   "low_res": true,
+   "segment": "seg02"
+  },
+  {
+   "w": "Keep",
+   "start": 14.0,
+   "end": 14.0,
+   "prob": 0.14,
+   "speaker": "SMITH",
+   "on_camera": false,
+   "low_res": false,
+   "segment": null
+  },
+  {
+   "w": "my",
+   "start": 14.0,
+   "end": 14.14,
+   "prob": 0.97,
+   "speaker": "SMITH",
+   "on_camera": false,
+   "low_res": false,
+   "segment": null
+  },
+  {
+   "w": "wife's",
+   "start": 14.14,
+   "end": 14.6,
+   "prob": 0.98,
+   "speaker": "SMITH",
+   "on_camera": false,
+   "low_res": false,
+   "segment": null
+  },
+  {
+   "w": "name",
+   "start": 14.6,
+   "end": 14.92,
+   "prob": 0.99,
+   "speaker": "SMITH",
+   "on_camera": false,
+   "low_res": false,
+   "segment": null
+  },
+  {
+   "w": "out",
+   "start": 14.92,
+   "end": 15.52,
+   "prob": 0.99,
+   "speaker": "SMITH",
+   "on_camera": false,
+   "low_res": false,
+   "segment": null
+  },
+  {
+   "w": "your",
+   "start": 15.52,
+   "end": 15.86,
+   "prob": 0.86,
+   "speaker": "SMITH",
+   "on_camera": false,
+   "low_res": false,
+   "segment": null
+  },
+  {
+   "w": "fucking",
+   "start": 15.86,
+   "end": 16.28,
+   "prob": 0.75,
+   "speaker": "SMITH",
+   "on_camera": false,
+   "low_res": false,
+   "segment": null
+  },
+  {
+   "w": "mouth.",
+   "start": 16.28,
+   "end": 16.72,
+   "prob": 1.0,
+   "speaker": "SMITH",
+   "on_camera": false,
+   "low_res": false,
+   "segment": null
+  },
+  {
+   "w": "Wow",
+   "start": 17.86,
+   "end": 18.34,
+   "prob": 0.97,
+   "speaker": "ROCK",
+   "on_camera": false,
+   "low_res": false,
+   "segment": null
+  },
+  {
+   "w": "dude.",
+   "start": 18.34,
+   "end": 18.84,
+   "prob": 0.51,
+   "speaker": "ROCK",
+   "on_camera": false,
+   "low_res": false,
+   "segment": null
+  },
+  {
+   "w": "Yes.",
+   "start": 19.46,
+   "end": 19.82,
+   "prob": 0.57,
+   "speaker": "SMITH",
+   "on_camera": true,
+   "low_res": false,
+   "segment": "seg04"
+  },
+  {
+   "w": "It",
+   "start": 20.04,
+   "end": 20.12,
+   "prob": 0.99,
+   "speaker": "ROCK",
+   "on_camera": false,
+   "low_res": false,
+   "segment": null
+  },
+  {
+   "w": "was",
+   "start": 20.12,
+   "end": 20.34,
+   "prob": 1.0,
+   "speaker": "ROCK",
+   "on_camera": false,
+   "low_res": false,
+   "segment": null
+  },
+  {
+   "w": "a",
+   "start": 20.34,
+   "end": 20.66,
+   "prob": 0.99,
+   "speaker": "ROCK",
+   "on_camera": false,
+   "low_res": false,
+   "segment": null
+  },
+  {
+   "w": "G.I.",
+   "start": 20.66,
+   "end": 21.08,
+   "prob": 0.48,
+   "speaker": "ROCK",
+   "on_camera": false,
+   "low_res": false,
+   "segment": null
+  },
+  {
+   "w": "Jane",
+   "start": 21.38,
+   "end": 21.63,
+   "prob": 0.18,
+   "speaker": "ROCK",
+   "on_camera": false,
+   "low_res": false,
+   "segment": null
+  },
+  {
+   "w": "joke.",
+   "start": 21.63,
+   "end": 21.88,
+   "prob": 0.18,
+   "speaker": "ROCK",
+   "on_camera": false,
+   "low_res": false,
+   "segment": null
+  },
+  {
+   "w": "Keep",
+   "start": 22.08,
+   "end": 22.34,
+   "prob": 0.96,
+   "speaker": "SMITH",
+   "on_camera": true,
+   "low_res": false,
+   "segment": "seg05"
+  },
+  {
+   "w": "my",
+   "start": 22.34,
+   "end": 22.86,
+   "prob": 0.99,
+   "speaker": "SMITH",
+   "on_camera": true,
+   "low_res": false,
+   "segment": "seg05"
+  },
+  {
+   "w": "wife's",
+   "start": 22.86,
+   "end": 23.98,
+   "prob": 1.0,
+   "speaker": "SMITH",
+   "on_camera": true,
+   "low_res": false,
+   "segment": "seg05"
+  },
+  {
+   "w": "name",
+   "start": 23.98,
+   "end": 24.32,
+   "prob": 1.0,
+   "speaker": "SMITH",
+   "on_camera": true,
+   "low_res": false,
+   "segment": "seg05"
+  },
+  {
+   "w": "out",
+   "start": 24.32,
+   "end": 25.04,
+   "prob": 1.0,
+   "speaker": "SMITH",
+   "on_camera": true,
+   "low_res": false,
+   "segment": "seg05"
+  },
+  {
+   "w": "your",
+   "start": 25.04,
+   "end": 25.4,
+   "prob": 0.98,
+   "speaker": "SMITH",
+   "on_camera": true,
+   "low_res": false,
+   "segment": "seg05"
+  },
+  {
+   "w": "fucking",
+   "start": 25.4,
+   "end": 26.12,
+   "prob": 0.98,
+   "speaker": "SMITH",
+   "on_camera": true,
+   "low_res": false,
+   "segment": "seg05"
+  },
+  {
+   "w": "mouth.",
+   "start": 26.12,
+   "end": 26.88,
+   "prob": 1.0,
+   "speaker": "SMITH",
+   "on_camera": true,
+   "low_res": false,
+   "segment": "seg05"
+  },
+  {
+   "w": "I'm",
+   "start": 26.88,
+   "end": 27.28,
+   "prob": 0.88,
+   "speaker": "ROCK",
+   "on_camera": false,
+   "low_res": false,
+   "segment": null
+  },
+  {
+   "w": "going",
+   "start": 27.28,
+   "end": 27.62,
+   "prob": 0.99,
+   "speaker": "ROCK",
+   "on_camera": false,
+   "low_res": false,
+   "segment": null
+  },
+  {
+   "w": "to,",
+   "start": 27.62,
+   "end": 28.0,
+   "prob": 1.0,
+   "speaker": "ROCK",
+   "on_camera": false,
+   "low_res": false,
+   "segment": null
+  },
+  {
+   "w": "okay?",
+   "start": 28.16,
+   "end": 28.42,
+   "prob": 0.87,
+   "speaker": "ROCK",
+   "on_camera": false,
+   "low_res": false,
+   "segment": null
+  }
+ ],
+ "whisper_raw": [
+  {
+   "start": 0.0,
+   "end": 7.08,
+   "text": "Oh wow, wow.",
+   "words": [
+    {
+     "word": "Oh",
+     "start": 0.0,
+     "end": 0.76,
+     "prob": 0.13
+    },
+    {
+     "word": "wow,",
+     "start": 0.76,
+     "end": 5.38,
+     "prob": 0.76
+    },
+    {
+     "word": "wow.",
+     "start": 6.64,
+     "end": 7.08,
+     "prob": 0.82
+    }
+   ]
+  },
+  {
+   "start": 9.44,
+   "end": 11.56,
+   "text": "Will Smith just smacked the shit out of me.",
+   "words": [
+    {
+     "word": "Will",
+     "start": 9.1,
+     "end": 9.52,
+     "prob": 0.97
+    },
+    {
+     "word": "Smith",
+     "start": 9.52,
+     "end": 9.82,
+     "prob": 0.71
+    },
+    {
+     "word": "just",
+     "start": 9.82,
+     "end": 10.06,
+     "prob": 0.91
+    },
+    {
+     "word": "smacked",
+     "start": 10.06,
+     "end": 10.36,
+     "prob": 0.98
+    },
+    {
+     "word": "the",
+     "start": 10.36,
+     "end": 10.54,
+     "prob": 0.99
+    },
+    {
+     "word": "shit",
+     "start": 10.54,
+     "end": 10.68,
+     "prob": 0.96
+    },
+    {
+     "word": "out",
+     "start": 10.68,
+     "end": 10.88,
+     "prob": 1.0
+    },
+    {
+     "word": "of",
+     "start": 10.88,
+     "end": 11.0,
+     "prob": 0.93
+    },
+    {
+     "word": "me.",
+     "start": 11.0,
+     "end": 11.56,
+     "prob": 0.99
+    }
+   ]
+  },
+  {
+   "start": 14.0,
+   "end": 16.72,
+   "text": "Keep my wife's name out your fucking mouth.",
+   "words": [
+    {
+     "word": "Keep",
+     "start": 14.0,
+     "end": 14.0,
+     "prob": 0.14
+    },
+    {
+     "word": "my",
+     "start": 14.0,
+     "end": 14.14,
+     "prob": 0.97
+    },
+    {
+     "word": "wife's",
+     "start": 14.14,
+     "end": 14.6,
+     "prob": 0.98
+    },
+    {
+     "word": "name",
+     "start": 14.6,
+     "end": 14.92,
+     "prob": 0.99
+    },
+    {
+     "word": "out",
+     "start": 14.92,
+     "end": 15.52,
+     "prob": 0.99
+    },
+    {
+     "word": "your",
+     "start": 15.52,
+     "end": 15.86,
+     "prob": 0.86
+    },
+    {
+     "word": "fucking",
+     "start": 15.86,
+     "end": 16.28,
+     "prob": 0.75
+    },
+    {
+     "word": "mouth.",
+     "start": 16.28,
+     "end": 16.72,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 17.86,
+   "end": 18.84,
+   "text": "Wow dude.",
+   "words": [
+    {
+     "word": "Wow",
+     "start": 17.86,
+     "end": 18.34,
+     "prob": 0.97
+    },
+    {
+     "word": "dude.",
+     "start": 18.34,
+     "end": 18.84,
+     "prob": 0.51
+    }
+   ]
+  },
+  {
+   "start": 19.46,
+   "end": 19.82,
+   "text": "Yes.",
+   "words": [
+    {
+     "word": "Yes.",
+     "start": 19.46,
+     "end": 19.82,
+     "prob": 0.57
+    }
+   ]
+  },
+  {
+   "start": 20.04,
+   "end": 21.08,
+   "text": "It was a G.I.",
+   "words": [
+    {
+     "word": "It",
+     "start": 20.04,
+     "end": 20.12,
+     "prob": 0.99
+    },
+    {
+     "word": "was",
+     "start": 20.12,
+     "end": 20.34,
+     "prob": 1.0
+    },
+    {
+     "word": "a",
+     "start": 20.34,
+     "end": 20.66,
+     "prob": 0.99
+    },
+    {
+     "word": "G",
+     "start": 20.66,
+     "end": 20.86,
+     "prob": 0.48
+    },
+    {
+     "word": ".I.",
+     "start": 20.86,
+     "end": 21.08,
+     "prob": 0.92
+    }
+   ]
+  },
+  {
+   "start": 21.38,
+   "end": 21.88,
+   "text": "Janger.",
+   "words": [
+    {
+     "word": "Janger.",
+     "start": 21.38,
+     "end": 21.88,
+     "prob": 0.18
+    }
+   ]
+  },
+  {
+   "start": 22.08,
+   "end": 26.88,
+   "text": "Keep my wife's name out your fucking mouth.",
+   "words": [
+    {
+     "word": "Keep",
+     "start": 22.08,
+     "end": 22.34,
+     "prob": 0.96
+    },
+    {
+     "word": "my",
+     "start": 22.34,
+     "end": 22.86,
+     "prob": 0.99
+    },
+    {
+     "word": "wife's",
+     "start": 22.86,
+     "end": 23.98,
+     "prob": 1.0
+    },
+    {
+     "word": "name",
+     "start": 23.98,
+     "end": 24.32,
+     "prob": 1.0
+    },
+    {
+     "word": "out",
+     "start": 24.32,
+     "end": 25.04,
+     "prob": 1.0
+    },
+    {
+     "word": "your",
+     "start": 25.04,
+     "end": 25.4,
+     "prob": 0.98
+    },
+    {
+     "word": "fucking",
+     "start": 25.4,
+     "end": 26.12,
+     "prob": 0.98
+    },
+    {
+     "word": "mouth.",
+     "start": 26.12,
+     "end": 26.88,
+     "prob": 1.0
+    }
+   ]
+  },
+  {
+   "start": 26.88,
+   "end": 28.42,
+   "text": "I'm going to, okay?",
+   "words": [
+    {
+     "word": "I'm",
+     "start": 26.88,
+     "end": 27.28,
+     "prob": 0.88
+    },
+    {
+     "word": "going",
+     "start": 27.28,
+     "end": 27.62,
+     "prob": 0.99
+    },
+    {
+     "word": "to,",
+     "start": 27.62,
+     "end": 28.0,
+     "prob": 1.0
+    },
+    {
+     "word": "okay?",
+     "start": 28.16,
+     "end": 28.42,
+     "prob": 0.87
+    }
+   ]
+  }
+ ]
+}
