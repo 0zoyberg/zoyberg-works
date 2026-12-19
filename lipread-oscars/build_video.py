@@ -30,7 +30,9 @@ WHITE, DIM, FAINT = (236, 236, 236), (128, 133, 141), (78, 82, 90)
 AMBER, ALERT, GREEN = (255, 178, 44), (255, 86, 44), (74, 222, 128)
 
 _fonts = {}
+FS = 1.0            # font scale of the current layout (9x16 uses larger type)
 def font(size, bold=False):
+    size = int(round(size * FS))
     k = (size, bold)
     if k not in _fonts:
         _fonts[k] = ImageFont.truetype(MENLO, size, index=1 if bold else 0)
@@ -74,6 +76,13 @@ EYE_LIDS = [[33, 246, 161, 160, 159, 158, 157, 173, 133], [33, 7, 163, 144, 145,
             [263, 466, 388, 387, 386, 385, 384, 398, 362], [263, 249, 390, 373, 374, 380, 381, 382, 362]]
 LIPS_OUTER, LIPS_INNER = T["meta"]["indices"]["lips_outer"], T["meta"]["indices"]["lips_inner"]
 
+# display only: hold the last data over track holes of up to 3 frames inside a shot (no flicker)
+for pid in PIDS:
+    for f in range(1, NF):
+        if pid not in FR[f]["people"] and pid in FR[f - 1]["people"] and FR[f]["shot"] == FR[f - 1]["shot"]:
+            if any(pid in FR[g]["people"] for g in range(f + 1, min(NF, f + 3))) and not FR[f - 1]["people"][pid].get("held", 0) >= 3:
+                FR[f]["people"][pid] = dict(FR[f - 1]["people"][pid], held=FR[f - 1]["people"][pid].get("held", 0) + 1)
+                if G["frames"][f][pid] is None: G["frames"][f][pid] = G["frames"][f - 1][pid]
 LM = {pid: {} for pid in PIDS}            # f -> (478,3) array
 for f in range(NF):
     for pid, p in FR[f]["people"].items():
@@ -189,9 +198,9 @@ LAYOUTS = {
                  eye=(1212, 512, 336, 112), eyegraph=(1564, 512, 336, 112), aperture=(1212, 668, 688, 124),
                  viseme=(1212, 836, 688, 92), gaze=(1212, 972, 688, 96), sub_size=46, inset=(250, 84)),
     "9x16": dict(size=(1080, 1920), clip=(0, 64, 1080, 608), top=(20, 0, 1040, 64), deck=(20, 684, 1040, 300),
-                 panel=(0, 996, 1080, 924), header=(24, 1008, 1032, 84), mouth=(24, 1126, 330, 330), mesh=(375, 1126, 330, 330),
-                 eye=(726, 1126, 330, 110), eyegraph=(726, 1280, 330, 176), aperture=(24, 1500, 1032, 130),
-                 viseme=(24, 1674, 1032, 92), gaze=(24, 1808, 1032, 96), sub_size=42, inset=(228, 76)),
+                 panel=(0, 996, 1080, 924), header=(24, 1008, 1032, 96), mouth=(24, 1146, 300, 300), mesh=(345, 1146, 300, 300),
+                 eye=(666, 1146, 390, 130), eyegraph=(666, 1322, 390, 124), aperture=(24, 1492, 1032, 120),
+                 viseme=(24, 1658, 1032, 110), gaze=(24, 1812, 1032, 100), sub_size=40, inset=(228, 76), fs=1.3),
 }
 
 class Canvas:
@@ -207,12 +216,32 @@ class Canvas:
             d.text(xy, s, font=font(size, bold), fill=tuple(color), anchor=anchor)
         return cv2.cvtColor(np.asarray(im), cv2.COLOR_RGB2BGR)
 
+_MEASURE = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+
+def wrap_center(c, cx, y, s, size, color, maxw, bold=False, gap=1.35):
+    """Centered text, wrapped to maxw. Returns the y after the last line."""
+    words, lines, cur = s.split(" "), [], ""
+    for wd in words:
+        t = (cur + " " + wd).strip()
+        if cur and tw(t, size, bold) > maxw:
+            lines.append(cur); cur = wd
+        else:
+            cur = t
+    if cur: lines.append(cur)
+    for ln in lines:
+        c.text((cx, y), ln, size, color, bold, "mm"); y += size * FS * gap
+    return y
+
 def tw(s, size, bold=False):
     return font(size, bold).getlength(s)
+
+SHORT = {"MOUTH CROP / LIP CONTOUR": "MOUTH", "FACE MESH 478 PTS": "MESH", "EYE OPENNESS  4 s": "OPENNESS 4 s"}
 
 def frame_box(c, r, label=None, right=None, color=LINE):
     x, y, w, h = r
     cv2.rectangle(c.img, (x, y), (x + w, y + h), bgr(color), 1, cv2.LINE_AA)
+    if label and right and tw(label, 13) + tw(right[0], 13) + 14 > w:
+        label = SHORT.get(label, label)
     if label:
         c.text((x, y - 7), label, 13, DIM, anchor="ls")
     if right:
@@ -374,7 +403,10 @@ def draw_clip(c, L, frame, st, scan_phase):
     cv2.rectangle(c.img, (x, y), (x + w - 1, y + h - 1), bgr(LINE), 1)
     for (lx, ly), s_, col, anchor in labels:
         # dark plate behind small labels for legibility
-        c.text((x + lx + 1, y + ly + 1), s_, 13, (0, 0, 0), True, anchor)
+        bb = _MEASURE.textbbox((x + lx, y + ly), s_, font=font(13, True), anchor=anchor)
+        x0, y0, x1, y1 = max(x, int(bb[0]) - 4), max(y, int(bb[1]) - 3), min(x + w, int(bb[2]) + 4), min(y + h, int(bb[3]) + 3)
+        if x1 > x0 and y1 > y0:
+            c.img[y0:y1, x0:x1] = (c.img[y0:y1, x0:x1] * 0.35).astype(np.uint8)
         c.text((x + lx, y + ly), s_, 13, col, True, anchor)
 
 # ----------------------------------------------------------------------------- panel
@@ -390,18 +422,18 @@ def draw_header(c, L, st):
     else: chip, col = "LIVE", AMBER
     cx = x + tw("LIP ANALYSIS", 26, True) + 18
     cw = int(tw(chip, 14, True)) + 20
-    cv2.rectangle(c.img, (int(cx), y + 5), (int(cx) + cw, y + 31), bgr(col), 1, cv2.LINE_AA)
-    c.text((cx + 10, y + 18), chip, 14, col, True, "lm")
-    c.text((x + w, y + 6), f"FRAME {f + 1:04d}/{NF}", 15, WHITE, False, "ra")
-    c.text((x + w, y + 27), f"T+{st['ts']:05.2f}s  {SRC_FPS:.0f} FPS SRC", 13, DIM, False, "ra")
+    cv2.rectangle(c.img, (int(cx), y + 5), (int(cx) + cw, y + 5 + int(26 * FS)), bgr(col), 1, cv2.LINE_AA)
+    c.text((cx + 10, y + 5 + 13 * FS), chip, 14, col, True, "lm")
+    c.text((x + w, y + 4), f"FRAME {f + 1:04d}/{NF}", 15, WHITE, False, "ra")
+    c.text((x + w, y + 4 + 21 * FS), f"T+{st['ts']:05.2f}s  {SRC_FPS:.0f} FPS SRC", 13, DIM, False, "ra")
     if replay:
         parts = [("SIGNAL: ", DIM), ("VIDEO + AUDIO", GREEN), ("  ·  AUDIO: ", DIM), ("RESTORED", GREEN), ("  ·  MODEL: ", DIM), ("CLAUDE", WHITE)]
     else:
         parts = [("SIGNAL: ", DIM), ("VIDEO ONLY", WHITE), ("  ·  AUDIO: ", DIM), ("NONE", ALERT), ("  ·  MODEL: ", DIM), ("CLAUDE", WHITE)]
     px = x
     for s_, col in parts:
-        c.text((px, y + 50), s_, 15, col, col != DIM); px += tw(s_, 15, col != DIM)
-    cv2.line(c.img, (x, y + h - 6), (x + w, y + h - 6), bgr(LINE), 1)
+        c.text((px, y + 50 * (1 + (FS - 1) * 0.6)), s_, 15, col, col != DIM); px += tw(s_, 15, col != DIM)
+    cv2.line(c.img, (x, y + h - 2), (x + w, y + h - 2), bgr(LINE), 1)
 
 def draw_mouth(c, L, frame, st):
     r = L["mouth"]; x, y, w, h = r
@@ -555,10 +587,10 @@ def draw_gaze(c, L, st):
         col = AMBER if act else DIM
         cv2.circle(c.img, (x + 22, yy + rh // 2), 6, bgr(col), -1 if act else 1, cv2.LINE_AA)
         c.text((x + 40, yy + rh // 2), f"{a} > {b}", 17, WHITE if act else DIM, True, "lm")
-        bx0, bx1 = x + 214, x + w - 190
+        bx0, bx1 = x + int(214 * FS), x + w - int(190 * FS)
         cv2.rectangle(c.img, (bx0, yy + rh // 2 - 4), (bx1, yy + rh // 2 + 4), bgr(LINE), 1)
         cv2.rectangle(c.img, (bx0, yy + rh // 2 - 4), (bx0 + int((bx1 - bx0) * min(1, val / tot)), yy + rh // 2 + 4), bgr(col), -1)
-        c.text((x + w - 100, yy + rh // 2), f"{val:4.1f} s", 22, WHITE if act else DIM, True, "rm")
+        c.text((x + w - int(100 * FS), yy + rh // 2), f"{val:4.1f} s", 22, WHITE if act else DIM, True, "rm")
         mode = gf[a]["mode"] if gf[a] else None
         mtxt = {"in_frame": "IN FRAME", "last_seen": "LAST SEEN", "eyeline": "EYELINE", None: "--"}[mode]
         c.text((x + w - 12, yy + rh // 2), mtxt, 12, DIM if mode else FAINT, False, "rm")
@@ -587,33 +619,33 @@ def draw_deck(c, L, st):
     if phase in ("silent", "replay"):
         active = [Ln for Ln in SEG_LINES if Ln["t0"] <= ts < Ln["expire"] + 0.3]
         active = active[-2:]
-        row_h = size + 34
+        row_h = int((size + 34) * FS)
         blocks = []
         for Ln in active:
-            rows = layout_line(Ln["words"], size, w - 150)
+            rows = layout_line(Ln["words"], size, w - int(110 * FS))
             blocks.append((Ln, rows))
         total_rows = sum(len(b[1]) for b in blocks)
-        top = y + 40 + (0 if replay else max(0, (h - 110 - total_rows * row_h) // 2))
+        top = y + int(40 * FS) + (0 if replay else max(0, (h - int(110 * FS) - total_rows * row_h) // 2))
         ry = top
         for Ln, rows in blocks:
             fade_out = 1 - max(0, (ts - Ln["expire"]) / 0.3)
-            c.text((x, ry + size * 0.5), Ln["person"], 14, mix(AMBER, BG, fade_out), True, "lm")
+            c.text((x, ry + size * FS * 0.5), Ln["person"], 14, mix(AMBER, BG, fade_out), True, "lm")
             for row, roww in rows:
-                x0 = x + 96
+                x0 = x + int(96 * FS)
                 for wd, off, wl in row:
                     a = min(1.0, (ts - wd["start"]) / 0.22) * fade_out
                     if a <= 0: continue
-                    col = WHITE
-                    if replay:
+                    col = DIM if wd["status"] == "note" else WHITE
+                    if replay and wd["status"] != "note":
                         k = min(1.0, max(0.0, (ts - wd["end"]) / 0.25))
                         col = mix(GREEN if wd["status"] == "hit" else ALERT, WHITE, k)
                     c.text((x0 + off, ry), mask_word(wd["w"]), size, mix(col, BG, a), True, "la")
-                    c.text((x0 + off + wl / 2, ry + size + 8), f"{wd['conf']:.0f}", 14, mix(DIM, BG, a), False, "ma")
+                    c.text((x0 + off + wl / 2, ry + size * FS + 8), f"{wd['conf']:.0f}", 14, mix(DIM, BG, a), False, "ma")
                 ry += row_h
             ry += 6
         if replay:
             # what was actually said (Whisper on the restored audio)
-            ay = y + h - 116
+            ay = y + h - int(116 * FS)
             cv2.line(c.img, (x, ay - 10), (x + w, ay - 10), bgr(GRID), 1)
             c.text((x, ay), "ACTUAL AUDIO  /  WHISPER", 13, GREEN)
             said = [t_ for t_ in TRUTH if REPLAY_A - 0.2 <= t_["start"] <= ts]
@@ -624,23 +656,23 @@ def draw_deck(c, L, st):
                     groups[-1].append(t_)
                 else:
                     groups.append([t_])
-            gy = ay + 24
+            gy = ay + int(24 * FS)
             for grp in groups[-2:]:
                 oc = grp[0]["on_camera"]
-                c.text((x, gy + 13), grp[0]["speaker"], 14, AMBER if oc else DIM, True, "lm")
-                px = x + 96
+                c.text((x, gy + 13 * FS), grp[0]["speaker"], 14, AMBER if oc else DIM, True, "lm")
+                px = x + int(96 * FS)
                 for t_ in grp:
                     s_ = mask_word(t_["w"])
                     c.text((px, gy), s_, 24, WHITE if oc else DIM, oc, "la"); px += tw(s_ + " ", 24, oc)
                 if not oc:
-                    c.text((px + 6, gy + 6), "(off camera)", 14, FAINT, False, "la")
-                gy += 34
+                    c.text((px + 6, gy + 6 * FS), "(off camera)", 14, FAINT, False, "la")
+                gy += int(34 * FS)
     # speech-activity lanes with playhead
-    ly = y + h - 22 if phase != "replay" else None
+    ly = y + h - int(22 * FS) if phase != "replay" else None
     if ly:
-        lx0, lx1 = x + 96, x + w
+        lx0, lx1 = x + int(96 * FS), x + w
         for k, pid in enumerate(PIDS):
-            yy = ly - 26 + k * 16
+            yy = ly - int(26 * FS) + k * int(16 * FS)
             c.text((x, yy + 5), pid, 12, DIM, False, "lm")
             cv2.line(c.img, (lx0, yy + 5), (lx1, yy + 5), bgr(GRID), 1)
             # tracked spans
@@ -655,9 +687,9 @@ def draw_deck(c, L, st):
                 if s["person"] == pid:
                     cv2.rectangle(c.img, (int(lx0 + (lx1 - lx0) * s["start_frame"] / NF), yy + 1), (int(lx0 + (lx1 - lx0) * s["end_frame"] / NF), yy + 9), bgr(AMBER), -1)
         px = int(lx0 + (lx1 - lx0) * st["f"] / NF)
-        cv2.line(c.img, (px, ly - 32), (px, ly + 2), bgr(WHITE), 1)
-        c.text((x, ly + 12), "SPEECH", 11, FAINT, False, "lm")
-        c.text((lx0, ly + 12), "amber = mouth moving   grey = face tracked", 11, FAINT, False, "lm")
+        cv2.line(c.img, (px, ly - int(32 * FS)), (px, ly + 2), bgr(WHITE), 1)
+        c.text((x, ly + 12 * FS), "SPEECH", 11, FAINT, False, "lm")
+        c.text((lx0, ly + 12 * FS), "amber = mouth moving   grey = face tracked", 11, FAINT, False, "lm")
 
 def draw_top(c, L, st):
     x, y, w, h = L["top"]
@@ -671,10 +703,14 @@ def draw_title(c, L, st):
     a = min(1, u / 0.15) * (1 - max(0, (u - 0.9) / 0.1))
     cx, cy = x + w / 2, y + h / 2
     big = 70 if w > 1100 else 62
+    bh = int(big * FS * 4.3)
+    band = c.img[int(cy - bh / 2):int(cy + bh / 2), x:x + w]
+    band[:] = (band * (1 - 0.55 * a)).astype(np.uint8)
+    big = big * FS
     s1, s2 = "NO AUDIO.", "ONLY LIPS."
-    c.text((cx, cy - big * 0.62), s1, big, mix(WHITE, (40, 40, 40), a), True, "mm")
-    c.text((cx, cy + big * 0.62), s2, big, mix(AMBER, (40, 40, 40), a), True, "mm")
-    lw = int(tw(s2, big, True) / 2 * min(1, u / 0.3))
+    c.text((cx, cy - big * 0.62), s1, big / FS, mix(WHITE, (40, 40, 40), a), True, "mm")
+    c.text((cx, cy + big * 0.62), s2, big / FS, mix(AMBER, (40, 40, 40), a), True, "mm")
+    lw = int(tw(s2, big / FS, True) / 2 * min(1, u / 0.3))
     cv2.line(c.img, (int(cx - lw), int(cy + big * 1.45)), (int(cx + lw), int(cy + big * 1.45)), bgr(WHITE), 1, cv2.LINE_AA)
     c.text((cx, cy + big * 1.45 + 26), "SILENT VIDEO IN  >  WORDS OUT", 16, mix(DIM, (40, 40, 40), a), False, "mm")
 
@@ -684,13 +720,13 @@ def draw_banner(c, L, st):
     sub = c.img[y:y + h, x:x + w]
     sub[:] = (sub * 0.5).astype(np.uint8)
     cy = y + h // 2
-    bh = 120
+    bh = int(120 * FS)
     band = c.img[cy - bh // 2:cy + bh // 2, x:x + w]
     band[:] = (band * 0.3).astype(np.uint8)
     cv2.line(c.img, (x, cy - bh // 2), (x + w, cy - bh // 2), bgr(GREEN), 1); cv2.line(c.img, (x, cy + bh // 2), (x + w, cy + bh // 2), bgr(GREEN), 1)
     blink = 1.0 if (u * 6) % 1 < 0.75 else 0.55
-    c.text((x + w / 2, cy - 8), "AUDIO RESTORED", 62 if w > 1100 else 56, mix(GREEN, (20, 20, 20), blink), True, "mm")
-    c.text((x + w / 2, cy + 40), "NOW CHECK THE READING AGAINST THE REAL SOUND", 16, WHITE, False, "mm")
+    c.text((x + w / 2, cy - 8 * FS), "AUDIO RESTORED", 62 if w > 1100 else 56, mix(GREEN, (20, 20, 20), blink), True, "mm")
+    c.text((x + w / 2, cy + 40 * FS), "NOW CHECK THE READING AGAINST THE REAL SOUND", 16, WHITE, False, "mm")
 
 def draw_card(c, L, st):
     W_, H_ = L["size"]
@@ -698,32 +734,34 @@ def draw_card(c, L, st):
     a = min(1, u / 0.12)
     c.img[:] = (c.img * (1 - 0.93 * a)).astype(np.uint8)
     cx = W_ / 2
-    cy = H_ * 0.40
+    cy = H_ * 0.36
     acc = SC["accuracy_on_camera"]
     shown = int(round(acc * 100 * min(1, u / 0.35)))
-    c.text((cx, cy - 150), "WORD ACCURACY", 44, WHITE, True, "mm")
-    c.text((cx, cy), f"{shown} %", 190, AMBER, True, "mm")
+    big = 190 if W_ > 1200 else 170
+    c.text((cx, cy - big * FS * 0.78), "WORD ACCURACY", 44, WHITE, True, "mm")
+    c.text((cx, cy), f"{shown}%", big, AMBER if acc >= 0.2 else ALERT, True, "mm")
     hits, n = SC["hits_on_camera"], SC["ref_words_on_camera"]
-    c.text((cx, cy + 140), f"{hits} of {n} on-camera spoken words read correctly from lips alone", 22, WHITE, False, "mm")
+    yy = wrap_center(c, cx, cy + big * FS * 0.74, f"{hits} of {n} on-camera spoken words read correctly from lips alone", 22, WHITE, W_ - 120)
     # the reading, colour coded
     size = 30 if W_ > 1200 else 26
-    yy = cy + 210
-    maxw = W_ - 160
-    words = [(mask_word(wd["w"]), GREEN if wd["status"] == "hit" else ALERT) for wd in WORDS]
+    yy += 46 * FS
+    maxw = W_ - (160 if W_ > 1200 else 90)
+    words = [(mask_word(wd["w"]), GREEN if wd["status"] == "hit" else (DIM if wd["status"] == "note" else ALERT)) for wd in WORDS]
     rows, cur, cw = [], [], 0
     for s_, col in words:
         wl = tw(s_ + " ", size, True)
         if cur and cw + wl > maxw: rows.append((cur, cw)); cur, cw = [], 0
         cur.append((s_, col, wl)); cw += wl
     if cur: rows.append((cur, cw))
-    c.text((cx, yy - 34), "AI READING (GREEN = MATCHES THE AUDIO)", 14, DIM, False, "mm")
-    for row, roww in rows[:4]:
+    c.text((cx, yy - 34 * FS), "AI READING   green = matches the audio   red = wrong", 14, DIM, False, "mm")
+    for row, roww in rows[:6]:
         px = cx - roww / 2
         for s_, col, wl in row:
             c.text((px, yy), s_, size, col, True, "la"); px += wl
-        yy += size + 12
-    c.text((cx, H_ - 70), f"1 - WER vs Whisper transcript of the original audio.  Incl. off-camera speech: {SC['accuracy_all_audio'] * 100:.0f} %", 15, DIM, False, "mm")
-    c.text((cx, H_ - 44), "face mesh, lips and gaze: MediaPipe, 478 landmarks per face.  reading: Claude, blind, mouth crops only", 15, FAINT, False, "mm")
+        yy += (size + 12) * FS
+    fy = H_ - 96 * FS
+    fy = wrap_center(c, cx, fy, f"1 - WER vs Whisper transcript of the original audio (WER {SC['wer_on_camera']:.2f}, floored at 0). Incl. off-camera speech: {SC['accuracy_all_audio'] * 100:.0f}%", 15, DIM, W_ - 80)
+    wrap_center(c, cx, fy, "face mesh, lips, gaze: MediaPipe, 478 landmarks per face. reading: Claude, blind, mouth crops only", 15, FAINT, W_ - 80)
 
 # ----------------------------------------------------------------------------- audio
 def load_env():
@@ -804,6 +842,8 @@ def build_audio(path):
 
 # ----------------------------------------------------------------------------- render
 def render_frame(L, reader, n, env):
+    global FS
+    FS = L.get("fs", 1.0)
     st = timeline(n)
     W_, H_ = L["size"]
     c = Canvas(W_, H_)
@@ -846,7 +886,7 @@ def encode(L, frames_iter, n_frames, out_path, audio=None):
     p.stdin.close(); p.wait()
     if audio:
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tmpv, "-i", audio, "-map_metadata", "-1", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
-                        "-shortest", "-movflags", "+faststart", out_path], check=True)
+                        "-movflags", "+faststart", out_path], check=True)
         os.remove(tmpv)
     else:
         os.replace(tmpv, out_path)
@@ -873,7 +913,7 @@ def main():
             encode(L, it(), int(sum(b - a for a, b in chunks) * FPS), os.path.join(pdir, f"preview_{name}.mp4"))
         return
     wav = os.path.join(OUT, "_mix.wav"); build_audio(wav)
-    stills = {int(25.3 * FPS): "still_1_lipread.png", int(11.0 * FPS): "still_2_gaze.png", int(39.6 * FPS): "still_3_audio_check.png"}
+    stills = {int(25.3 * FPS): "still_1_lipread.png", 235: "still_2_gaze_lock.png", int(39.6 * FPS): "still_3_audio_check.png"}
     for name, fn in (("16x9", "lipread.mp4"), ("9x16", "lipread_9x16.mp4")):
         if only and only != name: continue
         L = LAYOUTS[name]; reader = Reader()
