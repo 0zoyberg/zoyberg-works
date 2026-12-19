@@ -135,7 +135,7 @@ Final render 17:01: both files 28.80 s, 864 frames, H.264 yuv420p + AAC 48 kHz; 
 ## v2 step 5: mesh limit 80 -> 60 px (19.12, about 17:15-17:22)
 Mykhailo's decision after step 4. `MESH_MIN_FW = 60`: ROCK on stage (62-71 px wide, 6.54-16.56 s) now has the mesh too; dot radius there is the 0.4 px floor. Looked at his face at 4x in both formats before the render: separate dots, denser around the eyes and mouth, PASS. The mesh follows the tracked face, not the speaker, so it stays on ROCK also while SMITH shouts off camera (13.8-16.6 s, no brackets there). Nothing else changed. Final render 17:20: both files 28.80 s, 864 frames, mix -16.8 LUFS, LRA 5.1, peak -1.4 dBFS.
 
-# v3: hook re-cut (19.12, about 17:35-18:25)
+# v3: hook re-cut (19.12, from about 17:25; commit times are the reference, the clock was not read while working)
 New brief from Mykhailo (hook, panel follows the speaker, readable gaze lines, emphasis on SMITH's line, loop). New script `build_video_v3.py` (copy of v2 with the changes below); `build_video_v2.py` and `out/lipread_v2*.mp4` are not touched. Same data, no re-tracking. Outputs: `out/lipread_v3.mp4`, `out/lipread_v3_9x16.mp4`, 6 stills `out/v3_still_*.png`, numbers in `data/v3_loudness.json`.
 
 ## What changed
@@ -148,7 +148,7 @@ New brief from Mykhailo (hook, panel follows the speaker, readable gaze lines, e
 
 ## Checks
 - Preview of the whole cut, frames looked at in both formats: first frame, "Yes.", first frame after the cut, slap, ROCK on stage, SMITH off camera, ROCK off camera, word pop, close-up, last frame. Found and fixed before the final render: arrow glyph missing (box), enlarged word too close to its label, target picture sliding.
-- Final 18:16: 1920x1080 and 1080x1920, 30 fps, H.264 yuv420p + AAC 48 kHz, 866 frames, 28.867 s. PASS.
+- Final (shortly before the 18:03 commit): 1920x1080 and 1080x1920, 30 fps, H.264 yuv420p + AAC 48 kHz, 866 frames, 28.867 s. PASS.
 - Sound vs source at four places (hook "Yes.", slap, SMITH's line, last line): lag 0.0 ms, corr 1.000 / 0.976 / 0.959 / 0.980. PASS.
 - Loudness (ebur128): voice -16.0 LUFS (LRA 6.2, TP -1.5), music -24.0 before ducking, -27.5 as mixed, mix -16.9 LUFS (LRA 5.4, peak -1.5 dBFS) in both files. Not listened to, measured only.
 
@@ -157,3 +157,6 @@ New brief from Mykhailo (hook, panel follows the speaker, readable gaze lines, e
 - "Tracking follows whoever is speaking": true for the tag, close-up and ACTIVE WORD. Brackets cannot follow ROCK while he is off camera.
 - "Make sure the target is visible in frame": done with a picture of the target, because the two men are never in SMITH's close-up together.
 - 0.46 s at the start and 0.24 s at the end of the source are not in the cut.
+
+## v3 step 2: music stays (19.12, 18:19)
+Mykhailo first asked for voices only, then for the music after all, while the voice-only render was running. That render was stopped before it finished; nothing of it is kept. Re-rendered with `--final` at 18:19: same picture and the same mix as step 1 (both files 866 frames, 28.867 s, -16.9 LUFS, LRA 5.4, peak -1.5 dBFS, music -27.5 LUFS as mixed; blackdetect 0; file sizes identical to step 1). Correction: the times first written in the v3 header and for the final render were estimates and were wrong; fixed above.
