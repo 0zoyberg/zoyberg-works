@@ -1,0 +1,24 @@
+# Zoyberg works
+
+Claude Code builds objects, buildings and creatures in Blender 3D. One folder per work.
+
+Each folder keeps the proof of process:
+- the prompt Claude got (`*-prompt.md`)
+- the Python/Blender scripts it wrote
+- `events.json`, `stats.md` and logs (real counts, accuracy, timings)
+- sources and credits for reference photos
+
+Heavy files (final `.mp4` and `.blend`) are attached to the [Releases](../../releases) of this repo, one release per work.
+
+## Works
+| Folder | What |
+|---|---|
+| `smilodon-fable`, `smilodon-opus`, `smilodon-montazh` | Smilodon: skull to living cat, model duel |
+| `archelon-fable`, `archelon-opus`, `archelon-montazh` | Archelon: skeleton to living turtle, model duel |
+| `liberty-fable`, `liberty-opus`, `liberty-montazh` | Statue of Liberty, model duel |
+| `colosseum-v2-fable` | Colosseum replay |
+| `pharos-*` | Lighthouse of Alexandria |
+| `kraken-fable` | Kraken |
+| `world-turtle*` | World Turtle |
+| `ebbets-field` | Ebbets Field, "then and now" series |
+| `montazh-kit` | Editing and sound scripts shared by all works |

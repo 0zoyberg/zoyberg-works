@@ -1,0 +1,125 @@
+[    0.2s] reference geometry: H=1.090 L=1.630 W=0.446
+[    1.8s] bones: 195 objects, 605608 verts
+[    1.9s] blobs: 68
+[    4.2s] body mesh: 988408 verts
+[    8.8s] detail strokes: 17974
+[   14.1s] fur pass 05_fur_a_back: 52000 strokes
+[   16.9s] fur pass 05_fur_b_legs: 34000 strokes
+[   19.1s] fur pass 05_fur_c_head: 30000 strokes
+[   21.8s] fur pass 05_fur_d_ruff_belly_tail: 24000 strokes
+[   22.3s] total strokes 157974
+[   23.2s] paint masks: cream=0.208, spots=0.104, dark=0.010, nose=0.000, lips=0.001, eye=0.000, pupil=0.000, claw=0.001
+[   27.2s] rig done
+00:29.405  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:29.531  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:29.823  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:29.932  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+[   29.5s] accuracy skull: front=30.8 left=23.7 back=29.7 right=24.1 mean=27.1
+00:30.124  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:30.224  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:30.329  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:30.421  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+[   29.9s] accuracy bones 2: front=34.8 left=30.6 back=33.4 right=31.0 mean=32.5
+00:30.546  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:30.638  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:30.746  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:30.841  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+[   30.3s] accuracy bones 25: front=35.0 left=11.5 back=33.6 right=11.6 mean=22.9
+00:30.963  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:31.055  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:31.148  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:31.288  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+[   30.7s] accuracy bones 60: front=35.7 left=18.4 back=35.4 right=18.7 mean=27.0
+00:31.442  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:31.795  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:31.906  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:32.051  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+[   31.5s] accuracy bones 100: front=49.5 left=32.7 back=52.2 right=33.1 mean=41.9
+00:32.273  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:32.424  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:32.525  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:32.695  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+[   32.1s] accuracy bones 140: front=45.3 left=33.5 back=44.6 right=33.9 mean=39.3
+00:32.808  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:32.993  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:33.096  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:33.237  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+[   32.7s] accuracy bones 175: front=47.0 left=34.3 back=46.4 right=34.5 mean=40.6
+00:33.347  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:33.499  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:33.611  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:33.754  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+[   33.3s] accuracy bones 195: front=47.6 left=34.8 back=47.1 right=35.4 mean=41.2
+00:33.922  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:34.063  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:34.164  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:34.327  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+[   33.8s] accuracy blobs 12: front=49.3 left=38.5 back=50.7 right=38.9 mean=44.3
+00:34.451  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:34.587  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:34.692  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:34.851  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+[   34.3s] accuracy blobs 30: front=51.4 left=41.8 back=52.8 right=42.4 mean=47.1
+00:35.004  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:35.155  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:35.274  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:35.439  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+[   34.9s] accuracy blobs 50: front=54.6 left=43.2 back=56.6 right=43.9 mean=49.6
+00:35.556  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:35.705  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:35.802  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:35.944  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+[   35.5s] accuracy blobs 68: front=56.1 left=44.3 back=58.2 right=45.0 mean=50.9
+00:36.324  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:36.725  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:36.929  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:37.167  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+[   36.6s] accuracy grow 1.0: front=81.0 left=86.0 back=87.2 right=87.3 mean=85.4
+00:37.411  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:37.675  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:37.848  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:38.041  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+[   37.5s] accuracy grow 0.5: front=86.8 left=91.1 back=90.6 right=92.3 mean=90.2
+00:38.264  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:38.386  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:38.500  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:38.657  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+[   38.1s] accuracy forms: front=92.8 left=92.5 back=87.6 right=93.0 mean=91.5
+00:38.923  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:39.066  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:39.269  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:39.432  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+[   38.9s] accuracy detail: front=92.7 left=93.1 back=87.6 right=93.3 mean=91.7
+00:39.616  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:39.759  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:39.917  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:40.090  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+[   39.5s] accuracy 05_fur_a_back: front=92.7 left=93.1 back=87.6 right=93.4 mean=91.7
+00:40.429  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:40.666  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:40.824  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:41.008  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+[   40.5s] accuracy 05_fur_b_legs: front=92.7 left=93.1 back=87.6 right=93.4 mean=91.7
+00:41.269  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:41.434  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:41.597  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:41.734  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+[   41.2s] accuracy 05_fur_c_head: front=92.7 left=93.1 back=87.6 right=93.4 mean=91.7
+00:41.884  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:42.020  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:42.160  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:42.352  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+[   41.8s] accuracy 05_fur_d_ruff_belly_tail: front=92.7 left=93.1 back=87.5 right=93.4 mean=91.7
+00:42.532  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:42.661  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:42.819  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+00:42.962  render           | Saved: '~/zoyberg-work/smilodon-opus/dev/_sil.png'
+[   42.4s] accuracy paint: front=92.7 left=93.1 back=87.5 right=93.4 mean=91.7
+[   42.8s] studio + landscape built
+[   43.2s] animation keyed
+[   43.4s] camera keyed
+Info: Saved as "smilodon.blend"
+[   43.9s] saved smilodon.blend; accuracy per pass: {'00_skull': 27.1, '01_bones': 41.2, '02_blobs': 50.9, '03_forms': 91.5, '04_detail': 91.7, '05_fur': 91.7, '06_paint': 91.7, '07_alive': 91.7}
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

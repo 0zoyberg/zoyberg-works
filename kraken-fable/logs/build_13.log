@@ -1,0 +1,41 @@
+[   0.0s] spiral A_R R0 0.130 -> 0.165 L 2.16
+[   0.0s] spiral B_R R0 0.135 -> 0.199 L 1.98
+[   0.0s] spiral C_R R0 0.140 -> 0.244 L 2.01
+[   0.0s] spiral D_R R0 0.125 -> 0.164 L 2.21
+[   0.0s] spiral D_L R0 0.135 -> 0.175 L 2.31
+[   0.0s] spiral C_L R0 0.129 -> 0.225 L 1.88
+[   0.0s] spiral B_L R0 0.135 -> 0.214 L 2.14
+[   0.0s] spiral A_L R0 0.122 -> 0.188 L 2.32
+[   0.0s] centrelines [np.float64(2.16), np.float64(1.98), np.float64(2.01), np.float64(2.21), np.float64(2.31), np.float64(1.88), np.float64(2.14), np.float64(2.32)]
+[   0.2s] blockout verts 61536
+[   0.4s] remeshed base verts 329690 polys 329688
+[   3.1s] FUSION edges between arms: 0 within one arm (coil to coil): 68 arm verts with body weight >5% past the web: 0
+[   3.1s]    arm 0 Lmain 1.30 L 2.16: both in spiral 0 | both in main 0 (lo<0.4: 0) | main-spiral 0 | median dl 0.000 max dl 0.000 | D/r of those verts 0.00
+[   3.2s]    arm 1 Lmain 0.88 L 1.98: both in spiral 0 | both in main 14 (lo<0.4: 14) | main-spiral 0 | median dl 0.096 max dl 0.096 | D/r of those verts 0.88
+[   3.2s]    arm 1: coil-fused 14 (l 0.13..0.22 of 1.98), arm-fused 0
+[   3.2s]    arm 2 Lmain 0.58 L 2.01: both in spiral 0 | both in main 6 (lo<0.4: 5) | main-spiral 0 | median dl 0.080 max dl 0.096 | D/r of those verts 1.01
+[   3.2s]    arm 2: coil-fused 6 (l 0.07..0.46 of 2.01), arm-fused 0
+[   3.2s]    arm 3 Lmain 1.35 L 2.21: both in spiral 0 | both in main 10 (lo<0.4: 10) | main-spiral 0 | median dl 0.088 max dl 0.088 | D/r of those verts 1.08
+[   3.2s]    arm 3: coil-fused 10 (l 0.10..0.18 of 2.21), arm-fused 0
+[   3.2s]    arm 4 Lmain 1.36 L 2.31: both in spiral 0 | both in main 0 (lo<0.4: 0) | main-spiral 0 | median dl 0.000 max dl 0.000 | D/r of those verts 0.00
+[   3.2s]    arm 5 Lmain 0.62 L 1.88: both in spiral 0 | both in main 34 (lo<0.4: 8) | main-spiral 0 | median dl 0.084 max dl 0.096 | D/r of those verts 1.06
+[   3.2s]    arm 5: coil-fused 34 (l 0.08..0.58 of 1.88), arm-fused 0
+[   3.3s]    arm 6 Lmain 0.89 L 2.14: both in spiral 0 | both in main 3 (lo<0.4: 3) | main-spiral 0 | median dl 0.080 max dl 0.080 | D/r of those verts 0.76
+[   3.3s]    arm 6: coil-fused 3 (l 0.14..0.25 of 2.14), arm-fused 0
+[   3.3s]    arm 7 Lmain 1.28 L 2.32: both in spiral 0 | both in main 1 (lo<0.4: 1) | main-spiral 0 | median dl 0.072 max dl 0.072 | D/r of those verts 0.69
+[   3.3s]    arm 7: coil-fused 1 (l 0.15..0.15 of 2.32), arm-fused 0
+[   3.3s] tentacle fields
+[   3.7s] sculpt + sockets
+[   4.7s] thickness
+[   5.3s] vertex groups 195
+[  35.1s] dense skin verts 1318754 attrs ['k_s', 'k_r', 'k_mt', 'k_under', 'k_thin', 'k_wave', 'k_vent'] vgroups 195
+[  37.4s] bead seeds 21492
+[  41.4s] bead lookup
+[  42.8s] beads + colour
+[  43.4s] suckers 755 verts 226141
+[  43.5s] eyes
+Info: Saved as "kraken_model_std.blend"
+[  44.6s] saved. skin verts 1318754 skin polys 1318752 suckers 755 beads 21492
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

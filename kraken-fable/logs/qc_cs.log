@@ -1,0 +1,18 @@
+00:00.640  blend            | Read blend: "~/zoyberg-work/kraken-fable/kraken_shots_std.blend"
+00:08.773  render           | Saved: '~/zoyberg-work/kraken-fable/renders/prev_cs_0006.png'
+00:14.071  render           | Saved: '~/zoyberg-work/kraken-fable/renders/prev_cs_0030.png'
+00:20.063  render           | Saved: '~/zoyberg-work/kraken-fable/renders/prev_cs_0058.png'
+00:24.593  render           | Saved: '~/zoyberg-work/kraken-fable/renders/prev_cs_0112.png'
+00:28.813  render           | Saved: '~/zoyberg-work/kraken-fable/renders/prev_cs_0150.png'
+00:36.154  render           | Saved: '~/zoyberg-work/kraken-fable/renders/prev_cs_0212.png'
+00:43.595  render           | Saved: '~/zoyberg-work/kraken-fable/renders/prev_cs_0244.png'
+00:50.990  render           | Saved: '~/zoyberg-work/kraken-fable/renders/prev_cs_0270.png'
+00:58.160  render           | Saved: '~/zoyberg-work/kraken-fable/renders/prev_cs_0325.png'
+01:06.280  render           | Saved: '~/zoyberg-work/kraken-fable/renders/prev_cs_0365.png'
+01:13.462  render           | Saved: '~/zoyberg-work/kraken-fable/renders/prev_cs_0445.png'
+01:20.700  render           | Saved: '~/zoyberg-work/kraken-fable/renders/prev_cs_0482.png'
+PREV times ['7.2', '5.3', '6.0', '4.5', '4.2', '7.4', '7.4', '7.4', '7.2', '8.1', '7.2', '7.2']
+SHEET ~/zoyberg-work/kraken-fable/renders/sheet_cs.png
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

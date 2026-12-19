@@ -1,0 +1,21 @@
+FIT start 0.7407 {'front': 0.738603816556817, 'back': 0.6846977433701202, 'left': 0.7676360094615278, 'right': 0.7719249349684132} eval 0.021s
+FIT sweep 0 scale 1.00 improved 85  obj 0.8066  iou 0.8066  {'front': 0.779, 'back': 0.742, 'left': 0.851, 'right': 0.854}  t=3s
+FIT sweep 1 scale 1.00 improved 69  obj 0.8407  iou 0.8407  {'front': 0.788, 'back': 0.803, 'left': 0.887, 'right': 0.885}  t=6s
+FIT sweep 2 scale 1.00 improved 55  obj 0.8556  iou 0.8556  {'front': 0.805, 'back': 0.798, 'left': 0.909, 'right': 0.91}  t=10s
+FIT sweep 3 scale 1.00 improved 35  obj 0.8647  iou 0.8647  {'front': 0.819, 'back': 0.792, 'left': 0.923, 'right': 0.925}  t=13s
+FIT sweep 4 scale 1.00 improved 27  obj 0.8705  iou 0.8705  {'front': 0.836, 'back': 0.778, 'left': 0.934, 'right': 0.935}  t=16s
+FIT sweep 5 scale 1.00 improved 22  obj 0.8745  iou 0.8745  {'front': 0.862, 'back': 0.752, 'left': 0.941, 'right': 0.942}  t=19s
+FIT sweep 6 scale 1.00 improved 21  obj 0.8770  iou 0.8770  {'front': 0.867, 'back': 0.753, 'left': 0.943, 'right': 0.945}  t=23s
+FIT sweep 7 scale 1.00 improved 11  obj 0.8789  iou 0.8789  {'front': 0.873, 'back': 0.748, 'left': 0.947, 'right': 0.949}  t=26s
+FIT sweep 8 scale 1.00 improved 8  obj 0.8798  iou 0.8798  {'front': 0.875, 'back': 0.745, 'left': 0.949, 'right': 0.95}  t=29s
+FIT sweep 9 scale 1.00 improved 7  obj 0.8803  iou 0.8803  {'front': 0.874, 'back': 0.746, 'left': 0.949, 'right': 0.951}  t=33s
+FIT sweep 10 scale 1.00 improved 2  obj 0.8805  iou 0.8805  {'front': 0.874, 'back': 0.746, 'left': 0.95, 'right': 0.952}  t=36s
+FIT sweep 11 scale 0.50 improved 25  obj 0.8829  iou 0.8829  {'front': 0.878, 'back': 0.747, 'left': 0.953, 'right': 0.954}  t=39s
+FIT sweep 12 scale 0.50 improved 7  obj 0.8833  iou 0.8833  {'front': 0.88, 'back': 0.744, 'left': 0.954, 'right': 0.955}  t=42s
+FIT sweep 13 scale 0.50 improved 1  obj 0.8833  iou 0.8833  {'front': 0.88, 'back': 0.744, 'left': 0.954, 'right': 0.955}  t=45s
+FIT sweep 14 scale 0.25 improved 27  obj 0.8846  iou 0.8846  {'front': 0.881, 'back': 0.749, 'left': 0.953, 'right': 0.955}  t=49s
+FIT sweep 15 scale 0.25 improved 9  obj 0.8849  iou 0.8849  {'front': 0.884, 'back': 0.747, 'left': 0.954, 'right': 0.955}  t=52s
+FIT done (0.8849472570525262, {'front': 0.8841920680520837, 'back': 0.7472729751840742, 'left': 0.9535181131797054, 'right': 0.9548058717942414})
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

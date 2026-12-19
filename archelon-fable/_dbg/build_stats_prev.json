@@ -1,0 +1,43 @@
+{
+ "lines_of_code": 2747,
+ "bones": 223,
+ "blobs": 62,
+ "strokes": {
+  "03_forms": 9709,
+  "04_detail": 10946,
+  "05_fine_detail": 176497
+ },
+ "strokes_total": 197152,
+ "final_vertices": 738584,
+ "length_m": 4.6,
+ "accuracy_per_pass": {
+  "01_bones": 35.89,
+  "02_blobs": 78.33,
+  "03_forms": 87.31,
+  "04_detail": 87.25,
+  "05_fine_detail": 87.55,
+  "06_paint": 87.55
+ },
+ "accuracy_per_view_final": {
+  "front": 91.04,
+  "left": 93.43,
+  "back": 71.65,
+  "right": 94.1
+ },
+ "time_per_pass_s": {
+  "01_bones": 0.3,
+  "02_blobs": 0.0,
+  "03_forms": 26.9,
+  "04_detail": 4.0,
+  "05_fine_detail": 6.2,
+  "06_paint": 1.9,
+  "accuracy": 32.7,
+  "07_alive": 0.1
+ },
+ "build_seconds": 73.6,
+ "bones_inside_pct": 100.0,
+ "bones_trimmed": 10,
+ "paint_layers": 5,
+ "voxel_size": 0.0078,
+ "marine_snow": 1080
+}

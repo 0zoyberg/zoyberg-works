@@ -1,0 +1,21 @@
+~/zoyberg-work/kraken-fable/klabels.py:15: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new("txt"); m.use_nodes = True; t = m.node_tree; t.nodes.clear()
+00:03.196  render           | Saved: '~/zoyberg-work/kraken-fable/labels/st_01.png'
+00:03.701  render           | Saved: '~/zoyberg-work/kraken-fable/labels/st_02.png'
+00:04.358  render           | Saved: '~/zoyberg-work/kraken-fable/labels/st_03.png'
+00:04.683  render           | Saved: '~/zoyberg-work/kraken-fable/labels/st_04.png'
+00:04.814  render           | Saved: '~/zoyberg-work/kraken-fable/labels/st_05.png'
+00:05.344  render           | Saved: '~/zoyberg-work/kraken-fable/labels/st_06.png'
+00:06.079  render           | Saved: '~/zoyberg-work/kraken-fable/labels/st_07.png'
+00:06.752  render           | Saved: '~/zoyberg-work/kraken-fable/labels/st_08.png'
+00:07.270  render           | Saved: '~/zoyberg-work/kraken-fable/labels/concept.png'
+00:07.702  render           | Saved: '~/zoyberg-work/kraken-fable/labels/render.png'
+00:07.886  render           | Saved: '~/zoyberg-work/kraken-fable/labels/front.png'
+00:08.580  render           | Saved: '~/zoyberg-work/kraken-fable/labels/side.png'
+00:09.048  render           | Saved: '~/zoyberg-work/kraken-fable/labels/back.png'
+00:09.776  render           | Saved: '~/zoyberg-work/kraken-fable/labels/q34.png'
+00:10.724  render           | Saved: '~/zoyberg-work/kraken-fable/labels/turn.png'
+LABELS DONE
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

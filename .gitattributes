@@ -1,0 +1,3 @@
+* filter=anon
+*.mp4 -filter
+*.blend -filter

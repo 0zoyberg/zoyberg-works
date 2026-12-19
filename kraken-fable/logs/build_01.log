@@ -1,0 +1,18 @@
+[   0.1s] centrelines [np.float64(1.71), np.float64(1.17), np.float64(1.09), np.float64(1.74), np.float64(1.74), np.float64(1.08), np.float64(1.18), np.float64(1.69)]
+[   0.2s] blockout verts 44712
+[   0.4s] remeshed base verts 218528 polys 218526
+[   1.1s] tentacle fields
+[   1.3s] sculpt + sockets
+[   1.9s] thickness
+[   2.4s] vertex groups 195
+[  23.5s] dense skin verts 874106 attrs ['k_s', 'k_r', 'k_mt', 'k_under', 'k_thin', 'k_wave'] vgroups 195
+[  25.4s] bead seeds 14337
+[  28.2s] bead lookup
+[  29.1s] beads + colour
+[  29.5s] suckers 546 verts 144966
+[  29.6s] eyes
+Info: Saved as "kraken_model_std.blend"
+[  30.4s] saved. skin verts 874106 skin polys 874104 suckers 546 beads 14337
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

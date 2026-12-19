@@ -1,0 +1,589 @@
+00:00.406  blend            | Read blend: "~/zoyberg-work/kraken-fable/kraken_rigged_std.blend"
+~/zoyberg-work/kraken-fable/kreplay.py:30: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  wd = bpy.data.worlds.new("replay"); wd.use_nodes = True; nt = wd.node_tree; nt.nodes.clear()
+[  16.5s] skin states (1071618, 3) max bead offset 0.008556962013244629
+[  20.5s] blobs 198 of 198 radius 0.010674066197894076 0.4071191792304699
+~/zoyberg-work/kraken-fable/kreplay.py:86: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  clay = bpy.data.materials.new("replay_clay"); clay.use_nodes = True
+[  20.5s] suckers 820
+[  20.6s] setup done
+00:22.453  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0000.png'
+FRAME 0 0.7s
+00:22.666  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0002.png'
+FRAME 2 0.2s
+00:22.890  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0004.png'
+FRAME 4 0.2s
+00:23.127  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0006.png'
+FRAME 6 0.2s
+00:23.363  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0008.png'
+FRAME 8 0.2s
+00:23.600  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0010.png'
+FRAME 10 0.2s
+00:23.830  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0012.png'
+FRAME 12 0.2s
+00:24.065  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0014.png'
+FRAME 14 0.2s
+00:24.303  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0016.png'
+FRAME 16 0.2s
+00:24.540  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0018.png'
+FRAME 18 0.2s
+00:24.785  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0020.png'
+FRAME 20 0.2s
+00:25.030  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0022.png'
+FRAME 22 0.2s
+00:25.287  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0024.png'
+FRAME 24 0.3s
+00:25.538  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0026.png'
+FRAME 26 0.3s
+00:25.789  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0028.png'
+FRAME 28 0.3s
+00:26.044  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0030.png'
+FRAME 30 0.3s
+00:26.299  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0032.png'
+FRAME 32 0.3s
+00:26.559  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0034.png'
+FRAME 34 0.3s
+00:26.814  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0036.png'
+FRAME 36 0.3s
+00:27.078  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0038.png'
+FRAME 38 0.3s
+00:27.339  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0040.png'
+FRAME 40 0.3s
+00:27.600  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0042.png'
+FRAME 42 0.3s
+00:27.857  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0044.png'
+FRAME 44 0.3s
+00:28.126  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0046.png'
+FRAME 46 0.3s
+00:28.402  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0048.png'
+FRAME 48 0.3s
+00:28.667  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0050.png'
+FRAME 50 0.3s
+00:28.926  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0052.png'
+FRAME 52 0.3s
+00:29.186  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0054.png'
+FRAME 54 0.3s
+00:29.448  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0056.png'
+FRAME 56 0.3s
+00:29.721  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0058.png'
+FRAME 58 0.3s
+00:29.984  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0060.png'
+FRAME 60 0.3s
+00:30.248  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0062.png'
+FRAME 62 0.3s
+00:30.519  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0064.png'
+FRAME 64 0.3s
+00:30.782  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0066.png'
+FRAME 66 0.3s
+00:31.050  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0068.png'
+FRAME 68 0.3s
+00:31.321  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0070.png'
+FRAME 70 0.3s
+00:31.585  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0072.png'
+FRAME 72 0.3s
+00:31.848  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0074.png'
+FRAME 74 0.3s
+00:32.116  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0076.png'
+FRAME 76 0.3s
+00:32.381  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0078.png'
+FRAME 78 0.3s
+00:32.648  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0080.png'
+FRAME 80 0.3s
+00:32.916  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0082.png'
+FRAME 82 0.3s
+00:33.911  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0084.png'
+FRAME 84 1.0s
+00:34.868  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0086.png'
+FRAME 86 1.0s
+00:35.811  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0088.png'
+FRAME 88 0.9s
+00:36.782  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0090.png'
+FRAME 90 1.0s
+00:37.728  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0092.png'
+FRAME 92 0.9s
+00:38.695  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0094.png'
+FRAME 94 1.0s
+00:39.843  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0096.png'
+FRAME 96 1.1s
+00:41.201  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0098.png'
+FRAME 98 1.4s
+00:42.426  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0100.png'
+FRAME 100 1.2s
+00:43.645  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0102.png'
+FRAME 102 1.2s
+00:44.874  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0104.png'
+FRAME 104 1.2s
+00:46.084  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0106.png'
+FRAME 106 1.2s
+00:47.326  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0108.png'
+FRAME 108 1.2s
+00:48.586  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0110.png'
+FRAME 110 1.3s
+00:49.828  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0112.png'
+FRAME 112 1.2s
+00:51.068  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0114.png'
+FRAME 114 1.2s
+00:52.312  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0116.png'
+FRAME 116 1.2s
+00:53.554  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0118.png'
+FRAME 118 1.2s
+00:54.811  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0120.png'
+FRAME 120 1.3s
+00:56.050  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0122.png'
+FRAME 122 1.2s
+00:57.275  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0124.png'
+FRAME 124 1.2s
+00:58.514  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0126.png'
+FRAME 126 1.2s
+00:59.792  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0128.png'
+FRAME 128 1.3s
+01:01.026  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0130.png'
+FRAME 130 1.2s
+01:02.269  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0132.png'
+FRAME 132 1.2s
+01:03.484  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0134.png'
+FRAME 134 1.2s
+01:04.726  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0136.png'
+FRAME 136 1.2s
+01:05.990  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0138.png'
+FRAME 138 1.3s
+01:07.846  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0140.png'
+FRAME 140 1.9s
+01:09.883  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0142.png'
+FRAME 142 2.0s
+01:11.926  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0144.png'
+FRAME 144 2.0s
+01:14.041  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0146.png'
+FRAME 146 2.1s
+01:16.084  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0148.png'
+FRAME 148 2.0s
+01:18.142  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0150.png'
+FRAME 150 2.1s
+01:20.375  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0152.png'
+FRAME 152 2.2s
+01:22.483  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0154.png'
+FRAME 154 2.1s
+01:24.530  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0156.png'
+FRAME 156 2.0s
+01:26.555  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0158.png'
+FRAME 158 2.0s
+01:28.571  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0160.png'
+FRAME 160 2.0s
+01:30.619  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0162.png'
+FRAME 162 2.0s
+01:32.629  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0164.png'
+FRAME 164 2.0s
+01:34.374  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0166.png'
+FRAME 166 1.7s
+01:35.964  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0168.png'
+FRAME 168 1.6s
+01:37.532  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0170.png'
+FRAME 170 1.6s
+01:39.095  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0172.png'
+FRAME 172 1.6s
+01:40.673  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0174.png'
+FRAME 174 1.6s
+01:42.237  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0176.png'
+FRAME 176 1.6s
+01:43.800  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0178.png'
+FRAME 178 1.6s
+01:45.368  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0180.png'
+FRAME 180 1.6s
+01:46.937  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0182.png'
+FRAME 182 1.6s
+01:48.508  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0184.png'
+FRAME 184 1.6s
+01:50.075  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0186.png'
+FRAME 186 1.6s
+01:51.640  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0188.png'
+FRAME 188 1.6s
+01:53.211  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0190.png'
+FRAME 190 1.6s
+01:54.741  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0192.png'
+FRAME 192 1.5s
+01:56.381  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0194.png'
+FRAME 194 1.6s
+01:58.041  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0196.png'
+FRAME 196 1.7s
+01:59.683  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0198.png'
+FRAME 198 1.6s
+02:01.333  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0200.png'
+FRAME 200 1.6s
+02:02.979  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0202.png'
+FRAME 202 1.6s
+02:04.634  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0204.png'
+FRAME 204 1.7s
+02:06.289  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0206.png'
+FRAME 206 1.7s
+02:07.954  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0208.png'
+FRAME 208 1.7s
+02:09.621  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0210.png'
+FRAME 210 1.7s
+02:11.285  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0212.png'
+FRAME 212 1.7s
+02:12.967  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0214.png'
+FRAME 214 1.7s
+02:14.644  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0216.png'
+FRAME 216 1.7s
+02:16.309  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0218.png'
+FRAME 218 1.7s
+02:17.979  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0220.png'
+FRAME 220 1.7s
+02:19.691  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0222.png'
+FRAME 222 1.7s
+02:21.460  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0224.png'
+FRAME 224 1.8s
+02:23.126  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0226.png'
+FRAME 226 1.7s
+02:24.798  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0228.png'
+FRAME 228 1.7s
+02:26.485  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0230.png'
+FRAME 230 1.7s
+02:28.178  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0232.png'
+FRAME 232 1.7s
+02:29.855  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0234.png'
+FRAME 234 1.7s
+02:31.529  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0236.png'
+FRAME 236 1.7s
+02:33.210  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0238.png'
+FRAME 238 1.7s
+02:34.893  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0240.png'
+FRAME 240 1.7s
+02:36.574  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0242.png'
+FRAME 242 1.7s
+02:38.255  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0244.png'
+FRAME 244 1.7s
+02:39.964  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0246.png'
+FRAME 246 1.7s
+02:41.647  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0248.png'
+FRAME 248 1.7s
+02:43.339  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0250.png'
+FRAME 250 1.7s
+02:45.035  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0252.png'
+FRAME 252 1.7s
+02:46.741  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0254.png'
+FRAME 254 1.7s
+02:48.433  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0256.png'
+FRAME 256 1.7s
+02:50.144  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0258.png'
+FRAME 258 1.7s
+02:51.844  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0260.png'
+FRAME 260 1.7s
+02:53.544  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0262.png'
+FRAME 262 1.7s
+02:55.246  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0264.png'
+FRAME 264 1.7s
+02:56.955  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0266.png'
+FRAME 266 1.7s
+02:58.710  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0268.png'
+FRAME 268 1.8s
+03:00.469  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0270.png'
+FRAME 270 1.8s
+03:02.213  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0272.png'
+FRAME 272 1.7s
+03:03.938  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0274.png'
+FRAME 274 1.7s
+03:05.660  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0276.png'
+FRAME 276 1.7s
+03:07.515  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0278.png'
+FRAME 278 1.9s
+03:09.495  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0280.png'
+FRAME 280 2.0s
+03:11.243  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0282.png'
+FRAME 282 1.7s
+03:12.972  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0284.png'
+FRAME 284 1.7s
+03:14.707  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0286.png'
+FRAME 286 1.7s
+03:16.428  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0288.png'
+FRAME 288 1.7s
+03:18.198  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0290.png'
+FRAME 290 1.8s
+03:20.008  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0292.png'
+FRAME 292 1.8s
+03:21.835  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0294.png'
+FRAME 294 1.8s
+03:23.574  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0296.png'
+FRAME 296 1.7s
+03:25.313  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0298.png'
+FRAME 298 1.7s
+03:27.039  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0300.png'
+FRAME 300 1.7s
+03:28.783  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0302.png'
+FRAME 302 1.7s
+03:30.533  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0304.png'
+FRAME 304 1.8s
+03:32.334  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0306.png'
+FRAME 306 1.8s
+03:34.091  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0308.png'
+FRAME 308 1.8s
+03:35.845  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0310.png'
+FRAME 310 1.7s
+03:37.588  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0312.png'
+FRAME 312 1.7s
+03:39.346  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0314.png'
+FRAME 314 1.8s
+03:41.106  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0316.png'
+FRAME 316 1.8s
+03:43.218  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0318.png'
+FRAME 318 2.1s
+03:45.224  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0320.png'
+FRAME 320 2.0s
+03:47.259  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0322.png'
+FRAME 322 2.0s
+03:49.273  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0324.png'
+FRAME 324 2.0s
+03:51.327  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0326.png'
+FRAME 326 2.0s
+03:53.333  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0328.png'
+FRAME 328 2.0s
+03:55.396  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0330.png'
+FRAME 330 2.1s
+03:57.451  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0332.png'
+FRAME 332 2.1s
+03:59.460  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0334.png'
+FRAME 334 2.0s
+04:01.478  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0336.png'
+FRAME 336 2.0s
+04:03.483  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0338.png'
+FRAME 338 2.0s
+04:05.517  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0340.png'
+FRAME 340 2.0s
+04:07.554  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0342.png'
+FRAME 342 2.0s
+04:09.539  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0344.png'
+FRAME 344 2.0s
+04:11.515  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0346.png'
+FRAME 346 2.0s
+04:13.477  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0348.png'
+FRAME 348 2.0s
+04:15.465  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0350.png'
+FRAME 350 2.0s
+04:17.440  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0352.png'
+FRAME 352 2.0s
+04:19.443  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0354.png'
+FRAME 354 2.0s
+04:21.452  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0356.png'
+FRAME 356 2.0s
+04:23.431  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0358.png'
+FRAME 358 2.0s
+04:25.426  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0360.png'
+FRAME 360 2.0s
+04:27.457  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0362.png'
+FRAME 362 2.0s
+04:29.474  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0364.png'
+FRAME 364 2.0s
+04:31.494  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0366.png'
+FRAME 366 2.0s
+04:33.517  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0368.png'
+FRAME 368 2.0s
+04:35.561  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0370.png'
+FRAME 370 2.0s
+04:37.611  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0372.png'
+FRAME 372 2.0s
+04:39.685  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0374.png'
+FRAME 374 2.1s
+04:41.774  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0376.png'
+FRAME 376 2.1s
+04:43.848  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0378.png'
+FRAME 378 2.1s
+04:45.899  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0380.png'
+FRAME 380 2.1s
+04:47.984  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0382.png'
+FRAME 382 2.1s
+04:50.086  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0384.png'
+FRAME 384 2.1s
+04:52.161  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0386.png'
+FRAME 386 2.1s
+04:54.223  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0388.png'
+FRAME 388 2.1s
+04:56.307  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0390.png'
+FRAME 390 2.1s
+04:58.405  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0392.png'
+FRAME 392 2.1s
+05:00.472  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0394.png'
+FRAME 394 2.1s
+05:02.539  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0396.png'
+FRAME 396 2.1s
+05:04.614  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0398.png'
+FRAME 398 2.1s
+05:06.726  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0400.png'
+FRAME 400 2.1s
+05:08.806  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0402.png'
+FRAME 402 2.1s
+05:10.878  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0404.png'
+FRAME 404 2.1s
+05:12.956  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0406.png'
+FRAME 406 2.1s
+05:15.533  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0408.png'
+FRAME 408 2.6s
+05:17.608  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0410.png'
+FRAME 410 2.1s
+05:19.682  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0412.png'
+FRAME 412 2.1s
+05:21.782  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0414.png'
+FRAME 414 2.1s
+05:23.881  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0416.png'
+FRAME 416 2.1s
+05:25.978  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0418.png'
+FRAME 418 2.1s
+05:28.042  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0420.png'
+FRAME 420 2.1s
+05:30.119  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0422.png'
+FRAME 422 2.1s
+05:32.194  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0424.png'
+FRAME 424 2.1s
+05:34.267  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0426.png'
+FRAME 426 2.1s
+05:36.345  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0428.png'
+FRAME 428 2.1s
+05:38.419  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0430.png'
+FRAME 430 2.1s
+05:40.505  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0432.png'
+FRAME 432 2.1s
+05:42.625  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0434.png'
+FRAME 434 2.1s
+05:44.707  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0436.png'
+FRAME 436 2.1s
+05:46.819  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0438.png'
+FRAME 438 2.1s
+05:48.885  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0440.png'
+FRAME 440 2.1s
+05:51.000  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0442.png'
+FRAME 442 2.1s
+05:53.064  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0444.png'
+FRAME 444 2.1s
+05:55.134  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0446.png'
+FRAME 446 2.1s
+05:57.211  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0448.png'
+FRAME 448 2.1s
+05:59.289  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0450.png'
+FRAME 450 2.1s
+06:01.367  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0452.png'
+FRAME 452 2.1s
+06:03.489  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0454.png'
+FRAME 454 2.1s
+06:05.590  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0456.png'
+FRAME 456 2.1s
+06:07.683  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0458.png'
+FRAME 458 2.1s
+06:09.816  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0460.png'
+FRAME 460 2.1s
+06:11.934  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0462.png'
+FRAME 462 2.1s
+06:13.994  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0464.png'
+FRAME 464 2.1s
+06:16.213  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0466.png'
+FRAME 466 2.2s
+06:18.269  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0468.png'
+FRAME 468 2.1s
+06:20.346  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0470.png'
+FRAME 470 2.1s
+06:22.415  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0472.png'
+FRAME 472 2.1s
+06:24.466  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0474.png'
+FRAME 474 2.1s
+06:26.512  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0476.png'
+FRAME 476 2.0s
+06:28.532  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0478.png'
+FRAME 478 2.0s
+06:30.570  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0480.png'
+FRAME 480 2.0s
+06:32.547  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0482.png'
+FRAME 482 2.0s
+06:34.532  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0484.png'
+FRAME 484 2.0s
+06:36.541  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0486.png'
+FRAME 486 2.0s
+06:38.571  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0488.png'
+FRAME 488 2.0s
+06:40.545  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0490.png'
+FRAME 490 2.0s
+06:42.522  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0492.png'
+FRAME 492 2.0s
+06:44.542  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0494.png'
+FRAME 494 2.0s
+06:46.566  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0496.png'
+FRAME 496 2.0s
+06:48.575  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0498.png'
+FRAME 498 2.0s
+06:50.604  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0500.png'
+FRAME 500 2.0s
+06:52.680  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0502.png'
+FRAME 502 2.1s
+06:54.718  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0504.png'
+FRAME 504 2.0s
+06:56.768  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0506.png'
+FRAME 506 2.0s
+06:58.799  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0508.png'
+FRAME 508 2.0s
+07:00.812  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0510.png'
+FRAME 510 2.0s
+07:02.846  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0512.png'
+FRAME 512 2.0s
+07:04.852  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0514.png'
+FRAME 514 2.0s
+07:06.907  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0516.png'
+FRAME 516 2.1s
+07:08.940  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0518.png'
+FRAME 518 2.0s
+07:11.000  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0520.png'
+FRAME 520 2.1s
+07:13.030  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0522.png'
+FRAME 522 2.0s
+07:15.010  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0524.png'
+FRAME 524 2.0s
+07:17.035  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0526.png'
+FRAME 526 2.0s
+07:19.062  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0528.png'
+FRAME 528 2.0s
+07:21.128  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0530.png'
+FRAME 530 2.1s
+07:23.161  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0532.png'
+FRAME 532 2.0s
+07:25.236  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0534.png'
+FRAME 534 2.1s
+07:27.241  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0536.png'
+FRAME 536 2.0s
+07:29.207  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0538.png'
+FRAME 538 2.0s
+07:31.199  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0540.png'
+FRAME 540 2.0s
+07:33.313  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0542.png'
+FRAME 542 2.1s
+07:35.376  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0544.png'
+FRAME 544 2.1s
+07:37.407  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0546.png'
+FRAME 546 2.0s
+07:39.469  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0548.png'
+FRAME 548 2.1s
+07:41.596  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0550.png'
+FRAME 550 2.1s
+07:43.644  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0552.png'
+FRAME 552 2.0s
+07:45.722  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0554.png'
+FRAME 554 2.1s
+07:47.820  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0556.png'
+FRAME 556 2.1s
+07:49.928  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0558.png'
+FRAME 558 2.1s
+07:52.010  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0560.png'
+FRAME 560 2.1s
+07:54.098  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0562.png'
+FRAME 562 2.1s
+07:56.199  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0564.png'
+FRAME 564 2.1s
+07:58.300  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0566.png'
+FRAME 566 2.1s
+08:00.382  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0568.png'
+FRAME 568 2.1s
+08:02.465  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0570.png'
+FRAME 570 2.1s
+08:04.544  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0572.png'
+FRAME 572 2.1s
+08:06.627  render           | Saved: '~/zoyberg-work/kraken-fable/replay/v_0574.png'
+FRAME 574 2.1s
+[ 485.4s] REPLAY DONE
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

@@ -1,0 +1,128 @@
+[archelon     0.0s] eevee setting skipped: use_gtao 'SceneEEVEE' object has no attribute 'use_gtao'
+~/zoyberg-work/archelon-fable/build.py:1238: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w.use_nodes = True
+~/zoyberg-work/archelon-fable/build.py:566: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+[archelon     0.3s] 01_bones: 223 bones, 20016 vertices
+[archelon     0.3s] 02_blobs: 62 blobs
+[archelon     4.7s] removed 2 loose voxel specks (16 vertices)
+[archelon     4.7s] voxel remesh: 738584 verts, 738582 quads (voxel 0.0078) in 4.4s
+[archelon    10.2s] semantics in 9.9s
+[archelon    35.7s] fine pass: 8230 scale stamps, 177581 dabs total
+[archelon    35.7s] strokes: {'03_forms': 9709, '04_detail': 10946, '05_fine_detail': 177581} total 198236
+[archelon    35.7s] beak tip -> tail tip: 4.6119 m sculpted, scaled by 0.9974 to 4.6000 m
+[archelon    38.0s] bones inside the final skin: 99.14% of sampled vertices (worst protrusion 73.1 mm)
+[archelon    38.0s]   offenders: [(73, 'B_peripheral_10.R'), (69, 'B_caudal_01'), (18, 'B_skull_quadrate.L'), (18, 'B_skull_mandible'), (17, 'B_skull_quadrate.R'), (17, 'B_coracoid.L'), (13, 'B_caudal_02'), (8, 'B_coracoid.R'), (7, 'B_nuchal'), (6, 'B_pygal')]
+00:38.598  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_01_bones_037_front.png'
+00:38.649  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_01_bones_037_left.png'
+00:38.686  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_01_bones_037_back.png'
+00:38.740  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_01_bones_037_right.png'
+[archelon    38.3s] accuracy 01_bones_037     11.77%  {'front': 17.0, 'left': 6.2, 'back': 17.6, 'right': 6.2}
+00:38.786  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_01_bones_074_front.png'
+00:38.825  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_01_bones_074_left.png'
+00:38.865  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_01_bones_074_back.png'
+00:38.904  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_01_bones_074_right.png'
+[archelon    38.5s] accuracy 01_bones_074     27.91%  {'front': 36.2, 'left': 18.9, 'back': 37.6, 'right': 18.9}
+00:38.952  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_01_bones_111_front.png'
+00:38.996  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_01_bones_111_left.png'
+00:39.039  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_01_bones_111_back.png'
+00:39.083  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_01_bones_111_right.png'
+[archelon    38.7s] accuracy 01_bones_111     27.42%  {'front': 27.4, 'left': 28.7, 'back': 24.9, 'right': 28.6}
+00:39.134  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_01_bones_148_front.png'
+00:39.179  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_01_bones_148_left.png'
+00:39.222  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_01_bones_148_back.png'
+00:39.270  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_01_bones_148_right.png'
+[archelon    38.8s] accuracy 01_bones_148     32.21%  {'front': 38.1, 'left': 28.7, 'back': 33.4, 'right': 28.6}
+00:39.324  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_01_bones_185_front.png'
+00:39.372  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_01_bones_185_left.png'
+00:39.420  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_01_bones_185_back.png'
+00:39.469  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_01_bones_185_right.png'
+[archelon    39.0s] accuracy 01_bones_185     35.04%  {'front': 41.4, 'left': 30.8, 'back': 37.1, 'right': 30.9}
+00:39.527  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_01_bones_223_front.png'
+00:39.583  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_01_bones_223_left.png'
+00:39.637  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_01_bones_223_back.png'
+00:39.692  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_01_bones_223_right.png'
+[archelon    39.3s] accuracy 01_bones_223     36.22%  {'front': 43.6, 'left': 31.1, 'back': 39.0, 'right': 31.2}
+00:39.771  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_02_blobs_015_front.png'
+00:39.822  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_02_blobs_015_left.png'
+00:39.873  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_02_blobs_015_back.png'
+00:39.925  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_02_blobs_015_right.png'
+[archelon    39.5s] accuracy 02_blobs_015     55.27%  {'front': 63.4, 'left': 50.0, 'back': 57.7, 'right': 50.0}
+00:39.985  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_02_blobs_031_front.png'
+00:40.035  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_02_blobs_031_left.png'
+00:40.088  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_02_blobs_031_back.png'
+00:40.140  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_02_blobs_031_right.png'
+[archelon    39.7s] accuracy 02_blobs_031     66.96%  {'front': 67.8, 'left': 69.0, 'back': 61.9, 'right': 69.1}
+00:40.198  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_02_blobs_046_front.png'
+00:40.250  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_02_blobs_046_left.png'
+00:40.299  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_02_blobs_046_back.png'
+00:40.352  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_02_blobs_046_right.png'
+[archelon    39.9s] accuracy 02_blobs_046     75.77%  {'front': 78.9, 'left': 78.9, 'back': 66.6, 'right': 78.7}
+00:40.411  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_02_blobs_062_front.png'
+00:40.467  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_02_blobs_062_left.png'
+00:40.523  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_02_blobs_062_back.png'
+00:40.581  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_02_blobs_062_right.png'
+[archelon    40.2s] accuracy 02_blobs_062     78.31%  {'front': 81.5, 'left': 81.3, 'back': 69.3, 'right': 81.1}
+00:40.701  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_03_forms_front.png'
+00:40.787  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_03_forms_left.png'
+00:40.870  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_03_forms_back.png'
+00:40.943  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_03_forms_right.png'
+[archelon    40.5s] accuracy 03_forms         87.44%  {'front': 89.8, 'left': 94.3, 'back': 71.2, 'right': 94.5}
+00:41.082  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_04_detail_405_front.png'
+00:41.148  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_04_detail_405_left.png'
+00:41.217  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_04_detail_405_back.png'
+00:41.288  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_04_detail_405_right.png'
+[archelon    40.9s] accuracy 04_detail_405    87.76%  {'front': 90.5, 'left': 94.4, 'back': 71.7, 'right': 94.5}
+00:41.368  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_04_detail_420_front.png'
+00:41.435  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_04_detail_420_left.png'
+00:41.499  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_04_detail_420_back.png'
+00:41.572  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_04_detail_420_right.png'
+[archelon    41.1s] accuracy 04_detail_420    87.91%  {'front': 90.5, 'left': 94.5, 'back': 71.8, 'right': 94.8}
+00:41.650  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_04_detail_435_front.png'
+00:41.713  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_04_detail_435_left.png'
+00:41.785  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_04_detail_435_back.png'
+00:41.853  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_04_detail_435_right.png'
+[archelon    41.4s] accuracy 04_detail_435    87.58%  {'front': 91.3, 'left': 93.3, 'back': 71.8, 'right': 94.0}
+00:41.926  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_04_detail_450_front.png'
+00:41.991  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_04_detail_450_left.png'
+00:42.060  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_04_detail_450_back.png'
+00:42.136  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_04_detail_450_right.png'
+[archelon    41.7s] accuracy 04_detail_450    87.56%  {'front': 91.2, 'left': 93.4, 'back': 71.7, 'right': 94.0}
+00:42.239  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_05_fine_472_front.png'
+00:42.313  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_05_fine_472_left.png'
+00:42.382  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_05_fine_472_back.png'
+00:42.449  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_05_fine_472_right.png'
+[archelon    42.0s] accuracy 05_fine_472      87.26%  {'front': 91.2, 'left': 92.7, 'back': 71.6, 'right': 93.5}
+00:42.536  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_05_fine_495_front.png'
+00:42.611  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_05_fine_495_left.png'
+00:42.693  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_05_fine_495_back.png'
+00:42.761  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_05_fine_495_right.png'
+[archelon    42.4s] accuracy 05_fine_495      87.20%  {'front': 91.1, 'left': 92.7, 'back': 71.6, 'right': 93.4}
+00:42.861  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_06_paint_front.png'
+00:42.936  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_06_paint_left.png'
+00:43.013  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_06_paint_back.png'
+00:43.086  render           | Saved: '~/zoyberg-work/archelon-fable/_dbg/sil_06_paint_right.png'
+[archelon    42.7s] accuracy 06_paint         87.20%  {'front': 91.1, 'left': 92.7, 'back': 71.6, 'right': 93.4}
+[archelon    42.7s] sea built
+[archelon    42.7s] camera built
+[archelon    42.8s] animation built
+Info: Saved as "archelon.blend"
+[archelon    43.0s] saved archelon.blend
+[archelon    43.0s] stats: {'lines_of_code': 2734, 'bones': 223, 'blobs': 62, 'strokes': {'03_forms': 9709, '04_detail': 10946, '05_fine_detail': 177581}, 'strokes_total': 198236, 'final_vertices': 738584, 'length_m': 4.6, 'accuracy_per_pass': {'01_bones': 36.22, '02_blobs': 78.31, '03_forms': 87.44, '04_detail': 87.56, '05_fine_detail': 87.2, '06_paint': 87.2}, 'accuracy_per_view_final': {'front': 91.11, 'left': 92.71, 'back': 71.56, 'right': 93.42}, 'time_per_pass_s': {'01_bones': 0.2, '02_blobs': 0.0, '03_forms': 25.9, '04_detail': 3.9, '05_fine_detail': 5.6, '06_paint': 1.7, 'accuracy': 4.7, '07_alive': 0.1}, 'build_seconds': 43.0, 'bones_inside_pct': 99.14, 'paint_layers': 5, 'voxel_size': 0.0078, 'marine_snow': 1427}
+00:45.495  render           | Saved: '~/zoyberg-work/archelon-fable/still_bones.png'
+[archelon    45.1s] rendered still_bones.png in 2.0s
+00:46.961  render           | Saved: '~/zoyberg-work/archelon-fable/still_blobs.png'
+[archelon    46.5s] rendered still_blobs.png in 1.4s
+00:50.141  render           | Saved: '~/zoyberg-work/archelon-fable/still_clay.png'
+[archelon    49.7s] rendered still_clay.png in 3.2s
+00:53.970  render           | Saved: '~/zoyberg-work/archelon-fable/closeup_head.png'
+[archelon    53.5s] rendered closeup_head.png in 3.8s
+00:56.945  render           | Saved: '~/zoyberg-work/archelon-fable/still_painted.png'
+[archelon    56.5s] rendered still_painted.png in 3.0s
+00:59.723  render           | Saved: '~/zoyberg-work/archelon-fable/still_alive.png'
+[archelon    59.3s] rendered still_alive.png in 2.8s
+[archelon    59.3s] build done in 59.3s
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit
+/Applications/Blender.app/Contents/MacOS/Blender -b -P build.py  62.97s user 8.12s system 117% cpu 1:00.34 total

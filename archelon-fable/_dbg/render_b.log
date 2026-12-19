@@ -1,0 +1,199 @@
+00:01.951  blend            | Read blend: "~/zoyberg-work/archelon-fable/archelon.blend"
+00:02.495  render           | Rendering animation (frames 1..899)
+00:02.495  render           | Rendering frame 1
+00:02.497  render           | Start rendering: Scene, ViewLayer
+00:02.497  render           | Engine: EEVEE
+00:05.403  render           | Fra: 1 | Rendering 1 / 20 samples
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+00:10.887  render           | Fra: 1 | Rendering 20 / 20 samples
+00:11.196  render           | Saved: '~/zoyberg-work/archelon-fable/film/frames/f_0001.png'
+00:11.196  render           | Time: 00:08.69 (Saving: 00:00.21)
+00:11.196  render           | Rendering frame 3
+00:11.197  render           | Rendering frame 3
+00:11.197  render           | Start rendering: Scene, ViewLayer
+00:11.197  render           | Engine: EEVEE
+00:11.277  render           | Fra: 3 | Rendering 1 / 20 samples
+00:13.064  render           | Fra: 3 | Rendering 20 / 20 samples
+00:13.254  render           | Saved: '~/zoyberg-work/archelon-fable/film/frames/f_0003.png'
+00:13.254  render           | Time: 00:02.05 (Saving: 00:00.08)
+00:13.254  render           | Rendering frame 5
+00:13.255  render           | Rendering frame 5
+00:13.255  render           | Start rendering: Scene, ViewLayer
+00:13.255  render           | Engine: EEVEE
+00:13.636  render           | Fra: 5 | Rendering 1 / 20 samples
+00:15.437  render           | Fra: 5 | Rendering 20 / 20 samples
+00:15.621  render           | Saved: '~/zoyberg-work/archelon-fable/film/frames/f_0005.png'
+00:15.621  render           | Time: 00:02.36 (Saving: 00:00.08)
+00:15.621  render           | Rendering frame 7
+00:15.621  render           | Rendering frame 7
+00:15.621  render           | Start rendering: Scene, ViewLayer
+00:15.621  render           | Engine: EEVEE
+00:15.706  render           | Fra: 7 | Rendering 1 / 20 samples
+00:25.579  render           | Fra: 7 | Rendering 20 / 20 samples
+00:26.322  render           | Saved: '~/zoyberg-work/archelon-fable/film/frames/f_0007.png'
+00:26.322  render           | Time: 00:10.70 (Saving: 00:00.08)
+00:26.322  render           | Rendering frame 9
+00:26.322  render           | Rendering frame 9
+00:26.323  render           | Start rendering: Scene, ViewLayer
+00:26.323  render           | Engine: EEVEE
+00:26.575  render           | Fra: 9 | Rendering 1 / 20 samples
+00:37.003  render           | Fra: 9 | Rendering 20 / 20 samples
+00:37.208  render           | Saved: '~/zoyberg-work/archelon-fable/film/frames/f_0009.png'
+00:37.209  render           | Time: 00:10.88 (Saving: 00:00.11)
+00:37.209  render           | Rendering frame 11
+00:37.210  render           | Rendering frame 11
+00:37.210  render           | Start rendering: Scene, ViewLayer
+00:37.210  render           | Engine: EEVEE
+00:37.301  render           | Fra: 11 | Rendering 1 / 20 samples
+00:42.543  render           | Fra: 11 | Rendering 20 / 20 samples
+00:43.027  render           | Saved: '~/zoyberg-work/archelon-fable/film/frames/f_0011.png'
+00:43.027  render           | Time: 00:05.81 (Saving: 00:00.09)
+00:43.027  render           | Rendering frame 13
+00:43.027  render           | Rendering frame 13
+00:43.027  render           | Start rendering: Scene, ViewLayer
+00:43.027  render           | Engine: EEVEE
+00:43.495  render           | Fra: 13 | Rendering 1 / 20 samples
+00:53.374  render           | Fra: 13 | Rendering 20 / 20 samples
+00:53.825  render           | Saved: '~/zoyberg-work/archelon-fable/film/frames/f_0013.png'
+00:53.825  render           | Time: 00:10.79 (Saving: 00:00.08)
+00:53.825  render           | Rendering frame 15
+00:53.825  render           | Rendering frame 15
+00:53.825  render           | Start rendering: Scene, ViewLayer
+00:53.825  render           | Engine: EEVEE
+00:54.076  render           | Fra: 15 | Rendering 1 / 20 samples
+01:01.526  render           | Fra: 15 | Rendering 20 / 20 samples
+01:01.950  render           | Saved: '~/zoyberg-work/archelon-fable/film/frames/f_0015.png'
+01:01.950  render           | Time: 00:08.12 (Saving: 00:00.10)
+01:01.950  render           | Rendering frame 17
+01:01.951  render           | Rendering frame 17
+01:01.951  render           | Start rendering: Scene, ViewLayer
+01:01.951  render           | Engine: EEVEE
+01:02.482  render           | Fra: 17 | Rendering 1 / 20 samples
+01:11.758  render           | Fra: 17 | Rendering 20 / 20 samples
+01:12.108  render           | Saved: '~/zoyberg-work/archelon-fable/film/frames/f_0017.png'
+01:12.108  render           | Time: 00:10.15 (Saving: 00:00.08)
+01:12.108  render           | Rendering frame 19
+01:12.108  render           | Rendering frame 19
+01:12.108  render           | Start rendering: Scene, ViewLayer
+01:12.108  render           | Engine: EEVEE
+01:12.577  render           | Fra: 19 | Rendering 1 / 20 samples
+01:22.596  render           | Fra: 19 | Rendering 20 / 20 samples
+01:22.856  render           | Saved: '~/zoyberg-work/archelon-fable/film/frames/f_0019.png'
+01:22.856  render           | Time: 00:10.74 (Saving: 00:00.10)
+01:22.856  render           | Rendering frame 21
+01:22.857  render           | Rendering frame 21
+01:22.857  render           | Start rendering: Scene, ViewLayer
+01:22.857  render           | Engine: EEVEE
+01:22.985  render           | Fra: 21 | Rendering 1 / 20 samples
+01:29.497  render           | Fra: 21 | Rendering 20 / 20 samples
+01:29.968  render           | Saved: '~/zoyberg-work/archelon-fable/film/frames/f_0021.png'
+01:29.968  render           | Time: 00:07.11 (Saving: 00:00.09)
+01:29.968  render           | Rendering frame 23
+01:29.969  render           | Rendering frame 23
+01:29.969  render           | Start rendering: Scene, ViewLayer
+01:29.969  render           | Engine: EEVEE
+01:30.645  render           | Fra: 23 | Rendering 1 / 20 samples
+01:39.553  render           | Fra: 23 | Rendering 20 / 20 samples
+01:39.738  render           | Saved: '~/zoyberg-work/archelon-fable/film/frames/f_0023.png'
+01:39.738  render           | Time: 00:09.76 (Saving: 00:00.09)
+01:39.738  render           | Rendering frame 25
+01:39.739  render           | Rendering frame 25
+01:39.739  render           | Start rendering: Scene, ViewLayer
+01:39.739  render           | Engine: EEVEE
+01:40.389  render           | Fra: 25 | Rendering 1 / 20 samples
+01:45.648  render           | Fra: 25 | Rendering 20 / 20 samples
+01:46.056  render           | Saved: '~/zoyberg-work/archelon-fable/film/frames/f_0025.png'
+01:46.056  render           | Time: 00:06.31 (Saving: 00:00.09)
+01:46.056  render           | Rendering frame 27
+01:46.057  render           | Rendering frame 27
+01:46.057  render           | Start rendering: Scene, ViewLayer
+01:46.057  render           | Engine: EEVEE
+01:46.801  render           | Fra: 27 | Rendering 1 / 20 samples
+01:57.366  render           | Fra: 27 | Rendering 20 / 20 samples
+01:57.901  render           | Saved: '~/zoyberg-work/archelon-fable/film/frames/f_0027.png'
+01:57.901  render           | Time: 00:11.84 (Saving: 00:00.09)
+01:57.901  render           | Rendering frame 29
+01:57.902  render           | Rendering frame 29
+01:57.902  render           | Start rendering: Scene, ViewLayer
+01:57.902  render           | Engine: EEVEE
+01:59.204  render           | Fra: 29 | Rendering 1 / 20 samples
+02:06.337  render           | Fra: 29 | Rendering 20 / 20 samples
+02:06.544  render           | Saved: '~/zoyberg-work/archelon-fable/film/frames/f_0029.png'
+02:06.544  render           | Time: 00:08.64 (Saving: 00:00.09)
+02:06.544  render           | Rendering frame 31
+02:06.545  render           | Rendering frame 31
+02:06.545  render           | Start rendering: Scene, ViewLayer
+02:06.545  render           | Engine: EEVEE
+02:06.667  render           | Fra: 31 | Rendering 1 / 20 samples
+02:11.269  render           | Fra: 31 | Rendering 20 / 20 samples
+02:11.763  render           | Saved: '~/zoyberg-work/archelon-fable/film/frames/f_0031.png'
+02:11.763  render           | Time: 00:05.21 (Saving: 00:00.09)
+02:11.763  render           | Rendering frame 33
+02:11.764  render           | Rendering frame 33
+02:11.764  render           | Start rendering: Scene, ViewLayer
+02:11.764  render           | Engine: EEVEE
+02:12.316  render           | Fra: 33 | Rendering 1 / 20 samples
+02:19.029  render           | Fra: 33 | Rendering 20 / 20 samples
+02:19.234  render           | Saved: '~/zoyberg-work/archelon-fable/film/frames/f_0033.png'
+02:19.234  render           | Time: 00:07.46 (Saving: 00:00.08)
+02:19.234  render           | Rendering frame 35
+02:19.234  render           | Rendering frame 35
+02:19.234  render           | Start rendering: Scene, ViewLayer
+02:19.234  render           | Engine: EEVEE
+02:19.590  render           | Fra: 35 | Rendering 1 / 20 samples
+02:29.311  render           | Fra: 35 | Rendering 20 / 20 samples
+02:29.690  render           | Saved: '~/zoyberg-work/archelon-fable/film/frames/f_0035.png'
+02:29.690  render           | Time: 00:10.45 (Saving: 00:00.08)
+02:29.690  render           | Rendering frame 37
+02:29.691  render           | Rendering frame 37
+02:29.691  render           | Start rendering: Scene, ViewLayer
+02:29.691  render           | Engine: EEVEE
+02:30.165  render           | Fra: 37 | Rendering 1 / 20 samples
+02:39.695  render           | Fra: 37 | Rendering 20 / 20 samples
+02:39.910  render           | Saved: '~/zoyberg-work/archelon-fable/film/frames/f_0037.png'
+02:39.910  render           | Time: 00:10.21 (Saving: 00:00.08)
+02:39.910  render           | Rendering frame 39
+02:39.911  render           | Rendering frame 39
+02:39.911  render           | Start rendering: Scene, ViewLayer
+02:39.911  render           | Engine: EEVEE
+02:40.026  render           | Fra: 39 | Rendering 1 / 20 samples
+02:41.924  render           | Fra: 39 | Rendering 20 / 20 samples
+02:42.105  render           | Saved: '~/zoyberg-work/archelon-fable/film/frames/f_0039.png'
+02:42.106  render           | Time: 00:02.19 (Saving: 00:00.08)
+02:42.106  render           | Rendering frame 41
+02:42.106  render           | Rendering frame 41
+02:42.106  render           | Start rendering: Scene, ViewLayer
+02:42.106  render           | Engine: EEVEE
+02:42.210  render           | Fra: 41 | Rendering 1 / 20 samples
+02:44.166  render           | Fra: 41 | Rendering 20 / 20 samples
+02:44.344  render           | Saved: '~/zoyberg-work/archelon-fable/film/frames/f_0041.png'
+02:44.344  render           | Time: 00:02.23 (Saving: 00:00.08)
+02:44.344  render           | Rendering frame 43
+02:44.344  render           | Rendering frame 43
+02:44.344  render           | Start rendering: Scene, ViewLayer
+02:44.344  render           | Engine: EEVEE
+02:44.419  render           | Fra: 43 | Rendering 1 / 20 samples
+02:46.329  render           | Fra: 43 | Rendering 20 / 20 samples
+02:46.496  render           | Saved: '~/zoyberg-work/archelon-fable/film/frames/f_0043.png'
+02:46.496  render           | Time: 00:02.15 (Saving: 00:00.07)
+02:46.496  render           | Rendering frame 45
+02:46.496  render           | Rendering frame 45
+02:46.496  render           | Start rendering: Scene, ViewLayer
+02:46.496  render           | Engine: EEVEE
+02:46.598  render           | Fra: 45 | Rendering 1 / 20 samples
+02:48.578  render           | Fra: 45 | Rendering 20 / 20 samples
+02:48.757  render           | Saved: '~/zoyberg-work/archelon-fable/film/frames/f_0045.png'
+02:48.757  render           | Time: 00:02.26 (Saving: 00:00.08)
+02:48.757  render           | Rendering frame 47
+02:48.757  render           | Rendering frame 47
+02:48.757  render           | Start rendering: Scene, ViewLayer
+02:48.757  render           | Engine: EEVEE
+02:48.856  render           | Fra: 47 | Rendering 1 / 20 samples
+02:50.734  render           | Fra: 47 | Rendering 20 / 20 samples
+02:50.887  render           | Saved: '~/zoyberg-work/archelon-fable/film/frames/f_0047.png'
+02:50.887  render           | Time: 00:02.13 (Saving: 00:00.08)
+02:50.887  render           | Rendering frame 49
+02:50.887  render           | Rendering frame 49
+02:50.888  render           | Start rendering: Scene, ViewLayer
+02:50.888  render           | Engine: EEVEE
+02:51.001  render           | Fra: 49 | Rendering 1 / 20 samples

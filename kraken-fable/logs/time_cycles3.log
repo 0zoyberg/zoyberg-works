@@ -1,0 +1,8 @@
+00:00.649  blend            | Read blend: "~/zoyberg-work/kraken-fable/kraken_shots_std.blend"
+00:25.282  render           | Saved: '~/zoyberg-work/kraken-fable/renders/prev_tc3_0250.png'
+00:57.923  render           | Saved: '~/zoyberg-work/kraken-fable/renders/prev_tc3_0251.png'
+PREV times ['23.6', '32.6']
+SHEET ~/zoyberg-work/kraken-fable/renders/sheet_tc3.png
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

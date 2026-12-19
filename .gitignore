@@ -1,0 +1,21 @@
+# Whitelist: only text (prompts, scripts, logs, stats). Video and .blend go to GitHub Releases.
+*
+!*/
+!.gitignore
+!.gitattributes
+!*.md
+!*.py
+!*.json
+!*.txt
+!*.log
+!*.csv
+!*.sh
+# never
+.venv/
+__pycache__/
+*/cache/
+*/frames/
+*/preview/
+*/replay/
+*/proof_seq/
+.DS_Store

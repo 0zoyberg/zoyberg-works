@@ -1,0 +1,41 @@
+{
+ "objects_total": 599,
+ "revealable": 592,
+ "unique_polys": 878298,
+ "rendered_polys": 931248,
+ "per_stage": {
+  "1": 19,
+  "2": 36,
+  "3": 32,
+  "4": 52,
+  "5": 17,
+  "6": 17,
+  "7": 156,
+  "8": 27,
+  "9": 28,
+  "10": 4,
+  "11": 36,
+  "12": 34,
+  "13": 134
+ },
+ "copper_panels": 258,
+ "crown_windows": 25,
+ "figures": 58,
+ "stage_time_s": {
+  "01_harbour_island": 0.01,
+  "02_fort_wood": 0.01,
+  "03_pedestal_core": 0.0,
+  "04_pedestal_details": 0.0,
+  "05_iron_armature": 0.01,
+  "06_copper_feet_chain": 0.26,
+  "07_copper_robe": 0.35,
+  "08_left_arm_tablet": 0.72,
+  "09_right_arm": 0.63,
+  "10_torch_flame": 0.18,
+  "11_head_face": 0.96,
+  "12_crown_rays": 0.0,
+  "13_environment": 0.11,
+  "14_materials_light": 0.0
+ },
+ "build_time_s": 3.3
+}

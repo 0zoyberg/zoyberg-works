@@ -1,0 +1,23 @@
+00:00.893  blend            | Read blend: "~/zoyberg-work/kraken-fable/kraken_rigged_std.blend"
+~/zoyberg-work/kraken-fable/kstages.py:26: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  wd = bpy.data.worlds.new("stage"); wd.use_nodes = True; nt = wd.node_tree; nt.nodes.clear()
+~/zoyberg-work/kraken-fable/kstages.py:31: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new(name); m.use_nodes = True; t = m.node_tree; t.nodes.clear()
+00:06.885  render           | Saved: '~/zoyberg-work/kraken-fable/stages/02_clay_blockout.png'
+STAGE 02_clay_blockout
+00:08.589  render           | Saved: '~/zoyberg-work/kraken-fable/stages/03_sculpted_clay.png'
+STAGE 03_sculpted_clay
+00:15.298  render           | Saved: '~/zoyberg-work/kraken-fable/stages/04_wireframe.png'
+STAGE 04_wireframe
+00:31.801  render           | Saved: '~/zoyberg-work/kraken-fable/stages/05_materials.png'
+STAGE 05_materials
+00:45.685  render           | Saved: '~/zoyberg-work/kraken-fable/stages/06_glow_on.png'
+STAGE 06_glow_on
+00:47.877  render           | Saved: '~/zoyberg-work/kraken-fable/stages/_07_body.png'
+STAGE _07_body
+00:49.060  render           | Saved: '~/zoyberg-work/kraken-fable/stages/_07_bones.png'
+STAGE _07_bones
+STAGES DONE
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

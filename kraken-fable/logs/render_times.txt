@@ -1,0 +1,5 @@
+shot 2 frames 60 seconds 1625.8
+shot 3 frames 72 seconds 1864.9
+shot 1 frames 60 seconds 541.2
+shot 4 frames 72 seconds 750.8
+shot 5 frames 89 seconds 947.0

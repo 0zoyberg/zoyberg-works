@@ -1,0 +1,19 @@
+FIT start 0.7692 {'front': 0.7895494298682608, 'back': 0.6734964322120286, 'left': 0.8039349992914167, 'right': 0.8096444297145021} eval 0.021s
+FIT sweep 0 scale 1.00 improved 83  obj 0.8288  iou 0.8288  {'front': 0.807, 'back': 0.711, 'left': 0.897, 'right': 0.9}  t=3s
+FIT sweep 1 scale 1.00 improved 69  obj 0.8638  iou 0.8638  {'front': 0.829, 'back': 0.767, 'left': 0.93, 'right': 0.93}  t=6s
+FIT sweep 2 scale 1.00 improved 46  obj 0.8778  iou 0.8778  {'front': 0.845, 'back': 0.771, 'left': 0.947, 'right': 0.947}  t=9s
+FIT sweep 3 scale 1.00 improved 29  obj 0.8848  iou 0.8848  {'front': 0.854, 'back': 0.776, 'left': 0.955, 'right': 0.955}  t=12s
+FIT sweep 4 scale 1.00 improved 22  obj 0.8898  iou 0.8898  {'front': 0.871, 'back': 0.769, 'left': 0.959, 'right': 0.96}  t=15s
+FIT sweep 5 scale 1.00 improved 13  obj 0.8910  iou 0.8910  {'front': 0.877, 'back': 0.765, 'left': 0.96, 'right': 0.961}  t=18s
+FIT sweep 6 scale 1.00 improved 7  obj 0.8915  iou 0.8915  {'front': 0.871, 'back': 0.773, 'left': 0.961, 'right': 0.962}  t=22s
+FIT sweep 7 scale 1.00 improved 7  obj 0.8920  iou 0.8920  {'front': 0.853, 'back': 0.791, 'left': 0.962, 'right': 0.962}  t=26s
+FIT sweep 8 scale 1.00 improved 8  obj 0.8928  iou 0.8928  {'front': 0.853, 'back': 0.795, 'left': 0.962, 'right': 0.962}  t=31s
+FIT sweep 9 scale 1.00 improved 1  obj 0.8929  iou 0.8929  {'front': 0.853, 'back': 0.795, 'left': 0.962, 'right': 0.962}  t=35s
+FIT sweep 10 scale 0.50 improved 20  obj 0.8940  iou 0.8940  {'front': 0.861, 'back': 0.788, 'left': 0.963, 'right': 0.964}  t=38s
+FIT sweep 11 scale 0.50 improved 15  obj 0.8945  iou 0.8945  {'front': 0.867, 'back': 0.783, 'left': 0.964, 'right': 0.964}  t=41s
+FIT sweep 12 scale 0.50 improved 10  obj 0.8950  iou 0.8950  {'front': 0.879, 'back': 0.773, 'left': 0.964, 'right': 0.964}  t=45s
+FIT sweep 13 scale 0.50 improved 6  obj 0.8957  iou 0.8957  {'front': 0.883, 'back': 0.772, 'left': 0.964, 'right': 0.964}  t=48s
+FIT done (0.8956718121629578, {'front': 0.883299210295408, 'back': 0.771556399132321, 'left': 0.9638030408426911, 'right': 0.9640285983814111})
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit
