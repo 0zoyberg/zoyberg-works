@@ -1,0 +1,12 @@
+Music used in out/lipread_v2.mp4 and out/lipread_v2_9x16.mp4
+
+Title:    Vaporware ("Calm Piano 1 (Vaporware)")
+Author:   The Cynic Project (cynicmusic), written for the game Pixelsphere
+URL:      https://opengameart.org/content/calm-piano-1-vaporware
+File:     https://opengameart.org/sites/default/files/003_Vaporware_2.mp3
+Licence:  CC0 1.0 Universal (public domain dedication), as stated on the page above
+          https://creativecommons.org/publicdomain/zero/1.0/
+          No attribution required; free for any use, including social media.
+Fetched:  2026-12-19, direct download, no account.
+Used:     1.0 s - 29.8 s of the track (pads + piano, no drums, no vocals in this part),
+          stored without metadata as src/music_vaporware_cc0_32s.flac
