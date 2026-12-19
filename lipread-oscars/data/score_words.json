@@ -1,0 +1,633 @@
+{
+ "accuracy_on_camera": 0.0,
+ "wer_on_camera": 1.3684,
+ "wer_all_audio": 0.9268,
+ "non_verbal_notes": [
+  "(smile/laugh)"
+ ],
+ "hits_on_camera": 1,
+ "ref_words_on_camera": 19,
+ "counts_on_camera": {
+  "H": 1,
+  "S": 18,
+  "D": 0,
+  "I": 8
+ },
+ "accuracy_all_audio": 0.0732,
+ "counts_all_audio": {
+  "H": 3,
+  "S": 24,
+  "D": 14,
+  "I": 0
+ },
+ "ref_words_all_audio": 41,
+ "hyp_words": 27,
+ "segments": [
+  {
+   "id": "seg01",
+   "person": "SMITH",
+   "start": 6.44,
+   "end": 7.14,
+   "low_res": false,
+   "counts": {
+    "H": 0,
+    "S": 0,
+    "D": 0,
+    "I": 1
+   },
+   "accuracy": null,
+   "words": [
+    {
+     "w": "uh",
+     "start": 6.76,
+     "end": 6.9,
+     "conf": 8.0,
+     "status": "ins"
+    }
+   ]
+  },
+  {
+   "id": "seg02",
+   "person": "ROCK",
+   "start": 6.7,
+   "end": 11.62,
+   "low_res": true,
+   "counts": {
+    "H": 0,
+    "S": 10,
+    "D": 0,
+    "I": 0
+   },
+   "accuracy": 0.0,
+   "words": [
+    {
+     "w": "yes",
+     "start": 6.74,
+     "end": 6.92,
+     "conf": 15.0,
+     "status": "sub"
+    },
+    {
+     "w": "oh",
+     "start": 6.94,
+     "end": 7.46,
+     "conf": 35.0,
+     "status": "sub"
+    },
+    {
+     "w": "yes",
+     "start": 7.54,
+     "end": 8.08,
+     "conf": 20.0,
+     "status": "sub"
+    },
+    {
+     "w": "that's",
+     "start": 8.38,
+     "end": 8.6,
+     "conf": 12.0,
+     "status": "sub"
+    },
+    {
+     "w": "the",
+     "start": 8.62,
+     "end": 8.78,
+     "conf": 8.0,
+     "status": "sub"
+    },
+    {
+     "w": "thing",
+     "start": 8.82,
+     "end": 9.14,
+     "conf": 8.0,
+     "status": "sub"
+    },
+    {
+     "w": "but",
+     "start": 9.18,
+     "end": 9.5,
+     "conf": 15.0,
+     "status": "sub"
+    },
+    {
+     "w": "yes",
+     "start": 9.74,
+     "end": 9.98,
+     "conf": 12.0,
+     "status": "sub"
+    },
+    {
+     "w": "yeah",
+     "start": 10.14,
+     "end": 10.62,
+     "conf": 22.0,
+     "status": "sub"
+    },
+    {
+     "w": "yes",
+     "start": 10.66,
+     "end": 10.8,
+     "conf": 12.0,
+     "status": "sub"
+    },
+    {
+     "w": "(smile/laugh)",
+     "start": 10.98,
+     "end": 11.58,
+     "conf": 30.0,
+     "status": "note"
+    }
+   ]
+  },
+  {
+   "id": "seg03",
+   "person": "SMITH",
+   "start": 16.56,
+   "end": 17.16,
+   "low_res": false,
+   "counts": {
+    "H": 0,
+    "S": 0,
+    "D": 0,
+    "I": 2
+   },
+   "accuracy": null,
+   "words": [
+    {
+     "w": "ah",
+     "start": 16.56,
+     "end": 16.66,
+     "conf": 25.0,
+     "status": "ins"
+    },
+    {
+     "w": "uh",
+     "start": 16.8,
+     "end": 16.9,
+     "conf": 10.0,
+     "status": "ins"
+    }
+   ]
+  },
+  {
+   "id": "seg04",
+   "person": "SMITH",
+   "start": 19.0,
+   "end": 20.2,
+   "low_res": false,
+   "counts": {
+    "H": 0,
+    "S": 1,
+    "D": 0,
+    "I": 0
+   },
+   "accuracy": 0.0,
+   "words": [
+    {
+     "w": "nice",
+     "start": 19.32,
+     "end": 19.96,
+     "conf": 22.0,
+     "status": "sub"
+    }
+   ]
+  },
+  {
+   "id": "seg05",
+   "person": "SMITH",
+   "start": 21.08,
+   "end": 27.2,
+   "low_res": false,
+   "counts": {
+    "H": 1,
+    "S": 7,
+    "D": 0,
+    "I": 5
+   },
+   "accuracy": 0.0,
+   "words": [
+    {
+     "w": "yeah",
+     "start": 21.4,
+     "end": 21.78,
+     "conf": 20.0,
+     "status": "ins"
+    },
+    {
+     "w": "yes",
+     "start": 21.8,
+     "end": 22.14,
+     "conf": 18.0,
+     "status": "ins"
+    },
+    {
+     "w": "oh",
+     "start": 22.28,
+     "end": 22.38,
+     "conf": 30.0,
+     "status": "sub"
+    },
+    {
+     "w": "my",
+     "start": 22.4,
+     "end": 22.72,
+     "conf": 35.0,
+     "status": "hit"
+    },
+    {
+     "w": "wow",
+     "start": 22.76,
+     "end": 23.28,
+     "conf": 40.0,
+     "status": "ins"
+    },
+    {
+     "w": "yes",
+     "start": 23.32,
+     "end": 23.78,
+     "conf": 22.0,
+     "status": "ins"
+    },
+    {
+     "w": "I'm",
+     "start": 23.8,
+     "end": 24.32,
+     "conf": 25.0,
+     "status": "ins"
+    },
+    {
+     "w": "not",
+     "start": 24.36,
+     "end": 24.82,
+     "conf": 12.0,
+     "status": "sub"
+    },
+    {
+     "w": "sure",
+     "start": 24.84,
+     "end": 25.2,
+     "conf": 15.0,
+     "status": "sub"
+    },
+    {
+     "w": "I",
+     "start": 25.48,
+     "end": 25.62,
+     "conf": 25.0,
+     "status": "sub"
+    },
+    {
+     "w": "said",
+     "start": 25.64,
+     "end": 25.9,
+     "conf": 18.0,
+     "status": "sub"
+    },
+    {
+     "w": "no",
+     "start": 25.92,
+     "end": 26.18,
+     "conf": 18.0,
+     "status": "sub"
+    },
+    {
+     "w": "ah",
+     "start": 26.48,
+     "end": 26.86,
+     "conf": 35.0,
+     "status": "sub"
+    }
+   ]
+  }
+ ],
+ "truth_words": [
+  {
+   "w": "Oh",
+   "start": 4.0,
+   "end": 4.7,
+   "speaker": "ROCK",
+   "on_camera": false,
+   "status": "off"
+  },
+  {
+   "w": "wow,",
+   "start": 4.7,
+   "end": 5.4,
+   "speaker": "ROCK",
+   "on_camera": false,
+   "status": "off"
+  },
+  {
+   "w": "wow.",
+   "start": 6.64,
+   "end": 7.08,
+   "speaker": "ROCK",
+   "on_camera": true,
+   "status": "sub"
+  },
+  {
+   "w": "Will",
+   "start": 9.1,
+   "end": 9.52,
+   "speaker": "ROCK",
+   "on_camera": true,
+   "status": "sub"
+  },
+  {
+   "w": "Smith",
+   "start": 9.52,
+   "end": 9.82,
+   "speaker": "ROCK",
+   "on_camera": true,
+   "status": "sub"
+  },
+  {
+   "w": "just",
+   "start": 9.82,
+   "end": 10.06,
+   "speaker": "ROCK",
+   "on_camera": true,
+   "status": "sub"
+  },
+  {
+   "w": "smacked",
+   "start": 10.06,
+   "end": 10.36,
+   "speaker": "ROCK",
+   "on_camera": true,
+   "status": "sub"
+  },
+  {
+   "w": "the",
+   "start": 10.36,
+   "end": 10.54,
+   "speaker": "ROCK",
+   "on_camera": true,
+   "status": "sub"
+  },
+  {
+   "w": "shit",
+   "start": 10.54,
+   "end": 10.68,
+   "speaker": "ROCK",
+   "on_camera": true,
+   "status": "sub"
+  },
+  {
+   "w": "out",
+   "start": 10.68,
+   "end": 10.88,
+   "speaker": "ROCK",
+   "on_camera": true,
+   "status": "sub"
+  },
+  {
+   "w": "of",
+   "start": 10.88,
+   "end": 11.0,
+   "speaker": "ROCK",
+   "on_camera": true,
+   "status": "sub"
+  },
+  {
+   "w": "me.",
+   "start": 11.0,
+   "end": 11.56,
+   "speaker": "ROCK",
+   "on_camera": true,
+   "status": "sub"
+  },
+  {
+   "w": "Keep",
+   "start": 14.0,
+   "end": 14.0,
+   "speaker": "SMITH",
+   "on_camera": false,
+   "status": "off"
+  },
+  {
+   "w": "my",
+   "start": 14.0,
+   "end": 14.14,
+   "speaker": "SMITH",
+   "on_camera": false,
+   "status": "off"
+  },
+  {
+   "w": "wife's",
+   "start": 14.14,
+   "end": 14.6,
+   "speaker": "SMITH",
+   "on_camera": false,
+   "status": "off"
+  },
+  {
+   "w": "name",
+   "start": 14.6,
+   "end": 14.92,
+   "speaker": "SMITH",
+   "on_camera": false,
+   "status": "off"
+  },
+  {
+   "w": "out",
+   "start": 14.92,
+   "end": 15.52,
+   "speaker": "SMITH",
+   "on_camera": false,
+   "status": "off"
+  },
+  {
+   "w": "your",
+   "start": 15.52,
+   "end": 15.86,
+   "speaker": "SMITH",
+   "on_camera": false,
+   "status": "off"
+  },
+  {
+   "w": "fucking",
+   "start": 15.86,
+   "end": 16.28,
+   "speaker": "SMITH",
+   "on_camera": false,
+   "status": "off"
+  },
+  {
+   "w": "mouth.",
+   "start": 16.28,
+   "end": 16.72,
+   "speaker": "SMITH",
+   "on_camera": false,
+   "status": "off"
+  },
+  {
+   "w": "Wow",
+   "start": 17.86,
+   "end": 18.34,
+   "speaker": "ROCK",
+   "on_camera": false,
+   "status": "off"
+  },
+  {
+   "w": "dude.",
+   "start": 18.34,
+   "end": 18.84,
+   "speaker": "ROCK",
+   "on_camera": false,
+   "status": "off"
+  },
+  {
+   "w": "Yes.",
+   "start": 19.46,
+   "end": 19.82,
+   "speaker": "SMITH",
+   "on_camera": true,
+   "status": "sub"
+  },
+  {
+   "w": "It",
+   "start": 20.04,
+   "end": 20.12,
+   "speaker": "ROCK",
+   "on_camera": false,
+   "status": "off"
+  },
+  {
+   "w": "was",
+   "start": 20.12,
+   "end": 20.34,
+   "speaker": "ROCK",
+   "on_camera": false,
+   "status": "off"
+  },
+  {
+   "w": "a",
+   "start": 20.34,
+   "end": 20.66,
+   "speaker": "ROCK",
+   "on_camera": false,
+   "status": "off"
+  },
+  {
+   "w": "G.I.",
+   "start": 20.66,
+   "end": 21.08,
+   "speaker": "ROCK",
+   "on_camera": false,
+   "status": "off"
+  },
+  {
+   "w": "Jane",
+   "start": 21.38,
+   "end": 21.63,
+   "speaker": "ROCK",
+   "on_camera": false,
+   "status": "off"
+  },
+  {
+   "w": "joke.",
+   "start": 21.63,
+   "end": 21.88,
+   "speaker": "ROCK",
+   "on_camera": false,
+   "status": "off"
+  },
+  {
+   "w": "Keep",
+   "start": 22.08,
+   "end": 22.34,
+   "speaker": "SMITH",
+   "on_camera": true,
+   "status": "sub"
+  },
+  {
+   "w": "my",
+   "start": 22.34,
+   "end": 22.86,
+   "speaker": "SMITH",
+   "on_camera": true,
+   "status": "hit"
+  },
+  {
+   "w": "wife's",
+   "start": 22.86,
+   "end": 23.98,
+   "speaker": "SMITH",
+   "on_camera": true,
+   "status": "sub"
+  },
+  {
+   "w": "name",
+   "start": 23.98,
+   "end": 24.32,
+   "speaker": "SMITH",
+   "on_camera": true,
+   "status": "sub"
+  },
+  {
+   "w": "out",
+   "start": 24.32,
+   "end": 25.04,
+   "speaker": "SMITH",
+   "on_camera": true,
+   "status": "sub"
+  },
+  {
+   "w": "your",
+   "start": 25.04,
+   "end": 25.4,
+   "speaker": "SMITH",
+   "on_camera": true,
+   "status": "sub"
+  },
+  {
+   "w": "fucking",
+   "start": 25.4,
+   "end": 26.12,
+   "speaker": "SMITH",
+   "on_camera": true,
+   "status": "sub"
+  },
+  {
+   "w": "mouth.",
+   "start": 26.12,
+   "end": 26.88,
+   "speaker": "SMITH",
+   "on_camera": true,
+   "status": "sub"
+  },
+  {
+   "w": "I'm",
+   "start": 26.88,
+   "end": 27.28,
+   "speaker": "ROCK",
+   "on_camera": false,
+   "status": "off"
+  },
+  {
+   "w": "going",
+   "start": 27.28,
+   "end": 27.62,
+   "speaker": "ROCK",
+   "on_camera": false,
+   "status": "off"
+  },
+  {
+   "w": "to,",
+   "start": 27.62,
+   "end": 28.0,
+   "speaker": "ROCK",
+   "on_camera": false,
+   "status": "off"
+  },
+  {
+   "w": "okay?",
+   "start": 28.16,
+   "end": 28.42,
+   "speaker": "ROCK",
+   "on_camera": false,
+   "status": "off"
+  }
+ ]
+}

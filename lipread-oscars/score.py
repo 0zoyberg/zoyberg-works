@@ -105,7 +105,8 @@ def parse_blind(path):
             conf = w.get("confidence", w.get("conf", 0))
             conf = conf * 100 if isinstance(conf, float) and conf <= 1.0 and conf != 0 and not float(conf).is_integer() else conf
             ws.append(dict(w=word, start=float(w.get("start", w.get("start_time", s.get("start", 0)))),
-                           end=float(w.get("end", w.get("end_time", s.get("end", 0)))), conf=float(conf)))
+                           end=float(w.get("end", w.get("end_time", s.get("end", 0)))), conf=float(conf),
+                           note=bool(re.fullmatch(r"\s*[\(\[].*[\)\]]\s*", word))))   # "(smile/laugh)": a non-verbal remark, not a word
         out.setdefault(sid, []).extend(ws)
     return out
 
@@ -185,25 +186,31 @@ def main():
         w["status"] = "del" if w["on_camera"] else "off"
     for s in segs:
         ref_w = [w for w in words if w["segment"] == s["id"]]
-        hyp_w = blind.get(s["id"], [])
+        all_w = blind.get(s["id"], [])
+        hyp_w = [w for w in all_w if not w["note"]]
         c, rst, hst = align([norm(w["w"]) for w in ref_w], [norm(w["w"]) for w in hyp_w])
+        st_of = {id(w): st for w, st in zip(hyp_w, hst)}
         for w, st in zip(ref_w, rst): w["status"] = st
         for k in tot: tot[k] += c[k]
         a = acc(c)
-        rows.append((s, ref_w, hyp_w, c, a))
+        rows.append((s, ref_w, all_w, c, a))
         seg_out.append(dict(id=s["id"], person=s["person"], start=s["start"], end=s["end"], low_res=s["low_res"],
                             counts=c, accuracy=a,
-                            words=[dict(w=w["w"], start=w["start"], end=w["end"], conf=w["conf"], status=st) for w, st in zip(hyp_w, hst)]))
+                            words=[dict(w=w["w"], start=w["start"], end=w["end"], conf=w["conf"], status=st_of.get(id(w), "note")) for w in all_w]))
     # on-camera words that fell outside every speech segment are deletions too
     orphan = [w for w in words if w["on_camera"] and w["segment"] is None]
     tot["D"] += len(orphan)
     a_cam = acc(tot) or 0.0
     # strict: every audible word, on camera or not
-    all_hyp = [norm(w["w"]) for s in segs for w in blind.get(s["id"], [])]
+    all_hyp = [norm(w["w"]) for s in segs for w in blind.get(s["id"], []) if not w["note"]]
+    notes = [w["w"] for s in segs for w in blind.get(s["id"], []) if w["note"]]
     c_all, _, _ = align([norm(w["w"]) for w in words], all_hyp)
     a_all = acc(c_all) or 0.0
     n_cam = tot["H"] + tot["S"] + tot["D"]
-    json.dump(dict(accuracy_on_camera=round(a_cam, 4), hits_on_camera=tot["H"], ref_words_on_camera=n_cam, counts_on_camera=tot,
+    wer_cam = (tot["S"] + tot["D"] + tot["I"]) / max(n_cam, 1)
+    wer_all = (c_all["S"] + c_all["D"] + c_all["I"]) / max(len(words), 1)
+    json.dump(dict(accuracy_on_camera=round(a_cam, 4), wer_on_camera=round(wer_cam, 4), wer_all_audio=round(wer_all, 4),
+                   non_verbal_notes=notes, hits_on_camera=tot["H"], ref_words_on_camera=n_cam, counts_on_camera=tot,
                    accuracy_all_audio=round(a_all, 4), counts_all_audio=c_all, ref_words_all_audio=len(words),
                    hyp_words=len(all_hyp), segments=seg_out,
                    truth_words=[dict(w=w["w"], start=w["start"], end=w["end"], speaker=w["speaker"], on_camera=w["on_camera"], status=w["status"]) for w in words]),
@@ -212,16 +219,20 @@ def main():
     L = ["# score: blind lip reading vs the real audio", "",
          "Word accuracy = 1 - WER (jiwer), floored at 0. Words are lower-cased and stripped of punctuation before comparison "
          "(`wife's` -> `wifes`, `G.I.` -> `gi`). A word counts only if it is exactly the same word.", "",
-         f"**Headline (on-camera speech): {a_cam * 100:.0f} %**  ({tot['H']} hits, {tot['S']} substitutions, {tot['D']} deletions, {tot['I']} insertions; {n_cam} reference words)", "",
+         f"**Headline (on-camera speech): {a_cam * 100:.0f} %**  (WER {wer_cam:.2f}, so 1 - WER = {(1 - wer_cam) * 100:.0f} % before the floor; {tot['H']} hits, {tot['S']} substitutions, {tot['D']} deletions, {tot['I']} insertions; {n_cam} reference words)", "",
          f"Strict (every audible word in the segment, including speech while the speaker is off camera): **{a_all * 100:.0f} %**  "
-         f"({c_all['H']} hits, {c_all['S']} substitutions, {c_all['D']} deletions, {c_all['I']} insertions; {len(words)} reference words)", "",
+         f"(WER {wer_all:.2f}; {c_all['H']} hits, {c_all['S']} substitutions, {c_all['D']} deletions, {c_all['I']} insertions; {len(words)} reference words)", "",
+         "The reading is the answer of a separate session that got only the 12 mouth-crop sheets and the instruction "
+         "(see `blind_read.md`, and `log.md` for why the first attempt was thrown away).", "", 
          "The headline uses only words whose speaker's mouth is on screen and tracked for at least half of the word. "
          "Lips that are not in the picture cannot be read, so the strict number is given for completeness.", "",
          "## Per segment", "", "| seg | person | time (s) | face | truth (on camera) | AI read | H/S/D/I | accuracy |", "|---|---|---|---|---|---|---|---|"]
-    for s, ref_w, hyp_w, c, a in rows:
+    for s, ref_w, all_w, c, a in rows:
         L.append(f"| {s['id']} | {s['person']} | {s['start']:.2f}-{s['end']:.2f} | {'low-res ' if s['low_res'] else ''}{s['face_w']:.0f} px | "
-                 f"{mask(' '.join(w['w'] for w in ref_w)) or '(no speech)'} | {mask(' '.join(w['w'] for w in hyp_w)) or '(nothing read)'} | "
+                 f"{mask(' '.join(w['w'] for w in ref_w)) or '(no whole word on camera)'} | {mask(' '.join(w['w'] for w in all_w)) or '(nothing read)'} | "
                  f"{c['H']}/{c['S']}/{c['D']}/{c['I']} | {'n/a' if a is None else f'{a * 100:.0f} %'} |")
+    if notes:
+        L += ["", f"Non-verbal remarks in the reading, shown on screen but not scored as words: {', '.join(notes)}"]
     if orphan:
         L += ["", f"On-camera words outside every speech segment (counted as deletions): {mask(' '.join(w['w'] for w in orphan))}"]
     L += ["", "## Truth (Whisper medium.en, corrected)", "", "| t (s) | speaker | on camera | word | status |", "|---|---|---|---|---|"]
