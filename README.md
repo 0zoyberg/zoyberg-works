@@ -17,6 +17,7 @@ Heavy files (final `.mp4` and `.blend`) are attached to the [Releases](../../rel
 | `archelon-fable`, `archelon-opus`, `archelon-montazh` | Archelon: skeleton to living turtle, model duel |
 | `liberty-fable`, `liberty-opus`, `liberty-montazh` | Statue of Liberty, model duel |
 | `colosseum-v2-fable` | Colosseum replay |
+| `colosseum-quake` | Colosseum 1349 earthquake, 171 simulations |
 | `pharos-*` | Lighthouse of Alexandria |
 | `kraken-fable` | Kraken |
 | `world-turtle*` | World Turtle |
