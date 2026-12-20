@@ -1,0 +1,17 @@
+00:00.477  blend            | Read blend: "~/zoyberg-work/colosseum-quake/sim_lean.blend"
+  frame 120/1381 7.4s
+  frame 240/1381 15.0s
+  frame 360/1381 22.6s
+  frame 480/1381 30.6s
+  frame 600/1381 38.3s
+  frame 720/1381 45.9s
+  frame 840/1381 53.5s
+  frame 960/1381 61.2s
+  frame 1080/1381 69.0s
+  frame 1200/1381 76.6s
+  frame 1320/1381 84.3s
+SIMRESULT {"id": "c056", "frames": 1381, "fallen_cells": 0, "fallen_blocks_outer": 0, "ring2_fallen_blocks": 0, "joints_displaced": 1039, "blocks_moved_5cm": 1195, "max_resid_m": 19.293, "sim_s": 88.2, "wall_s": 88.9} iou 0.0 motion {"pgd_m": 0.03231108263523648, "pga_radial_g": 0.08599999999999916, "pga_x_g": 0.060304872172171446, "pga_y_g": 0.07189053513859453, "pga_z_g": 0.04299999999999895}
+STRIP 44444444444444444444444444444444444444444444444444444444444444444444444444444444
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

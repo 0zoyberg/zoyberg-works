@@ -1,0 +1,112 @@
+[
+{
+"id": "best_rec",
+"seed": 2016,
+"az": 120,
+"pga_g": 0.308,
+"f0": 0.47,
+"dur": 16.8,
+"soil_A": 2.46,
+"sigma_mpa": 0.1,
+"record": true
+},
+{
+"id": "g_c007",
+"seed": 1007,
+"az": 330,
+"pga_g": 0.236,
+"f0": 0.571,
+"dur": 12.0,
+"soil_A": 1.0,
+"sigma_mpa": 0.02,
+"record": true
+},
+{
+"id": "g_c105",
+"seed": 1105,
+"az": 300,
+"pga_g": 0.191,
+"f0": 0.558,
+"dur": 19.8,
+"soil_A": 2.04,
+"sigma_mpa": 0.02,
+"record": true
+},
+{
+"id": "g_c096",
+"seed": 1096,
+"az": 300,
+"pga_g": 0.346,
+"f0": 0.42,
+"dur": 12.8,
+"soil_A": 1.0,
+"sigma_mpa": 0.02,
+"record": true
+},
+{
+"id": "g_r050",
+"seed": 2050,
+"az": 180,
+"pga_g": 0.27,
+"f0": 0.6,
+"dur": 13.3,
+"soil_A": 2.4,
+"sigma_mpa": 0.3,
+"record": true
+},
+{
+"id": "g_r013",
+"seed": 2013,
+"az": 300,
+"pga_g": 0.226,
+"f0": 0.526,
+"dur": 23.5,
+"soil_A": 2.27,
+"sigma_mpa": 0.02,
+"record": true
+},
+{
+"id": "g_r029",
+"seed": 2029,
+"az": 330,
+"pga_g": 0.337,
+"f0": 0.3,
+"dur": 14.1,
+"soil_A": 2.01,
+"sigma_mpa": 0.3,
+"record": true
+},
+{
+"id": "g_r006",
+"seed": 2006,
+"az": 75,
+"pga_g": 0.336,
+"f0": 0.556,
+"dur": 12.4,
+"soil_A": 2.5,
+"sigma_mpa": 0.02,
+"record": true
+},
+{
+"id": "g_r043",
+"seed": 2043,
+"az": 315,
+"pga_g": 0.247,
+"f0": 0.498,
+"dur": 24.6,
+"soil_A": 2.27,
+"sigma_mpa": 0.02,
+"record": true
+},
+{
+"id": "g_r018",
+"seed": 2018,
+"az": 270,
+"pga_g": 0.251,
+"f0": 0.406,
+"dur": 21.1,
+"soil_A": 2.41,
+"sigma_mpa": 0.02,
+"record": true
+}
+]
