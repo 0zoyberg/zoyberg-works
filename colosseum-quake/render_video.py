@@ -26,7 +26,9 @@ obs = [bpy.data.objects[nm] for nm in names]
 scales = [ob.scale.copy() for ob in obs]
 
 # camera: the diorama direction (camera in the south, looking north), framed a little tighter on the building
-AZ, EL, DIST, TGT, LENS = -90.0, 33.0, 270.0, Vector((0.0, -26.0, 9.0)), 50.0
+AZ, EL, DIST = -90.0, 33.0, 270.0
+TGT = Vector(JOB.get("target", (0.0, -34.0, 6.0)))
+LENS = float(JOB.get("lens", 40.0))
 cam_data = bpy.data.cameras.new("cam_quake")
 cam_data.lens = LENS
 cam_data.clip_start, cam_data.clip_end = 1.0, 4000.0

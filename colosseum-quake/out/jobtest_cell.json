@@ -1,0 +1,1 @@
+{"mode": "cell", "rec": "runs/g_r018_rec.npz", "out": "out/test2_cell", "res": 332, "samples": 16, "sim_frames": [1, 1500], "shake": 5.0, "lens": 46.0, "target": [0.0, -30.0, 8.0]}

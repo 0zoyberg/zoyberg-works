@@ -1,0 +1,49 @@
+00:03.181  blend            | Read blend: "~/zoyberg-work/colosseum-quake/sim_base.blend"
+~/zoyberg-work/colosseum-quake/render_video.py:75: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+00:06.584  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0000.jpg'
+00:09.182  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0003.jpg'
+00:11.685  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0006.jpg'
+00:14.172  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0009.jpg'
+00:16.702  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0012.jpg'
+00:19.128  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0015.jpg'
+00:21.706  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0018.jpg'
+00:24.226  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0021.jpg'
+00:26.699  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0024.jpg'
+00:29.259  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0027.jpg'
+00:31.720  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0030.jpg'
+00:34.293  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0033.jpg'
+00:36.886  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0036.jpg'
+00:39.361  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0039.jpg'
+00:41.907  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0042.jpg'
+00:44.522  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0045.jpg'
+00:47.073  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0048.jpg'
+00:49.462  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0051.jpg'
+00:51.992  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0054.jpg'
+00:54.625  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0057.jpg'
+  orbit part 0/3: 20 frames 51s
+00:57.196  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0060.jpg'
+00:59.766  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0063.jpg'
+01:02.375  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0066.jpg'
+01:04.787  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0069.jpg'
+01:07.345  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0072.jpg'
+01:09.760  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0075.jpg'
+01:12.323  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0078.jpg'
+01:14.949  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0081.jpg'
+01:17.476  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0084.jpg'
+01:19.958  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0087.jpg'
+01:22.535  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0090.jpg'
+01:25.030  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0093.jpg'
+01:27.662  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0096.jpg'
+01:30.262  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0099.jpg'
+01:32.652  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0102.jpg'
+01:35.288  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0105.jpg'
+01:37.885  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0108.jpg'
+01:40.521  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0111.jpg'
+01:43.175  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0114.jpg'
+01:46.005  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_orbit/f_0117.jpg'
+  orbit part 0/3: 40 frames 102s
+RENDERED orbit part 0/3: 40 frames in 102s
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

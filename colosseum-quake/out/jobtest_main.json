@@ -1,0 +1,1 @@
+{"mode": "main", "rec": "runs/best_rec_rec.npz", "out": "out/test2_main", "res": 1080, "samples": 32, "sim_frames": [1, 673], "shake": 5.0}

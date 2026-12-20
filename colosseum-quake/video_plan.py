@@ -99,7 +99,7 @@ json.dump({"mode": "main", "rec": f"runs/{best_id}_rec.npz", "out": "out/frames_
 json.dump({"mode": "orbit", "rec": f"runs/{best_id}_rec.npz", "out": "out/frames_orbit", "res": 1080, "samples": 32,
            "sim_frames": [f_end] * 120, "bays_agree": bays_agree, "orbit_deg": 60, "reveal_frames": 45}, open("out/job_orbit.json", "w"))
 tl = {"fps": 30, "best_id": best_id, "best_iou": scoring.iou(grid, truth), "runs": N, "grid_ids": grid_ids,
-      "grid_order": [order_of.get(r, 0) for r in grid_ids], "cells": cells, "counter": counter,
+      "grid_order": [order_of.get(r.replace("g_", ""), 0) for r in grid_ids], "cells": cells, "counter": counter,
       "main": {"sim_frames": main_map, "stage": stage, "slow": slow,
                "env": [float(B["env"][f - 1]) for f in main_map],
                "impact": [float(B["impact"][main_map[max(0, j - 1)]:f].sum()) if f > main_map[max(0, j - 1)] else 0.0 for j, f in enumerate(main_map)],

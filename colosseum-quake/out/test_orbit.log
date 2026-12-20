@@ -1,0 +1,9 @@
+00:01.062  blend            | Read blend: "~/zoyberg-work/colosseum-quake/sim_base.blend"
+~/zoyberg-work/colosseum-quake/render_video.py:75: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+00:05.666  render           | Saved: '~/zoyberg-work/colosseum-quake/out/test2_orbit/f_0000.jpg'
+00:10.030  render           | Saved: '~/zoyberg-work/colosseum-quake/out/test2_orbit/f_0001.jpg'
+RENDERED orbit part 0/1: 2 frames in 9s
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit
