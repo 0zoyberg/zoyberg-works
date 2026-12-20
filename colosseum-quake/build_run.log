@@ -1,0 +1,22 @@
+00:06.085  render           | Saved: '~/zoyberg-work/colosseum-quake/hero_34.png'
+00:08.180  render           | Saved: '~/zoyberg-work/colosseum-quake/diorama_top.png'
+[stage 01] stage_01_plinth: 0.01s
+[stage 02] stage_02_hypogeum: 0.01s
+[stage 03] stage_03_foundation_rings: 0.01s
+[stage 04] stage_04_inner_rings: 0.02s
+[stage 05] stage_05_cavea: 0.05s
+[stage 06] stage_06_outer_storey_1: 0.00s
+[stage 07] stage_07_outer_storey_2: 0.00s
+[stage 08] stage_08_outer_storey_3: 0.00s
+[stage 09] stage_09_attic: 0.00s
+[stage 10] stage_10_ruin_pass: 0.06s
+[stage 11] stage_11_details: 0.02s
+[stage 12] stage_12_stage: 0.02s
+[stage 13] stage_13_materials_light: 0.03s
+Info: Saved as "colosseum.blend"
+RENDER hero_34.png 4.5s
+RENDER diorama_top.png 2.1s
+STATS objects=2308 removed=813 polys=38436 arches=720/513 seat_segments=240/56 wall_s=7.0
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

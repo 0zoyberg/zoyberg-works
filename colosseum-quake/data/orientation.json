@@ -1,0 +1,25 @@
+{
+ "model_north_az": 19.5,
+ "major_axis_az": 109.5,
+ "epicentres_1349": [
+  {
+   "name": "Lazio-Molise (ASMI, Mw 6.80, Io 10)",
+   "lat": 41.55,
+   "lon": 13.94,
+   "az_from_colosseum": 107.4,
+   "dist_km": 126
+  },
+  {
+   "name": "Appennino laziale-abruzzese (ASMI, Mw 6.27, Io 9)",
+   "lat": 42.27,
+   "lon": 13.12,
+   "az_from_colosseum": 51.0,
+   "dist_km": 67
+  }
+ ],
+ "colosseum": {
+  "lat": 41.89017,
+  "lon": 12.49231
+ },
+ "source": "INGV ASMI https://emidius.mi.ingv.it/ASMI/event/13490909_0000_000 ; azimuths computed here (flat-earth approximation)"
+}

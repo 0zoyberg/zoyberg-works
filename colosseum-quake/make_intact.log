@@ -1,0 +1,7 @@
+00:00.849  blend            | Read blend: "~/zoyberg-work/colosseum-quake/colosseum.blend"
+00:03.985  render           | Saved: '~/zoyberg-work/colosseum-quake/intact.png'
+Інформація: Saved as "colosseum_intact.blend"
+INTACT restored=813 deleted_ruin_added=343 {'ruin_block': 109, 'ruin_step': 14, 'radial_ruin_o': 77, 'radial_ruin_i': 15, 'vault_stu': 128} details_removed=541 details_added=1120 objects=3364 render_s=2.3
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

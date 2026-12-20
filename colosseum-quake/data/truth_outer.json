@@ -1,0 +1,775 @@
+{
+ "what": "Surviving ANCIENT outer ring wall of the Colosseum today, storeys per bay (0..4: 3 arcades + attic).",
+ "surviving_storeys": [
+  0,
+  0,
+  0,
+  0,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "standing_today_incl_valadier": [
+  0,
+  0,
+  0,
+  0,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  4,
+  3,
+  2,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "bays": [
+  {
+   "bay": 0,
+   "entrance": "E axis (unnumbered)",
+   "azimuth_model_deg": 90.0,
+   "azimuth_real_deg": 109.5,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 1,
+   "entrance": "XX",
+   "azimuth_model_deg": 85.9,
+   "azimuth_real_deg": 105.4,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 2,
+   "entrance": "XXI",
+   "azimuth_model_deg": 81.8,
+   "azimuth_real_deg": 101.3,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 3,
+   "entrance": "XXII",
+   "azimuth_model_deg": 77.6,
+   "azimuth_real_deg": 97.1,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 4,
+   "entrance": "XXIII",
+   "azimuth_model_deg": 73.5,
+   "azimuth_real_deg": 93.0,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 5,
+   "entrance": "XXIIII",
+   "azimuth_model_deg": 69.3,
+   "azimuth_real_deg": 88.8,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 6,
+   "entrance": "XXV",
+   "azimuth_model_deg": 65.1,
+   "azimuth_real_deg": 84.6,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 7,
+   "entrance": "XXVI",
+   "azimuth_model_deg": 60.8,
+   "azimuth_real_deg": 80.3,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 8,
+   "entrance": "XXVII",
+   "azimuth_model_deg": 56.5,
+   "azimuth_real_deg": 76.0,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 9,
+   "entrance": "XXVIII",
+   "azimuth_model_deg": 52.2,
+   "azimuth_real_deg": 71.7,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 10,
+   "entrance": "XXVIIII",
+   "azimuth_model_deg": 47.8,
+   "azimuth_real_deg": 67.3,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 11,
+   "entrance": "XXX",
+   "azimuth_model_deg": 43.3,
+   "azimuth_real_deg": 62.8,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 12,
+   "entrance": "XXXI",
+   "azimuth_model_deg": 38.7,
+   "azimuth_real_deg": 58.2,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 13,
+   "entrance": "XXXII",
+   "azimuth_model_deg": 34.1,
+   "azimuth_real_deg": 53.6,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 14,
+   "entrance": "XXXIII",
+   "azimuth_model_deg": 29.4,
+   "azimuth_real_deg": 48.9,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 15,
+   "entrance": "XXXIIII",
+   "azimuth_model_deg": 24.6,
+   "azimuth_real_deg": 44.1,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 16,
+   "entrance": "XXXV",
+   "azimuth_model_deg": 19.8,
+   "azimuth_real_deg": 39.3,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 17,
+   "entrance": "XXXVI",
+   "azimuth_model_deg": 14.9,
+   "azimuth_real_deg": 34.4,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 18,
+   "entrance": "XXXVII",
+   "azimuth_model_deg": 10.0,
+   "azimuth_real_deg": 29.5,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 19,
+   "entrance": "XXXVIII",
+   "azimuth_model_deg": 5.0,
+   "azimuth_real_deg": 24.5,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 20,
+   "entrance": "N axis (unnumbered)",
+   "azimuth_model_deg": 0.0,
+   "azimuth_real_deg": 19.5,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 21,
+   "entrance": "XXXVIIII",
+   "azimuth_model_deg": 355.0,
+   "azimuth_real_deg": 14.5,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 22,
+   "entrance": "XL",
+   "azimuth_model_deg": 350.0,
+   "azimuth_real_deg": 9.5,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 23,
+   "entrance": "XLI",
+   "azimuth_model_deg": 345.1,
+   "azimuth_real_deg": 4.6,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 24,
+   "entrance": "XLII",
+   "azimuth_model_deg": 340.2,
+   "azimuth_real_deg": 359.7,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 25,
+   "entrance": "XLIII",
+   "azimuth_model_deg": 335.4,
+   "azimuth_real_deg": 354.9,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 26,
+   "entrance": "XLIIII",
+   "azimuth_model_deg": 330.6,
+   "azimuth_real_deg": 350.1,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 27,
+   "entrance": "XLV",
+   "azimuth_model_deg": 325.9,
+   "azimuth_real_deg": 345.4,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 28,
+   "entrance": "XLVI",
+   "azimuth_model_deg": 321.3,
+   "azimuth_real_deg": 340.8,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 29,
+   "entrance": "XLVII",
+   "azimuth_model_deg": 316.7,
+   "azimuth_real_deg": 336.2,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 30,
+   "entrance": "XLVIII",
+   "azimuth_model_deg": 312.2,
+   "azimuth_real_deg": 331.7,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 31,
+   "entrance": "XLVIIII",
+   "azimuth_model_deg": 307.8,
+   "azimuth_real_deg": 327.3,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 32,
+   "entrance": "L",
+   "azimuth_model_deg": 303.5,
+   "azimuth_real_deg": 323.0,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 33,
+   "entrance": "LI",
+   "azimuth_model_deg": 299.2,
+   "azimuth_real_deg": 318.7,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 34,
+   "entrance": "LII",
+   "azimuth_model_deg": 294.9,
+   "azimuth_real_deg": 314.4,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 35,
+   "entrance": "LIII",
+   "azimuth_model_deg": 290.7,
+   "azimuth_real_deg": 310.2,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 36,
+   "entrance": "LIIII",
+   "azimuth_model_deg": 286.5,
+   "azimuth_real_deg": 306.0,
+   "surviving_storeys": 4
+  },
+  {
+   "bay": 37,
+   "entrance": "LV",
+   "azimuth_model_deg": 282.4,
+   "azimuth_real_deg": 301.9,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 38,
+   "entrance": "LVI",
+   "azimuth_model_deg": 278.2,
+   "azimuth_real_deg": 297.7,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 39,
+   "entrance": "LVII",
+   "azimuth_model_deg": 274.1,
+   "azimuth_real_deg": 293.6,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 40,
+   "entrance": "W axis (unnumbered)",
+   "azimuth_model_deg": 270.0,
+   "azimuth_real_deg": 289.5,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 41,
+   "entrance": "LVIII",
+   "azimuth_model_deg": 265.9,
+   "azimuth_real_deg": 285.4,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 42,
+   "entrance": "LVIIII",
+   "azimuth_model_deg": 261.8,
+   "azimuth_real_deg": 281.3,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 43,
+   "entrance": "LX",
+   "azimuth_model_deg": 257.6,
+   "azimuth_real_deg": 277.1,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 44,
+   "entrance": "LXI",
+   "azimuth_model_deg": 253.5,
+   "azimuth_real_deg": 273.0,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 45,
+   "entrance": "LXII",
+   "azimuth_model_deg": 249.3,
+   "azimuth_real_deg": 268.8,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 46,
+   "entrance": "LXIII",
+   "azimuth_model_deg": 245.1,
+   "azimuth_real_deg": 264.6,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 47,
+   "entrance": "LXIIII",
+   "azimuth_model_deg": 240.8,
+   "azimuth_real_deg": 260.3,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 48,
+   "entrance": "LXV",
+   "azimuth_model_deg": 236.5,
+   "azimuth_real_deg": 256.0,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 49,
+   "entrance": "LXVI",
+   "azimuth_model_deg": 232.2,
+   "azimuth_real_deg": 251.7,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 50,
+   "entrance": "LXVII",
+   "azimuth_model_deg": 227.8,
+   "azimuth_real_deg": 247.3,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 51,
+   "entrance": "LXVIII",
+   "azimuth_model_deg": 223.3,
+   "azimuth_real_deg": 242.8,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 52,
+   "entrance": "LXVIIII",
+   "azimuth_model_deg": 218.7,
+   "azimuth_real_deg": 238.2,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 53,
+   "entrance": "LXX",
+   "azimuth_model_deg": 214.1,
+   "azimuth_real_deg": 233.6,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 54,
+   "entrance": "LXXI",
+   "azimuth_model_deg": 209.4,
+   "azimuth_real_deg": 228.9,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 55,
+   "entrance": "LXXII",
+   "azimuth_model_deg": 204.6,
+   "azimuth_real_deg": 224.1,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 56,
+   "entrance": "LXXIII",
+   "azimuth_model_deg": 199.8,
+   "azimuth_real_deg": 219.3,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 57,
+   "entrance": "LXXIIII",
+   "azimuth_model_deg": 194.9,
+   "azimuth_real_deg": 214.4,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 58,
+   "entrance": "LXXV",
+   "azimuth_model_deg": 190.0,
+   "azimuth_real_deg": 209.5,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 59,
+   "entrance": "LXXVI",
+   "azimuth_model_deg": 185.0,
+   "azimuth_real_deg": 204.5,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 60,
+   "entrance": "S axis (unnumbered)",
+   "azimuth_model_deg": 180.0,
+   "azimuth_real_deg": 199.5,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 61,
+   "entrance": "I",
+   "azimuth_model_deg": 175.0,
+   "azimuth_real_deg": 194.5,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 62,
+   "entrance": "II",
+   "azimuth_model_deg": 170.0,
+   "azimuth_real_deg": 189.5,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 63,
+   "entrance": "III",
+   "azimuth_model_deg": 165.1,
+   "azimuth_real_deg": 184.6,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 64,
+   "entrance": "IIII",
+   "azimuth_model_deg": 160.2,
+   "azimuth_real_deg": 179.7,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 65,
+   "entrance": "V",
+   "azimuth_model_deg": 155.4,
+   "azimuth_real_deg": 174.9,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 66,
+   "entrance": "VI",
+   "azimuth_model_deg": 150.6,
+   "azimuth_real_deg": 170.1,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 67,
+   "entrance": "VII",
+   "azimuth_model_deg": 145.9,
+   "azimuth_real_deg": 165.4,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 68,
+   "entrance": "VIII",
+   "azimuth_model_deg": 141.3,
+   "azimuth_real_deg": 160.8,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 69,
+   "entrance": "VIIII",
+   "azimuth_model_deg": 136.7,
+   "azimuth_real_deg": 156.2,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 70,
+   "entrance": "X",
+   "azimuth_model_deg": 132.2,
+   "azimuth_real_deg": 151.7,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 71,
+   "entrance": "XI",
+   "azimuth_model_deg": 127.8,
+   "azimuth_real_deg": 147.3,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 72,
+   "entrance": "XII",
+   "azimuth_model_deg": 123.5,
+   "azimuth_real_deg": 143.0,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 73,
+   "entrance": "XIII",
+   "azimuth_model_deg": 119.2,
+   "azimuth_real_deg": 138.7,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 74,
+   "entrance": "XIIII",
+   "azimuth_model_deg": 114.9,
+   "azimuth_real_deg": 134.4,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 75,
+   "entrance": "XV",
+   "azimuth_model_deg": 110.7,
+   "azimuth_real_deg": 130.2,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 76,
+   "entrance": "XVI",
+   "azimuth_model_deg": 106.5,
+   "azimuth_real_deg": 126.0,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 77,
+   "entrance": "XVII",
+   "azimuth_model_deg": 102.4,
+   "azimuth_real_deg": 121.9,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 78,
+   "entrance": "XVIII",
+   "azimuth_model_deg": 98.2,
+   "azimuth_real_deg": 117.7,
+   "surviving_storeys": 0
+  },
+  {
+   "bay": 79,
+   "entrance": "XVIIII",
+   "azimuth_model_deg": 94.1,
+   "azimuth_real_deg": 113.6,
+   "surviving_storeys": 0
+  }
+ ],
+ "counts": {
+  "bays_standing": 33,
+  "cells_standing": 132,
+  "cells_fallen": 188
+ },
+ "sources": [
+  {
+   "ref": "Colagrossi, L'Anfiteatro Flavio nei suoi venti secoli di storia (1913), ch. 2",
+   "url": "https://www.gutenberg.org/ebooks/68663.html.images",
+   "states": "47 arches fallen, 33 surviving: XXIII..XXXVIII, one unnumbered, XXXVIIII..LIIII; number I is to the right seen from the Caelian (south)."
+  },
+  {
+   "ref": "van Stekelenburg, Akroterion 35 (1990), p. 127",
+   "url": "https://akroterion.journals.ac.za/pub/article/view/565/628",
+   "states": "Of the 80 ground-floor outer arches only 33 remain."
+  },
+  {
+   "ref": "Wikipedia EN, Colosseum",
+   "url": "https://en.wikipedia.org/wiki/Colosseum",
+   "states": "Entrances XXIII to LIIII survive."
+  },
+  {
+   "ref": "Coccia, Como, Conforto, Ianniruberto, Historical Static Analysis of the Coliseum, Fig. 6 (plan after Rea, Beste, Lancaster 2002)",
+   "url": "https://the-colosseum.net/docs/Coccia%20Como%20Conforto%20-%20Statical%20analysis.pdf",
+   "states": "Plan with the four axial entrances: SUD between LXXVI and I, EST between XVIIII and XX, NORD between XXXVIII and XXXVIIII, OVEST between LVII and LVIII."
+  },
+  {
+   "ref": "Jokilehto, A History of Architectural Conservation, ch. 8",
+   "url": "https://www.iccrom.org/sites/default/files/ICCROM_05_HistoryofConservation02_en.pdf",
+   "states": "Stern's buttress (1806-07) at the east end, Valadier's (1823-26) at the west end."
+  },
+  {
+   "ref": "OpenStreetMap relation 1834818 (footprint), ellipse fit",
+   "url": "https://www.openstreetmap.org/relation/1834818",
+   "states": "Major axis about 109.5 deg true (ESE-WNW), measured, +-1.5 deg."
+  }
+ ],
+ "notes": [
+  "Bay index: bay i is centred on s = i/80 of the ellipse in build.py, counter-clockwise from the east end of the major axis; bay 0 = E axis, 20 = N axis, 40 = W axis, 60 = S axis.",
+  "Mapping: entrance numbers run counter-clockwise seen from above, so XX..XXXVIII = bays 1..19, N axis = bay 20, XXXVIIII..LVII = bays 21..39. Surviving XXIII..LIIII + N axis = bays 4..36 (33 bays, symmetric about the north axis: 16 + 1 + 16).",
+  "ASSUMPTION: all 33 surviving bays keep all 4 storeys (3 arcades + attic) to both ends. Based on photo reading (attic complete to the Stern end; at the Valadier end the ancient wall is full height through LIIII), not on a published per-storey count.",
+  "ASSUMPTION: Valadier's 19th-century brick arches west of LIIII (3 at ground level, 2 at the second order, 1 at the third: bays 37, 38, 39) are NOT counted as surviving, because they are a reconstruction. The variant that counts them is kept in standing_today_incl_valadier. The exact west limit is +-1 bay (OSM footprint and photo reading disagree).",
+  "The two arches next to Stern's buttress (XXIII, XXIIII = bays 4, 5) are walled up with brick on all three orders but the ancient wall stands: counted as surviving.",
+  "ASSUMPTION: the model's +Y axis (minor axis, north entrance) points to 19.5 deg true; azimuth_real = azimuth_model + 19.5. The model ellipse is 189 x 156 m with 80 equal-arc bays, so bay centres are within about half a bay of the real ones.",
+  "CAVEAT: the loss of the south side is traditionally attributed to the 1349 earthquake (Petrarch; Colagrossi), but van Stekelenburg argues for 1231 and Coccia et al. for deliberate dismantling with earthquakes finishing a weakened wall. The truth table is the wall as it stands today, whatever removed the rest."
+ ]
+}

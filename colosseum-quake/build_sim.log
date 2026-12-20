@@ -1,0 +1,23 @@
+00:00.767  blend            | Read blend: "~/zoyberg-work/colosseum-quake/colosseum_intact.blend"
+  bodies ACTIVE 201/1520 0.1s
+  bodies ACTIVE 401/1520 0.2s
+  bodies ACTIVE 601/1520 0.3s
+  bodies ACTIVE 801/1520 0.4s
+  bodies ACTIVE 1001/1520 0.5s
+  bodies ACTIVE 1201/1520 0.6s
+  bodies ACTIVE 1401/1520 0.7s
+  bodies ACTIVE 1520/1520 0.8s
+  bodies PASSIVE 82/82 0.1s
+bodies done 2.5s
+  constraints 500 2.7s
+  constraints 1000 2.8s
+  constraints 1500 2.9s
+  constraints 2000 3.0s
+  constraints 2500 3.1s
+  constraints 3000 3.2s
+Інформація: Saved as "sim_base.blend"
+Інформація: Saved as "sim_lean.blend"
+SIMBUILD {"blocks": 1520, "constraints": 3200, "passive": 82, "deleted_originals": 720, "details_parented": 1120, "mass_t": 171857.99266321483, "mass_outer_t": 103166.20654396982, "density": 2400.0, "lean_objects": 4802, "build_s": 9.7}
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit
