@@ -1,0 +1,32 @@
+00:01.262  blend            | Read blend: "~/zoyberg-work/colosseum-quake/sim_base.blend"
+00:06.864  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_normal/f_0000.jpg'
+00:09.747  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_normal/f_0003.jpg'
+00:12.391  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_normal/f_0006.jpg'
+00:14.740  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_normal/f_0009.jpg'
+00:17.034  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_normal/f_0012.jpg'
+00:19.416  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_normal/f_0015.jpg'
+00:21.659  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_normal/f_0018.jpg'
+00:24.266  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_normal/f_0021.jpg'
+00:26.590  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_normal/f_0024.jpg'
+00:29.046  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_normal/f_0027.jpg'
+00:31.455  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_normal/f_0030.jpg'
+00:33.921  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_normal/f_0033.jpg'
+00:36.351  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_normal/f_0036.jpg'
+00:38.770  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_normal/f_0039.jpg'
+00:41.232  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_normal/f_0042.jpg'
+00:43.607  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_normal/f_0045.jpg'
+00:46.066  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_normal/f_0048.jpg'
+00:48.497  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_normal/f_0051.jpg'
+00:50.905  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_normal/f_0054.jpg'
+00:53.295  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_normal/f_0057.jpg'
+  main part 0/3: 20 frames 51s
+00:55.783  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_normal/f_0060.jpg'
+00:58.201  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_normal/f_0063.jpg'
+01:00.668  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_normal/f_0066.jpg'
+01:03.165  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_normal/f_0069.jpg'
+01:05.600  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_normal/f_0072.jpg'
+01:07.950  render           | Saved: '~/zoyberg-work/colosseum-quake/out/frames_normal/f_0075.jpg'
+RENDERED main part 0/3: 26 frames in 66s
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit
