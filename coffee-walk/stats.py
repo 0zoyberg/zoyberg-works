@@ -38,7 +38,7 @@ w()
 w("## Validation (step 1)"); w()
 w(f"* First sloshing mode, standard mug 85 % full: formula {val['f_analytic_hz']:.3f} Hz, simulation {val['f_sim_hz']:.3f} Hz ({val['diff_percent']:+.1f} %, limit 15 %). Paper (Mayer & Krechetnikov 2012): about 3.65 Hz for a typical mug.")
 w(f"* Noise of the spilled-mL measure: {N:.0f} mL (largest level change among the {NJ['noise']['n_runs_nothing_crossed']} sweep runs in which nothing crossed the rim).")
-w(f"* Identical runs repeat exactly; turning the surface mesh on for rendering changes a run slightly (table below).")
+w(f"* Identical runs repeat exactly, with or without storing the liquid surface (table below: the nine tiles on screen equal their sweep runs). Rendering inside the bake process did disturb runs; that pass was discarded (`log.md`).")
 w()
 w("## Best and worst realistic settings (1.6 to 2.0 steps/s)"); w()
 real = [r for r in R if r["phase"] in ("A", "B") and r["seed"] == "1" and 1.6 <= float(r["step_freq"]) <= 2.0]
@@ -49,12 +49,12 @@ for k, name in (("hero_worst", "Hero \"worst\""), ("hero_best", "Hero \"best\"")
     if k in s3:
         d = s3[k]; p = d["params"]
         w(f"* {name} as shown in the video ({d['grid']['cell_m'] * 1000:.1f} mm grid, same parameters and seed as `{p['source_run']}`): {p['cup']['name']} cup, {p['fill'] * 100:.0f} % full, {p['step_freq']:.1f} steps/s, noise {p['noise']}: "
-          + (f"{d['spilled_ml']:.0f} mL, first drop over the rim in step {d['first_spill_step']}." if d["crossed_wall"] else f"0 mL, nothing over the rim (level change {-d['raw_deficit_ml']:+.1f} mL)."))
+          + (f"{d['spilled_ml']:.0f} mL, first drop over the rim in step {d['first_spill_step']}." if d["crossed_wall"] else f"0 mL, nothing over the rim (level drop {d['raw_deficit_ml']:+.1f} mL, most beyond the wall at one moment {d['outside_peak_ml']:.2f} mL against the 0.1 mL threshold)."))
 if "yw" in s3:
     d = s3["yw"]; w(f"* \"Your walk\" (the mug and step rate of the real clip): first drop over the rim in step {d['first_spill_step']}, {d['spilled_ml']:.0f} mL (below the {N:.0f} mL noise: the amount is not measurable). Real clip: {J('data/clip.json')['first_spill']['step_label'].lower()}.")
 w()
 w("## Grid tiles: sweep run against the bake on screen"); w()
-w("| setting | sweep (no mesh) | bake on screen (mesh on) |"); w("|---|---|---|")
+w("| setting | sweep run | bake on screen (surface stored) |"); w("|---|---|---|")
 S = {r["id"]: r for r in R}
 def cls(crossed, ml): return "0" if not crossed else (f"<{N:.0f} mL" if ml < N else f"{ml:.0f} mL")
 for i in plan["grid"]:
@@ -72,5 +72,5 @@ for name in ("out/coffee_walk_1x1.mp4", "out/preview.mp4"):
 for m in ("final", "preview"):
     p = f"data/step3/sound_{m}.json"
     if os.path.exists(p):
-        d = J(p); w(f"* sound ({m}): {d['integrated_lufs']:.1f} LUFS integrated, peak {d['true_peak_dbfs']:.1f} dBFS, {sum(1 for e in d['events'] if e[1] == 'step')} footsteps and {sum(1 for e in d['events'] if e[1] == 'splash')} splashes triggered by the simulation logs; sim sounds synthesised (`sound.py`), real part = the clip's own sound.")
+        d = J(p); w(f"* sound ({m}): {d['integrated_lufs']:.1f} LUFS integrated, peak {d['true_peak_dbfs']:.1f} dBFS, {sum(1 for e in d['events'] if e[1] == 'step')} footsteps and {sum(1 for e in d['events'] if e[1] == 'splash')} splashes in the 24 s timeline, triggered by the simulation logs; sim sounds synthesised (`sound.py`), real part = the clip's own sound.")
 open("stats.md", "w").write("\n".join(L) + "\n"); print("\n".join(L))

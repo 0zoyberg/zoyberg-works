@@ -1,168 +1,224 @@
-00:23.892  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0015.png'
-[hero_best] rendered frame 15 in 23.3s (48444 polys)
-00:32.620  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0016.png'
-[hero_best] rendered frame 16 in 8.7s (48552 polys)
-00:37.572  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0017.png'
-[hero_best] rendered frame 17 in 5.0s (48500 polys)
-00:43.738  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0018.png'
-[hero_best] rendered frame 18 in 6.2s (48460 polys)
-00:47.873  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0019.png'
-[hero_best] rendered frame 19 in 4.1s (48292 polys)
-00:56.574  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0020.png'
-[hero_best] rendered frame 20 in 8.7s (48520 polys)
-01:05.075  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0021.png'
-[hero_best] rendered frame 21 in 8.5s (48768 polys)
-01:10.610  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0022.png'
-[hero_best] rendered frame 22 in 5.5s (48828 polys)
-01:16.762  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0023.png'
-[hero_best] rendered frame 23 in 6.2s (49184 polys)
-01:38.626  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0024.png'
-[hero_best] rendered frame 24 in 21.9s (49168 polys)
-01:55.749  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0025.png'
-[hero_best] rendered frame 25 in 17.1s (49184 polys)
-02:15.426  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0026.png'
-[hero_best] rendered frame 26 in 19.7s (49088 polys)
-02:25.435  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0027.png'
-[hero_best] rendered frame 27 in 10.0s (48932 polys)
-02:32.680  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0028.png'
-[hero_best] rendered frame 28 in 7.2s (48592 polys)
-02:39.446  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0029.png'
-[hero_best] rendered frame 29 in 6.8s (48524 polys)
-02:46.228  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0030.png'
-[hero_best] rendered frame 30 in 6.8s (48412 polys)
-03:04.932  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0031.png'
-[hero_best] rendered frame 31 in 18.7s (48488 polys)
-03:11.528  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0032.png'
-[hero_best] rendered frame 32 in 6.6s (48548 polys)
-03:24.896  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0033.png'
-[hero_best] rendered frame 33 in 13.4s (48372 polys)
-03:31.223  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0034.png'
-[hero_best] rendered frame 34 in 6.3s (48264 polys)
-03:44.163  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0035.png'
-[hero_best] rendered frame 35 in 12.9s (48588 polys)
-03:58.889  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0036.png'
-[hero_best] rendered frame 36 in 14.7s (48860 polys)
-04:11.334  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0037.png'
-[hero_best] rendered frame 37 in 12.4s (48756 polys)
-04:29.236  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0038.png'
-[hero_best] rendered frame 38 in 17.9s (48580 polys)
-04:37.878  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0039.png'
-[hero_best] rendered frame 39 in 8.6s (48564 polys)
-04:50.447  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0040.png'
-[hero_best] rendered frame 40 in 12.6s (48328 polys)
-05:22.226  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0041.png'
-[hero_best] rendered frame 41 in 31.8s (48412 polys)
-05:33.214  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0042.png'
-[hero_best] rendered frame 42 in 11.0s (48824 polys)
-06:07.023  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0043.png'
-[hero_best] rendered frame 43 in 33.8s (49660 polys)
-06:21.554  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0044.png'
-[hero_best] rendered frame 44 in 14.5s (50332 polys)
-06:34.226  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0045.png'
-[hero_best] rendered frame 45 in 12.7s (50808 polys)
-06:43.931  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0046.png'
-[hero_best] rendered frame 46 in 9.7s (50664 polys)
-06:53.400  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0047.png'
-[hero_best] rendered frame 47 in 9.5s (50032 polys)
-07:04.945  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0048.png'
-[hero_best] rendered frame 48 in 11.5s (48788 polys)
-07:15.965  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0049.png'
-[hero_best] rendered frame 49 in 11.0s (48320 polys)
-07:25.317  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0050.png'
-[hero_best] rendered frame 50 in 9.4s (48972 polys)
-07:44.017  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0051.png'
-[hero_best] rendered frame 51 in 18.7s (49828 polys)
-07:53.713  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0052.png'
-[hero_best] rendered frame 52 in 9.7s (50044 polys)
-08:03.777  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0053.png'
-[hero_best] rendered frame 53 in 10.1s (49452 polys)
-08:15.175  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0054.png'
-[hero_best] rendered frame 54 in 11.4s (48160 polys)
-08:36.763  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0055.png'
-[hero_best] rendered frame 55 in 21.6s (48304 polys)
-08:51.220  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0056.png'
-[hero_best] rendered frame 56 in 14.5s (49576 polys)
-09:06.112  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0057.png'
-[hero_best] rendered frame 57 in 14.9s (50648 polys)
-09:19.214  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0058.png'
-[hero_best] rendered frame 58 in 13.1s (49984 polys)
-09:31.641  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0059.png'
-[hero_best] rendered frame 59 in 12.4s (48844 polys)
-09:42.277  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0399.png'
-[hero_best] rendered frame 399 in 10.6s (54108 polys)
-09:52.958  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0400.png'
-[hero_best] rendered frame 400 in 10.7s (57028 polys)
-10:02.358  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0402.png'
-[hero_best] rendered frame 402 in 9.4s (56772 polys)
-10:13.061  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0403.png'
-[hero_best] rendered frame 403 in 10.7s (54564 polys)
-10:24.735  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0404.png'
-[hero_best] rendered frame 404 in 11.7s (52560 polys)
-10:34.038  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0406.png'
-[hero_best] rendered frame 406 in 9.3s (56480 polys)
-10:51.314  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0407.png'
-[hero_best] rendered frame 407 in 17.3s (59208 polys)
-11:03.037  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0408.png'
-[hero_best] rendered frame 408 in 11.7s (58296 polys)
-11:22.038  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0410.png'
-[hero_best] rendered frame 410 in 19.0s (54116 polys)
-11:37.968  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0411.png'
-[hero_best] rendered frame 411 in 15.9s (52380 polys)
-11:52.489  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0412.png'
-[hero_best] rendered frame 412 in 14.5s (53908 polys)
-12:07.300  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0414.png'
-[hero_best] rendered frame 414 in 14.8s (57508 polys)
-12:20.517  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0415.png'
-[hero_best] rendered frame 415 in 13.2s (55248 polys)
-12:35.646  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0416.png'
-[hero_best] rendered frame 416 in 15.1s (52708 polys)
-12:45.563  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0418.png'
-[hero_best] rendered frame 418 in 9.9s (52140 polys)
-13:01.785  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0419.png'
-[hero_best] rendered frame 419 in 16.2s (55196 polys)
-13:15.929  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0420.png'
-[hero_best] rendered frame 420 in 14.1s (57324 polys)
-13:36.331  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0422.png'
-[hero_best] rendered frame 422 in 20.4s (54340 polys)
-13:49.583  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0423.png'
-[hero_best] rendered frame 423 in 13.3s (51492 polys)
-14:01.893  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0424.png'
-[hero_best] rendered frame 424 in 12.3s (50992 polys)
-14:16.011  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0426.png'
-[hero_best] rendered frame 426 in 14.1s (55756 polys)
-14:33.239  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0427.png'
-[hero_best] rendered frame 427 in 17.2s (56148 polys)
-14:46.794  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0428.png'
-[hero_best] rendered frame 428 in 13.6s (53988 polys)
-14:59.815  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0430.png'
-[hero_best] rendered frame 430 in 13.0s (50816 polys)
-15:15.809  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0431.png'
-[hero_best] rendered frame 431 in 16.0s (52876 polys)
-15:24.864  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0432.png'
-[hero_best] rendered frame 432 in 9.1s (55004 polys)
-15:35.823  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0434.png'
-[hero_best] rendered frame 434 in 11.0s (54100 polys)
-15:46.773  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0435.png'
-[hero_best] rendered frame 435 in 10.9s (51012 polys)
-15:56.742  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0436.png'
-[hero_best] rendered frame 436 in 10.0s (50484 polys)
-16:08.793  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0438.png'
-[hero_best] rendered frame 438 in 12.1s (55376 polys)
-16:24.903  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0439.png'
-[hero_best] rendered frame 439 in 16.1s (57108 polys)
-16:36.966  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0440.png'
-[hero_best] rendered frame 440 in 12.1s (56192 polys)
-16:49.257  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0442.png'
-[hero_best] rendered frame 442 in 12.3s (51524 polys)
-16:56.580  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0443.png'
-[hero_best] rendered frame 443 in 7.3s (52052 polys)
-17:07.013  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0444.png'
-[hero_best] rendered frame 444 in 10.4s (54768 polys)
-17:14.238  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0446.png'
-[hero_best] rendered frame 446 in 7.2s (56540 polys)
-17:22.311  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0462.png'
-[hero_best] rendered frame 462 in 8.1s (52144 polys)
-[hero_best] DONE rendered 82 frames in 1042s, res 800, samples 64
+00:11.364  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0001.png'
+[hero_best] rendered frame 1 in 10.4s (47204 polys)
+00:18.474  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0002.png'
+[hero_best] rendered frame 2 in 7.1s (47132 polys)
+00:36.376  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0004.png'
+[hero_best] rendered frame 4 in 17.9s (47104 polys)
+00:43.806  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0005.png'
+[hero_best] rendered frame 5 in 7.4s (47644 polys)
+00:51.263  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0006.png'
+[hero_best] rendered frame 6 in 7.5s (48000 polys)
+00:56.104  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0008.png'
+[hero_best] rendered frame 8 in 4.8s (47936 polys)
+01:01.269  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0009.png'
+[hero_best] rendered frame 9 in 5.2s (47844 polys)
+01:10.662  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0010.png'
+[hero_best] rendered frame 10 in 9.4s (48260 polys)
+01:19.673  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0012.png'
+[hero_best] rendered frame 12 in 9.0s (48572 polys)
+01:28.406  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0013.png'
+[hero_best] rendered frame 13 in 8.7s (48528 polys)
+01:34.911  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0014.png'
+[hero_best] rendered frame 14 in 6.5s (48424 polys)
+01:42.853  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0060.png'
+[hero_best] rendered frame 60 in 7.9s (48160 polys)
+01:49.164  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0061.png'
+[hero_best] rendered frame 61 in 6.3s (48928 polys)
+01:57.125  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0062.png'
+[hero_best] rendered frame 62 in 8.0s (49012 polys)
+02:06.021  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0064.png'
+[hero_best] rendered frame 64 in 8.9s (48236 polys)
+02:12.263  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0065.png'
+[hero_best] rendered frame 65 in 6.2s (49192 polys)
+02:20.445  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0066.png'
+[hero_best] rendered frame 66 in 8.2s (50184 polys)
+02:28.014  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0068.png'
+[hero_best] rendered frame 68 in 7.6s (50744 polys)
+02:42.720  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0069.png'
+[hero_best] rendered frame 69 in 14.7s (49268 polys)
+02:49.057  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0070.png'
+[hero_best] rendered frame 70 in 6.3s (48416 polys)
+02:55.859  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0072.png'
+[hero_best] rendered frame 72 in 6.8s (51096 polys)
+03:04.691  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0073.png'
+[hero_best] rendered frame 73 in 8.8s (52204 polys)
+03:13.143  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0074.png'
+[hero_best] rendered frame 74 in 8.5s (51656 polys)
+03:21.444  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0076.png'
+[hero_best] rendered frame 76 in 8.3s (48240 polys)
+03:26.545  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0077.png'
+[hero_best] rendered frame 77 in 5.1s (48556 polys)
+03:33.161  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0078.png'
+[hero_best] rendered frame 78 in 6.6s (49984 polys)
+03:43.011  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0080.png'
+[hero_best] rendered frame 80 in 9.9s (50592 polys)
+03:52.019  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0081.png'
+[hero_best] rendered frame 81 in 9.0s (49072 polys)
+04:02.509  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0082.png'
+[hero_best] rendered frame 82 in 10.5s (48040 polys)
+04:11.590  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0084.png'
+[hero_best] rendered frame 84 in 9.1s (48268 polys)
+04:20.679  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0085.png'
+[hero_best] rendered frame 85 in 9.1s (48688 polys)
+04:28.682  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0086.png'
+[hero_best] rendered frame 86 in 8.0s (48724 polys)
+04:33.429  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0088.png'
+[hero_best] rendered frame 88 in 4.7s (49248 polys)
+04:42.140  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0089.png'
+[hero_best] rendered frame 89 in 8.7s (48968 polys)
+04:52.150  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0090.png'
+[hero_best] rendered frame 90 in 10.0s (48812 polys)
+05:00.744  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0092.png'
+[hero_best] rendered frame 92 in 8.6s (49080 polys)
+05:06.883  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0093.png'
+[hero_best] rendered frame 93 in 6.1s (49064 polys)
+05:20.727  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0094.png'
+[hero_best] rendered frame 94 in 13.8s (48724 polys)
+05:32.831  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0096.png'
+[hero_best] rendered frame 96 in 12.1s (48632 polys)
+05:37.954  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0097.png'
+[hero_best] rendered frame 97 in 5.1s (48660 polys)
+05:44.931  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0098.png'
+[hero_best] rendered frame 98 in 7.0s (48676 polys)
+05:52.904  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0100.png'
+[hero_best] rendered frame 100 in 8.0s (48344 polys)
+06:02.495  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0101.png'
+[hero_best] rendered frame 101 in 9.6s (48316 polys)
+06:09.367  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0102.png'
+[hero_best] rendered frame 102 in 6.9s (48704 polys)
+06:19.132  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0104.png'
+[hero_best] rendered frame 104 in 9.8s (49004 polys)
+06:29.961  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0105.png'
+[hero_best] rendered frame 105 in 10.8s (49248 polys)
+06:39.737  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0106.png'
+[hero_best] rendered frame 106 in 9.8s (48944 polys)
+06:46.194  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0108.png'
+[hero_best] rendered frame 108 in 6.5s (48564 polys)
+06:52.123  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0109.png'
+[hero_best] rendered frame 109 in 5.9s (48428 polys)
+06:58.912  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0110.png'
+[hero_best] rendered frame 110 in 6.8s (49276 polys)
+07:08.739  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0112.png'
+[hero_best] rendered frame 112 in 9.8s (50896 polys)
+07:19.707  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0113.png'
+[hero_best] rendered frame 113 in 11.0s (50816 polys)
+07:25.872  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0114.png'
+[hero_best] rendered frame 114 in 6.2s (49604 polys)
+07:33.485  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0116.png'
+[hero_best] rendered frame 116 in 7.6s (48176 polys)
+07:41.483  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0117.png'
+[hero_best] rendered frame 117 in 8.0s (49092 polys)
+07:48.497  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0118.png'
+[hero_best] rendered frame 118 in 7.0s (49752 polys)
+07:57.488  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0120.png'
+[hero_best] rendered frame 120 in 9.0s (48296 polys)
+08:08.110  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0121.png'
+[hero_best] rendered frame 121 in 10.6s (48604 polys)
+08:14.798  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0122.png'
+[hero_best] rendered frame 122 in 6.7s (49012 polys)
+08:24.505  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0124.png'
+[hero_best] rendered frame 124 in 9.7s (48636 polys)
+08:31.698  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0125.png'
+[hero_best] rendered frame 125 in 7.2s (49444 polys)
+08:41.028  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0126.png'
+[hero_best] rendered frame 126 in 9.3s (50724 polys)
+08:48.630  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0128.png'
+[hero_best] rendered frame 128 in 7.6s (51108 polys)
+08:54.388  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0129.png'
+[hero_best] rendered frame 129 in 5.8s (50024 polys)
+09:09.875  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0130.png'
+[hero_best] rendered frame 130 in 15.5s (48796 polys)
+09:17.521  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0132.png'
+[hero_best] rendered frame 132 in 7.6s (51220 polys)
+09:36.373  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0133.png'
+[hero_best] rendered frame 133 in 18.9s (52140 polys)
+09:50.960  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0134.png'
+[hero_best] rendered frame 134 in 14.6s (52376 polys)
+09:58.462  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0136.png'
+[hero_best] rendered frame 136 in 7.5s (48824 polys)
+10:08.775  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0137.png'
+[hero_best] rendered frame 137 in 10.3s (48408 polys)
+10:15.861  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0138.png'
+[hero_best] rendered frame 138 in 7.1s (50952 polys)
+10:21.189  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0140.png'
+[hero_best] rendered frame 140 in 5.3s (52704 polys)
+10:38.502  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0141.png'
+[hero_best] rendered frame 141 in 17.3s (50532 polys)
+10:46.758  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0142.png'
+[hero_best] rendered frame 142 in 8.3s (48436 polys)
+10:52.081  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0144.png'
+[hero_best] rendered frame 144 in 5.3s (48376 polys)
+10:59.020  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0145.png'
+[hero_best] rendered frame 145 in 6.9s (49120 polys)
+11:08.901  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0146.png'
+[hero_best] rendered frame 146 in 9.9s (48768 polys)
+11:15.391  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0148.png'
+[hero_best] rendered frame 148 in 6.5s (49672 polys)
+11:21.271  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0149.png'
+[hero_best] rendered frame 149 in 5.9s (50320 polys)
+11:29.308  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0150.png'
+[hero_best] rendered frame 150 in 8.0s (50376 polys)
+11:36.066  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0152.png'
+[hero_best] rendered frame 152 in 6.8s (48476 polys)
+11:46.159  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0375.png'
+[hero_best] rendered frame 375 in 10.1s (50752 polys)
+11:53.148  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0376.png'
+[hero_best] rendered frame 376 in 7.0s (52668 polys)
+11:59.980  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0378.png'
+[hero_best] rendered frame 378 in 6.8s (52972 polys)
+12:08.426  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0379.png'
+[hero_best] rendered frame 379 in 8.4s (50036 polys)
+12:18.637  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0380.png'
+[hero_best] rendered frame 380 in 10.2s (49044 polys)
+12:29.493  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0382.png'
+[hero_best] rendered frame 382 in 10.9s (51016 polys)
+12:35.785  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0383.png'
+[hero_best] rendered frame 383 in 6.3s (51000 polys)
+12:41.801  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0384.png'
+[hero_best] rendered frame 384 in 6.0s (49432 polys)
+12:51.812  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0386.png'
+[hero_best] rendered frame 386 in 10.0s (50480 polys)
+12:59.351  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0387.png'
+[hero_best] rendered frame 387 in 7.5s (52588 polys)
+13:06.919  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0388.png'
+[hero_best] rendered frame 388 in 7.6s (53524 polys)
+13:13.817  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0390.png'
+[hero_best] rendered frame 390 in 6.9s (50224 polys)
+13:20.528  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0391.png'
+[hero_best] rendered frame 391 in 6.7s (49232 polys)
+13:28.395  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0392.png'
+[hero_best] rendered frame 392 in 7.9s (50968 polys)
+13:36.257  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0394.png'
+[hero_best] rendered frame 394 in 7.9s (56636 polys)
+13:42.375  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0395.png'
+[hero_best] rendered frame 395 in 6.1s (56172 polys)
+13:50.368  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0396.png'
+[hero_best] rendered frame 396 in 8.0s (54704 polys)
+13:59.680  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0398.png'
+[hero_best] rendered frame 398 in 9.3s (50740 polys)
+14:07.150  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0447.png'
+[hero_best] rendered frame 447 in 7.5s (53996 polys)
+14:18.119  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0448.png'
+[hero_best] rendered frame 448 in 11.0s (51408 polys)
+14:26.015  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0450.png'
+[hero_best] rendered frame 450 in 7.9s (53760 polys)
+14:33.080  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0451.png'
+[hero_best] rendered frame 451 in 7.1s (55800 polys)
+14:38.105  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0452.png'
+[hero_best] rendered frame 452 in 5.0s (56588 polys)
+14:43.776  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0454.png'
+[hero_best] rendered frame 454 in 5.7s (51996 polys)
+14:51.601  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0455.png'
+[hero_best] rendered frame 455 in 7.8s (51032 polys)
+15:02.484  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0456.png'
+[hero_best] rendered frame 456 in 10.9s (53180 polys)
+15:10.006  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0458.png'
+[hero_best] rendered frame 458 in 7.5s (56824 polys)
+15:17.199  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0459.png'
+[hero_best] rendered frame 459 in 7.2s (54928 polys)
+15:22.279  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_best/hero_best_0460.png'
+[hero_best] rendered frame 460 in 5.1s (52176 polys)
+[hero_best] DONE rendered 110 frames in 921s, res 800, samples 64
 Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
 
 Blender quit

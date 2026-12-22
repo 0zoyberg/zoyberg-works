@@ -1,168 +1,224 @@
-00:07.852  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0015.png'
-[hero_worst] rendered frame 15 in 7.2s (86396 polys)
-00:18.226  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0016.png'
-[hero_worst] rendered frame 16 in 10.4s (87292 polys)
-00:39.257  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0017.png'
-[hero_worst] rendered frame 17 in 21.0s (88284 polys)
-01:02.915  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0018.png'
-[hero_worst] rendered frame 18 in 23.7s (89608 polys)
-01:21.576  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0019.png'
-[hero_worst] rendered frame 19 in 18.7s (91536 polys)
-01:31.664  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0020.png'
-[hero_worst] rendered frame 20 in 10.1s (94348 polys)
-01:39.819  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0021.png'
-[hero_worst] rendered frame 21 in 8.2s (99640 polys)
-01:58.002  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0022.png'
-[hero_worst] rendered frame 22 in 18.2s (103480 polys)
-02:07.852  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0023.png'
-[hero_worst] rendered frame 23 in 9.8s (106516 polys)
-02:15.143  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0024.png'
-[hero_worst] rendered frame 24 in 7.3s (110632 polys)
-02:21.574  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0025.png'
-[hero_worst] rendered frame 25 in 6.4s (111000 polys)
-02:31.104  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0026.png'
-[hero_worst] rendered frame 26 in 9.5s (112080 polys)
-02:38.289  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0027.png'
-[hero_worst] rendered frame 27 in 7.2s (115816 polys)
-02:48.502  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0028.png'
-[hero_worst] rendered frame 28 in 10.2s (120052 polys)
-03:03.303  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0029.png'
-[hero_worst] rendered frame 29 in 14.8s (121032 polys)
-03:16.252  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0030.png'
-[hero_worst] rendered frame 30 in 12.9s (127260 polys)
-03:26.234  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0031.png'
-[hero_worst] rendered frame 31 in 10.0s (127152 polys)
-04:12.529  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0032.png'
-[hero_worst] rendered frame 32 in 46.3s (123236 polys)
-04:46.547  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0033.png'
-[hero_worst] rendered frame 33 in 34.0s (120656 polys)
-05:00.889  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0034.png'
-[hero_worst] rendered frame 34 in 14.3s (114368 polys)
-05:16.109  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0035.png'
-[hero_worst] rendered frame 35 in 15.2s (107616 polys)
-05:27.498  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0036.png'
-[hero_worst] rendered frame 36 in 11.4s (98660 polys)
-05:41.172  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0037.png'
-[hero_worst] rendered frame 37 in 13.7s (92228 polys)
-05:52.612  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0038.png'
-[hero_worst] rendered frame 38 in 11.4s (87764 polys)
-06:05.740  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0039.png'
-[hero_worst] rendered frame 39 in 13.1s (85640 polys)
-06:23.674  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0040.png'
-[hero_worst] rendered frame 40 in 17.9s (85340 polys)
-06:35.267  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0041.png'
-[hero_worst] rendered frame 41 in 11.6s (86420 polys)
-06:46.984  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0042.png'
-[hero_worst] rendered frame 42 in 11.7s (89600 polys)
-07:07.129  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0043.png'
-[hero_worst] rendered frame 43 in 20.1s (94028 polys)
-07:27.220  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0044.png'
-[hero_worst] rendered frame 44 in 20.1s (99676 polys)
-07:39.070  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0045.png'
-[hero_worst] rendered frame 45 in 11.8s (104472 polys)
-07:49.748  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0046.png'
-[hero_worst] rendered frame 46 in 10.7s (108484 polys)
-08:22.171  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0047.png'
-[hero_worst] rendered frame 47 in 32.4s (113212 polys)
-08:48.316  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0048.png'
-[hero_worst] rendered frame 48 in 26.1s (114480 polys)
-09:02.293  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0049.png'
-[hero_worst] rendered frame 49 in 14.0s (120616 polys)
-09:26.968  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0050.png'
-[hero_worst] rendered frame 50 in 24.7s (124052 polys)
-09:48.608  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0051.png'
-[hero_worst] rendered frame 51 in 21.6s (126236 polys)
-09:59.967  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0052.png'
-[hero_worst] rendered frame 52 in 11.4s (121432 polys)
-10:22.485  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0053.png'
-[hero_worst] rendered frame 53 in 22.5s (113948 polys)
-10:38.700  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0054.png'
-[hero_worst] rendered frame 54 in 16.2s (100584 polys)
-11:08.661  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0055.png'
-[hero_worst] rendered frame 55 in 30.0s (89472 polys)
-11:25.849  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0056.png'
-[hero_worst] rendered frame 56 in 17.2s (82672 polys)
-11:43.980  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0057.png'
-[hero_worst] rendered frame 57 in 18.1s (82256 polys)
-12:05.550  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0058.png'
-[hero_worst] rendered frame 58 in 21.6s (83292 polys)
-12:19.068  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0059.png'
-[hero_worst] rendered frame 59 in 13.5s (84656 polys)
-12:43.560  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0399.png'
-[hero_worst] rendered frame 399 in 24.5s (88052 polys)
-13:01.225  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0400.png'
-[hero_worst] rendered frame 400 in 17.7s (91856 polys)
-13:16.392  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0402.png'
-[hero_worst] rendered frame 402 in 15.2s (88644 polys)
-13:35.325  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0403.png'
-[hero_worst] rendered frame 403 in 18.9s (90004 polys)
-13:47.980  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0404.png'
-[hero_worst] rendered frame 404 in 12.7s (91548 polys)
-14:13.336  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0406.png'
-[hero_worst] rendered frame 406 in 25.4s (99316 polys)
-14:27.883  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0407.png'
-[hero_worst] rendered frame 407 in 14.5s (105976 polys)
-14:47.004  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0408.png'
-[hero_worst] rendered frame 408 in 19.1s (105000 polys)
-14:58.426  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0410.png'
-[hero_worst] rendered frame 410 in 11.4s (92224 polys)
-15:09.341  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0411.png'
-[hero_worst] rendered frame 411 in 10.9s (89128 polys)
-15:26.111  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0412.png'
-[hero_worst] rendered frame 412 in 16.8s (89760 polys)
-15:42.390  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0414.png'
-[hero_worst] rendered frame 414 in 16.3s (95192 polys)
-15:53.745  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0415.png'
-[hero_worst] rendered frame 415 in 11.4s (97900 polys)
-16:08.364  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0416.png'
-[hero_worst] rendered frame 416 in 14.6s (93512 polys)
-16:20.928  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0418.png'
-[hero_worst] rendered frame 418 in 12.6s (87748 polys)
-16:31.615  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0419.png'
-[hero_worst] rendered frame 419 in 10.7s (88080 polys)
-16:43.977  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0420.png'
-[hero_worst] rendered frame 420 in 12.4s (89348 polys)
-16:57.561  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0422.png'
-[hero_worst] rendered frame 422 in 13.6s (93320 polys)
-17:09.074  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0423.png'
-[hero_worst] rendered frame 423 in 11.5s (89684 polys)
-17:20.381  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0424.png'
-[hero_worst] rendered frame 424 in 11.3s (85024 polys)
-17:31.445  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0426.png'
-[hero_worst] rendered frame 426 in 11.1s (82712 polys)
-17:40.677  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0427.png'
-[hero_worst] rendered frame 427 in 9.2s (81860 polys)
-17:51.511  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0428.png'
-[hero_worst] rendered frame 428 in 10.8s (83944 polys)
-18:03.771  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0430.png'
-[hero_worst] rendered frame 430 in 12.3s (88116 polys)
-18:14.286  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0431.png'
-[hero_worst] rendered frame 431 in 10.5s (85636 polys)
-18:25.811  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0432.png'
-[hero_worst] rendered frame 432 in 11.5s (83568 polys)
-18:36.548  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0434.png'
-[hero_worst] rendered frame 434 in 10.7s (80148 polys)
-18:46.143  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0435.png'
-[hero_worst] rendered frame 435 in 9.6s (80660 polys)
-18:55.264  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0436.png'
-[hero_worst] rendered frame 436 in 9.1s (82684 polys)
-19:05.652  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0438.png'
-[hero_worst] rendered frame 438 in 10.4s (84012 polys)
-19:16.390  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0439.png'
-[hero_worst] rendered frame 439 in 10.7s (82984 polys)
-19:27.434  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0440.png'
-[hero_worst] rendered frame 440 in 11.0s (81976 polys)
-19:39.866  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0442.png'
-[hero_worst] rendered frame 442 in 12.4s (79692 polys)
-19:52.469  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0443.png'
-[hero_worst] rendered frame 443 in 12.6s (81388 polys)
-20:03.487  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0444.png'
-[hero_worst] rendered frame 444 in 11.0s (82940 polys)
-20:12.381  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0446.png'
-[hero_worst] rendered frame 446 in 8.9s (81460 polys)
-20:23.390  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0462.png'
-[hero_worst] rendered frame 462 in 11.0s (77396 polys)
-[hero_worst] DONE rendered 82 frames in 1223s, res 704, samples 64
+00:09.032  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0001.png'
+[hero_worst] rendered frame 1 in 8.1s (82460 polys)
+00:16.634  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0002.png'
+[hero_worst] rendered frame 2 in 7.6s (82456 polys)
+00:28.554  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0004.png'
+[hero_worst] rendered frame 4 in 11.9s (82480 polys)
+00:38.990  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0005.png'
+[hero_worst] rendered frame 5 in 10.4s (83856 polys)
+00:51.819  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0006.png'
+[hero_worst] rendered frame 6 in 12.8s (84404 polys)
+01:09.092  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0008.png'
+[hero_worst] rendered frame 8 in 17.3s (84944 polys)
+01:27.641  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0009.png'
+[hero_worst] rendered frame 9 in 18.5s (85148 polys)
+01:35.691  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0010.png'
+[hero_worst] rendered frame 10 in 8.0s (85648 polys)
+01:49.819  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0012.png'
+[hero_worst] rendered frame 12 in 14.1s (85496 polys)
+01:57.541  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0013.png'
+[hero_worst] rendered frame 13 in 7.7s (85616 polys)
+02:11.306  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0014.png'
+[hero_worst] rendered frame 14 in 13.8s (86252 polys)
+02:24.954  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0060.png'
+[hero_worst] rendered frame 60 in 13.6s (85352 polys)
+02:42.114  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0061.png'
+[hero_worst] rendered frame 61 in 17.2s (87076 polys)
+02:52.737  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0062.png'
+[hero_worst] rendered frame 62 in 10.6s (89984 polys)
+03:04.084  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0064.png'
+[hero_worst] rendered frame 64 in 11.3s (94872 polys)
+03:13.033  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0065.png'
+[hero_worst] rendered frame 65 in 8.9s (95528 polys)
+03:26.528  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0066.png'
+[hero_worst] rendered frame 66 in 13.5s (97076 polys)
+03:41.033  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0068.png'
+[hero_worst] rendered frame 68 in 14.5s (93192 polys)
+03:52.830  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0069.png'
+[hero_worst] rendered frame 69 in 11.8s (89828 polys)
+03:59.150  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0070.png'
+[hero_worst] rendered frame 70 in 6.3s (86924 polys)
+04:12.688  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0072.png'
+[hero_worst] rendered frame 72 in 13.5s (83912 polys)
+04:24.705  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0073.png'
+[hero_worst] rendered frame 73 in 12.0s (84668 polys)
+04:35.539  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0074.png'
+[hero_worst] rendered frame 74 in 10.8s (86280 polys)
+04:47.363  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0076.png'
+[hero_worst] rendered frame 76 in 11.8s (88704 polys)
+04:53.379  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0077.png'
+[hero_worst] rendered frame 77 in 6.0s (88012 polys)
+05:06.973  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0078.png'
+[hero_worst] rendered frame 78 in 13.6s (85368 polys)
+05:14.034  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0080.png'
+[hero_worst] rendered frame 80 in 7.1s (82952 polys)
+05:25.545  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0081.png'
+[hero_worst] rendered frame 81 in 11.5s (83044 polys)
+05:43.682  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0082.png'
+[hero_worst] rendered frame 82 in 18.1s (83532 polys)
+06:02.252  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0084.png'
+[hero_worst] rendered frame 84 in 18.6s (86308 polys)
+06:16.262  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0085.png'
+[hero_worst] rendered frame 85 in 14.0s (90216 polys)
+06:26.476  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0086.png'
+[hero_worst] rendered frame 86 in 10.2s (93800 polys)
+06:40.473  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0088.png'
+[hero_worst] rendered frame 88 in 14.0s (102216 polys)
+06:50.980  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0089.png'
+[hero_worst] rendered frame 89 in 10.5s (107100 polys)
+07:02.174  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0090.png'
+[hero_worst] rendered frame 90 in 11.2s (107068 polys)
+07:13.657  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0092.png'
+[hero_worst] rendered frame 92 in 11.5s (100164 polys)
+07:24.719  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0093.png'
+[hero_worst] rendered frame 93 in 11.1s (96976 polys)
+07:32.621  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0094.png'
+[hero_worst] rendered frame 94 in 7.9s (98868 polys)
+07:41.091  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0096.png'
+[hero_worst] rendered frame 96 in 8.5s (110368 polys)
+08:01.532  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0097.png'
+[hero_worst] rendered frame 97 in 20.4s (114164 polys)
+08:09.522  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0098.png'
+[hero_worst] rendered frame 98 in 8.0s (110844 polys)
+08:22.538  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0100.png'
+[hero_worst] rendered frame 100 in 13.0s (92764 polys)
+08:27.689  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0101.png'
+[hero_worst] rendered frame 101 in 5.2s (88844 polys)
+08:40.469  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0102.png'
+[hero_worst] rendered frame 102 in 12.8s (89696 polys)
+08:48.871  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0104.png'
+[hero_worst] rendered frame 104 in 8.4s (94832 polys)
+09:07.912  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0105.png'
+[hero_worst] rendered frame 105 in 19.0s (94432 polys)
+09:21.508  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0106.png'
+[hero_worst] rendered frame 106 in 13.6s (93924 polys)
+09:28.750  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0108.png'
+[hero_worst] rendered frame 108 in 7.2s (86760 polys)
+09:42.016  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0109.png'
+[hero_worst] rendered frame 109 in 13.3s (84328 polys)
+09:52.988  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0110.png'
+[hero_worst] rendered frame 110 in 11.0s (84248 polys)
+10:01.888  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0112.png'
+[hero_worst] rendered frame 112 in 8.9s (84904 polys)
+10:11.331  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0113.png'
+[hero_worst] rendered frame 113 in 9.4s (85544 polys)
+10:23.202  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0114.png'
+[hero_worst] rendered frame 114 in 11.9s (87140 polys)
+10:29.836  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0116.png'
+[hero_worst] rendered frame 116 in 6.6s (86540 polys)
+10:51.514  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0117.png'
+[hero_worst] rendered frame 117 in 21.7s (87212 polys)
+11:02.744  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0118.png'
+[hero_worst] rendered frame 118 in 11.2s (87000 polys)
+11:10.602  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0120.png'
+[hero_worst] rendered frame 120 in 7.9s (83280 polys)
+11:23.321  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0121.png'
+[hero_worst] rendered frame 121 in 12.7s (82072 polys)
+11:34.574  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0122.png'
+[hero_worst] rendered frame 122 in 11.3s (81720 polys)
+11:42.726  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0124.png'
+[hero_worst] rendered frame 124 in 8.2s (82240 polys)
+11:49.826  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0125.png'
+[hero_worst] rendered frame 125 in 7.1s (83308 polys)
+12:15.328  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0126.png'
+[hero_worst] rendered frame 126 in 25.5s (84268 polys)
+12:27.095  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0128.png'
+[hero_worst] rendered frame 128 in 11.8s (86136 polys)
+12:38.710  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0129.png'
+[hero_worst] rendered frame 129 in 11.6s (87112 polys)
+12:49.845  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0130.png'
+[hero_worst] rendered frame 130 in 11.1s (87292 polys)
+13:01.632  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0132.png'
+[hero_worst] rendered frame 132 in 11.8s (87848 polys)
+13:10.328  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0133.png'
+[hero_worst] rendered frame 133 in 8.7s (89904 polys)
+13:22.790  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0134.png'
+[hero_worst] rendered frame 134 in 12.5s (90196 polys)
+13:33.156  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0136.png'
+[hero_worst] rendered frame 136 in 10.4s (93828 polys)
+13:39.038  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0137.png'
+[hero_worst] rendered frame 137 in 5.9s (98840 polys)
+13:50.712  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0138.png'
+[hero_worst] rendered frame 138 in 11.7s (107004 polys)
+14:02.776  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0140.png'
+[hero_worst] rendered frame 140 in 12.1s (107060 polys)
+14:14.136  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0141.png'
+[hero_worst] rendered frame 141 in 11.4s (98748 polys)
+14:26.443  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0142.png'
+[hero_worst] rendered frame 142 in 12.3s (92172 polys)
+14:47.031  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0144.png'
+[hero_worst] rendered frame 144 in 20.6s (95756 polys)
+14:54.161  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0145.png'
+[hero_worst] rendered frame 145 in 7.1s (98524 polys)
+15:01.938  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0146.png'
+[hero_worst] rendered frame 146 in 7.8s (103760 polys)
+15:14.421  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0148.png'
+[hero_worst] rendered frame 148 in 12.5s (104608 polys)
+15:26.105  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0149.png'
+[hero_worst] rendered frame 149 in 11.7s (102876 polys)
+15:37.169  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0150.png'
+[hero_worst] rendered frame 150 in 11.1s (95872 polys)
+15:47.976  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0152.png'
+[hero_worst] rendered frame 152 in 10.8s (87124 polys)
+15:58.376  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0375.png'
+[hero_worst] rendered frame 375 in 10.4s (92080 polys)
+16:05.967  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0376.png'
+[hero_worst] rendered frame 376 in 7.6s (95052 polys)
+16:13.780  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0378.png'
+[hero_worst] rendered frame 378 in 7.8s (86228 polys)
+16:23.803  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0379.png'
+[hero_worst] rendered frame 379 in 10.0s (82296 polys)
+16:34.816  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0380.png'
+[hero_worst] rendered frame 380 in 11.0s (80156 polys)
+16:46.205  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0382.png'
+[hero_worst] rendered frame 382 in 11.4s (77924 polys)
+16:57.206  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0383.png'
+[hero_worst] rendered frame 383 in 11.0s (77608 polys)
+17:08.112  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0384.png'
+[hero_worst] rendered frame 384 in 10.9s (77660 polys)
+17:18.682  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0386.png'
+[hero_worst] rendered frame 386 in 10.6s (77492 polys)
+17:30.701  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0387.png'
+[hero_worst] rendered frame 387 in 12.0s (78408 polys)
+17:36.690  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0388.png'
+[hero_worst] rendered frame 388 in 6.0s (79288 polys)
+17:46.224  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0390.png'
+[hero_worst] rendered frame 390 in 9.5s (78360 polys)
+17:57.333  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0391.png'
+[hero_worst] rendered frame 391 in 11.1s (78128 polys)
+18:05.692  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0392.png'
+[hero_worst] rendered frame 392 in 8.4s (78700 polys)
+18:12.784  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0394.png'
+[hero_worst] rendered frame 394 in 7.1s (82008 polys)
+18:20.839  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0395.png'
+[hero_worst] rendered frame 395 in 8.1s (82636 polys)
+18:31.483  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0396.png'
+[hero_worst] rendered frame 396 in 10.6s (83580 polys)
+18:42.637  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0398.png'
+[hero_worst] rendered frame 398 in 11.2s (86156 polys)
+18:52.873  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0447.png'
+[hero_worst] rendered frame 447 in 10.2s (79996 polys)
+18:58.708  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0448.png'
+[hero_worst] rendered frame 448 in 5.8s (78296 polys)
+19:08.868  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0450.png'
+[hero_worst] rendered frame 450 in 10.2s (80048 polys)
+19:14.015  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0451.png'
+[hero_worst] rendered frame 451 in 5.1s (81468 polys)
+19:24.156  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0452.png'
+[hero_worst] rendered frame 452 in 10.1s (81860 polys)
+19:36.295  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0454.png'
+[hero_worst] rendered frame 454 in 12.1s (78504 polys)
+19:55.427  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0455.png'
+[hero_worst] rendered frame 455 in 19.1s (77752 polys)
+20:06.814  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0456.png'
+[hero_worst] rendered frame 456 in 11.4s (78576 polys)
+20:18.253  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0458.png'
+[hero_worst] rendered frame 458 in 11.4s (82576 polys)
+20:31.465  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0459.png'
+[hero_worst] rendered frame 459 in 13.2s (82196 polys)
+20:43.882  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_hero_worst/hero_worst_0460.png'
+[hero_worst] rendered frame 460 in 12.4s (81284 polys)
+[hero_worst] DONE rendered 110 frames in 1243s, res 704, samples 64
 Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
 
 Blender quit

@@ -331,3 +331,38 @@ The clean bakes repeat the logged runs exactly, so every label in the video equa
 ### For the Trash at the end (step 3 so far)
 
 `frames/yw`, `frames/hero_worst`, `frames/hero_best`, `frames/g_*` (pictures of the discarded pass), `cache/hero_worst_dx20`, `cache/hero_worst_dx25`, `cache/hero_best_dx20`, `cache/hero_worst`, `cache/hero_best`, `cache/yw`, `cache/g_*` (caches of test and discarded bakes), `work/t_*.png|jpg`, `work/pv*`, `work/_lufs.wav`, `frames/comp_preview`. Kept until the final is done: `cache/b_*` (clean bakes with the stored surfaces), `frames/m_*`, `frames/real`.
+
+## Step 3, final (after the "так" at STOP 3)
+
+| time | what |
+|---|---|
+| 00:32 | `pgrep -fl Blender`: none. `video.py jobs final`: 2124 simulation pictures needed (120 "your walk", 192 + 192 hero, 9 x 180 tiles), 614 of them already there from the preview |
+| 00:32 to 01:06 | `render_all.py 3 mesh ...` under `caffeinate -i`: the 1510 missing pictures from the stored surfaces, 3 Blender processes, 12 jobs, 0 failed. No new bake: the final shows the same 12 bakes as the preview |
+| 01:06 | first `video.py compose final` stopped: `FileNotFoundError: frames/m_yw/yw_0189.png` (see below) |
+| 01:07 | fixed, composed 720 frames, sound, mux -> `out/coffee_walk_1x1.mp4` |
+| 01:08 | looked at 27 frames taken from the finished file (`work/fv_0.jpg`, `fv_1.jpg`, `fv_2.jpg`), stills rewritten from the final timeline, `stats.py` -> `stats.md` |
+| 01:09 | throw-away files moved to the Trash (list below) |
+
+### Errors and fixes
+
+* **Missing picture at the section joins.** The 0.3 s cross-fades held the previous section at "its end minus 1 ms", a time that is not a video frame, so the nearest simulation frame (e.g. `yw` frame 189) was not in the render list. The preview never crossed a join, so it did not show. Fix: the cross-fade holds the previous section's last real video frame (end minus 1/30 s), which is in the list. Nothing was re-rendered.
+* **Peak of the final sound.** The first final mix measured a true peak of -0.1 dBFS (the limiter capped samples at -1 dBFS, the peak between samples was higher). Limiter ceiling lowered to -2 dBFS; result: -16.1 LUFS integrated, true peak -1.0 dBFS, measured again on the finished mp4 (after AAC): -16.1 LUFS, -1.0 dBFS.
+* **Correction to the preview note above:** "24 footsteps and 32 splashes" is the count for the whole 24 s timeline, not for the 10 s preview (the preview played the part of them inside its seven windows). In the final: 24 footsteps (C 3, D 1, E 3, F 10, G 7) and 32 splashes (C 3, D 2, E 2, F 18, G 7); every event with its time and run is in `data/step3/sound_final.json`.
+* **Slip with the Trash:** the pattern `work/t_*` also caught four step 1 test outputs that are in git (`work/t_impulse.json`, `t_mid.json`, `t_mid_stills.json`, `t_strong.json`). Moved straight back from the Trash; `git status` shows no deleted file.
+* The per-run logs `logs/mesh_<run>.log` hold the final pass only (the preview pass wrote to the same names); the one-line summaries of both passes are in `logs/render.log`.
+
+### The final file
+
+* `out/coffee_walk_1x1.mp4`: 1080x1080, 30 fps, 720 frames, 24.00 s, H.264 yuv420p + AAC 48 kHz, 5.2 MB, container metadata stripped (`-map_metadata -1`).
+* Sound: the real clip's own sound in 0-2.1 s and 23-24 s (one gain for both), synthesised footsteps, slosh and splashes in the sim parts (no downloaded sound, so no `sound_credit.txt`). 0.5 s fade-in, 1 s fade-out. I cannot listen; levels and event times are checked.
+* Checked in the 27 frames: liquid clearly visible in every sim part, no text over a cup or the liquid, smallest captions 24 px. During the 0.3 s cross-fades two sections overlap by design.
+* Things on screen worth knowing: the split-screen counter shows `0 mL` until 0.1 mL is beyond the wall, `<24 mL` while the level drop is under the noise, then the number; it reaches `~34 mL` by step 8, where the 5 s section ends, and the full 20 steps give the 89 mL shown before and after. The freeze is clip frame 250 (first rim crossing: frame 246). `4x SLOW-MO` is the measured factor (the note in `input/` says 8x).
+* Stills: `out/still_1.png` (2.3 s), `out/still_2.png` (12.2 s), `out/still_3.png` (18.0 s).
+
+### Moved to the macOS Trash (`~/.Trash/coffee-walk-2026-12-22/`, 19 GB, nothing deleted)
+
+* test and sweep caches, caches of the discarded bake-and-render pass (`cache/`): `t_impulse` (132M), `d_nofrac` (32M), `d_band3` (33M), `d_nofrac_band3` (15M), `v_dx25` (361M), `v_dx25_band3` (166M), `v_dx35` (135M), `v_tmin3` (417M), `v_fps120` (563M), `v_apic3` (394M), `v_flip1` (288M), `v_flip1_t2` (398M), `v_flip1_dx3` (165M), `dbg_cut` (48M), `dbg_nocut` (48M), `test_a` (568M), `test_b` (657M), `test_c` (669M), `still_mid` (535M), `still_yw` (258M), `w0` (354M), `w1` (440M), `w2` (354M), `hero_worst_dx20` (1.5G), `hero_worst_dx25` (928M), `hero_best_dx20` (847M), `hero_worst` (1.5G), `hero_best` (850M), `yw` (644M), `g_nar_f180_p85_low_s1` (442M), `g_std_f140_p85_low_s1` (656M), `g_std_f180_p70_low_s1` (478M), `g_std_f180_p80_low_s1` (510M), `g_std_f180_p90_low_s1` (577M), `g_std_f180_p95_low_s1` (589M), `g_std_f200_p85_low_s1` (487M), `g_std_f240_p85_low_s1` (430M), `g_wid_f180_p85_low_s1` (685M)
+* pictures of the discarded pass and the composited frames, which `video.py compose` rebuilds in a minute (`frames/`): `yw` (57M), `hero_worst` (37M), `hero_best` (46M), `g_nar_f180_p85_low_s1` (6.3M), `g_std_f140_p85_low_s1` (6.4M), `g_std_f180_p70_low_s1` (6.4M), `g_std_f180_p80_low_s1` (6.4M), `g_std_f180_p90_low_s1` (6.4M), `g_std_f180_p95_low_s1` (6.4M), `g_std_f200_p85_low_s1` (6.4M), `g_std_f240_p85_low_s1` (6.6M), `g_wid_f180_p85_low_s1` (6.4M), `comp_preview` (228M), `comp_final` (548M)
+* scratch (`work/`): `_lufs.wav` (4.4M), `clip` (21M), `full` (64M), `dbg_cut_0027.png` (840K), `dbg_nocut_0027.png` (1.0M), `dbg_sheet.jpg` (20K), `pv` (2.9M), `sheet_a.jpg` (208K), `sheet_all.jpg` (364K), `sheet_b.jpg` (224K), `sheet_c.jpg` (216K), `sheet_d.jpg` (224K), `sheet_e.jpg` (508K), `sheet_f.jpg` (252K), `sheet_g.jpg` (228K), `stills_sheet.jpg` (84K), `t_8.6.png` (376K), `t_9.5.png` (372K), `t_a.png` (668K), `t_ab.jpg` (128K), `t_b.png` (592K), `t_c0.png` (524K), `t_c1.png` (356K), `t_c2.png` (372K), `t_c3.png` (372K), `t_ce.jpg` (88K), `t_f.png` (336K), `t_f_0.3.png` (656K), `t_f_0.9.png` (628K), `t_f_23.5.png` (616K), `t_fa.jpg` (136K), `t_h0.png` (340K), `t_h1.png` (324K), `t_h2.png` (328K), `t_h3.png` (336K), `t_hero.jpg` (52K), `t_hh.jpg` (204K), `video_preview.mp4` (2.0M), `sound_preview.wav` (1.8M)
+
+Kept in the folder, not in git: `cache/b_*` (the 12 clean bakes with the stored surfaces, 12 GB), `frames/m_*` (2124 pictures) and `frames/real` (clip frames), so the video can be recomposed or re-rendered without a new bake; `work/video_final.mp4`, `work/sound_final.wav`; measurement pictures in `work/` (`clip_plan.jpg`, `hand_check.jpg`, `mug*.jpg`, `strike*.jpg`, `watch_find.jpg`, `pv_a.jpg`, `pv_b.jpg`, `fv_*.jpg`); `out/preview.mp4`; `.venv`.

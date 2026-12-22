@@ -1,88 +1,280 @@
-00:03.544  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0041.png'
-[g_wid_f180_p85_low_s1] rendered frame 41 in 2.9s (35856 polys)
-00:08.431  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0042.png'
-[g_wid_f180_p85_low_s1] rendered frame 42 in 4.9s (36032 polys)
-00:10.855  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0044.png'
-[g_wid_f180_p85_low_s1] rendered frame 44 in 2.4s (36096 polys)
-00:13.389  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0045.png'
-[g_wid_f180_p85_low_s1] rendered frame 45 in 2.5s (36028 polys)
-00:16.189  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0046.png'
-[g_wid_f180_p85_low_s1] rendered frame 46 in 2.8s (36172 polys)
-00:19.109  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0048.png'
-[g_wid_f180_p85_low_s1] rendered frame 48 in 2.9s (36344 polys)
-00:21.970  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0049.png'
-[g_wid_f180_p85_low_s1] rendered frame 49 in 2.9s (36524 polys)
-00:23.805  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0050.png'
-[g_wid_f180_p85_low_s1] rendered frame 50 in 1.8s (36560 polys)
-00:29.136  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0052.png'
-[g_wid_f180_p85_low_s1] rendered frame 52 in 5.3s (36404 polys)
-00:31.440  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0053.png'
-[g_wid_f180_p85_low_s1] rendered frame 53 in 2.3s (36212 polys)
-00:36.299  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0054.png'
-[g_wid_f180_p85_low_s1] rendered frame 54 in 4.9s (35732 polys)
-00:41.221  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0056.png'
-[g_wid_f180_p85_low_s1] rendered frame 56 in 4.9s (36064 polys)
-00:46.207  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0057.png'
-[g_wid_f180_p85_low_s1] rendered frame 57 in 5.0s (36444 polys)
-00:50.691  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0058.png'
-[g_wid_f180_p85_low_s1] rendered frame 58 in 4.5s (36436 polys)
-00:55.284  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0060.png'
-[g_wid_f180_p85_low_s1] rendered frame 60 in 4.6s (35832 polys)
-00:59.810  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0061.png'
-[g_wid_f180_p85_low_s1] rendered frame 61 in 4.5s (35620 polys)
-01:04.453  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0062.png'
-[g_wid_f180_p85_low_s1] rendered frame 62 in 4.6s (35424 polys)
-01:09.198  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0064.png'
-[g_wid_f180_p85_low_s1] rendered frame 64 in 4.7s (36232 polys)
-01:13.985  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0065.png'
-[g_wid_f180_p85_low_s1] rendered frame 65 in 4.8s (36304 polys)
-01:15.986  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0066.png'
-[g_wid_f180_p85_low_s1] rendered frame 66 in 2.0s (36228 polys)
-01:20.692  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0068.png'
-[g_wid_f180_p85_low_s1] rendered frame 68 in 4.7s (36132 polys)
-01:22.859  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0069.png'
-[g_wid_f180_p85_low_s1] rendered frame 69 in 2.2s (35928 polys)
-01:27.908  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0070.png'
-[g_wid_f180_p85_low_s1] rendered frame 70 in 5.0s (35900 polys)
-01:32.531  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0072.png'
-[g_wid_f180_p85_low_s1] rendered frame 72 in 4.6s (35900 polys)
-01:37.304  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0073.png'
-[g_wid_f180_p85_low_s1] rendered frame 73 in 4.8s (35748 polys)
-01:41.998  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0074.png'
-[g_wid_f180_p85_low_s1] rendered frame 74 in 4.7s (35724 polys)
-01:46.771  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0076.png'
-[g_wid_f180_p85_low_s1] rendered frame 76 in 4.8s (35676 polys)
-01:51.933  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0077.png'
-[g_wid_f180_p85_low_s1] rendered frame 77 in 5.2s (35888 polys)
-01:54.222  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0078.png'
-[g_wid_f180_p85_low_s1] rendered frame 78 in 2.3s (36424 polys)
-01:59.262  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0080.png'
-[g_wid_f180_p85_low_s1] rendered frame 80 in 5.0s (36576 polys)
-02:04.083  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0081.png'
-[g_wid_f180_p85_low_s1] rendered frame 81 in 4.8s (36308 polys)
-02:08.814  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0082.png'
-[g_wid_f180_p85_low_s1] rendered frame 82 in 4.7s (36080 polys)
-02:13.437  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0084.png'
-[g_wid_f180_p85_low_s1] rendered frame 84 in 4.6s (35304 polys)
-02:18.275  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0085.png'
-[g_wid_f180_p85_low_s1] rendered frame 85 in 4.8s (35840 polys)
-02:22.833  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0086.png'
-[g_wid_f180_p85_low_s1] rendered frame 86 in 4.6s (36060 polys)
-02:27.683  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0088.png'
-[g_wid_f180_p85_low_s1] rendered frame 88 in 4.9s (36252 polys)
-02:29.905  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0089.png'
-[g_wid_f180_p85_low_s1] rendered frame 89 in 2.2s (36200 polys)
-02:31.545  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0090.png'
-[g_wid_f180_p85_low_s1] rendered frame 90 in 1.6s (35972 polys)
-02:36.476  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0092.png'
-[g_wid_f180_p85_low_s1] rendered frame 92 in 4.9s (35680 polys)
-02:41.355  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0093.png'
-[g_wid_f180_p85_low_s1] rendered frame 93 in 4.9s (35784 polys)
-02:43.544  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0094.png'
-[g_wid_f180_p85_low_s1] rendered frame 94 in 2.2s (35696 polys)
-02:48.206  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0096.png'
-[g_wid_f180_p85_low_s1] rendered frame 96 in 4.7s (35652 polys)
-[g_wid_f180_p85_low_s1] DONE rendered 42 frames in 168s, res 400, samples 48
+00:03.178  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0001.png'
+[g_wid_f180_p85_low_s1] rendered frame 1 in 2.7s (34412 polys)
+00:05.950  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0002.png'
+[g_wid_f180_p85_low_s1] rendered frame 2 in 2.8s (34452 polys)
+00:08.630  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0004.png'
+[g_wid_f180_p85_low_s1] rendered frame 4 in 2.7s (34432 polys)
+00:10.926  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0005.png'
+[g_wid_f180_p85_low_s1] rendered frame 5 in 2.3s (34508 polys)
+00:13.957  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0006.png'
+[g_wid_f180_p85_low_s1] rendered frame 6 in 3.0s (34808 polys)
+00:18.990  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0008.png'
+[g_wid_f180_p85_low_s1] rendered frame 8 in 5.0s (34876 polys)
+00:21.310  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0009.png'
+[g_wid_f180_p85_low_s1] rendered frame 9 in 2.3s (35016 polys)
+00:23.694  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0010.png'
+[g_wid_f180_p85_low_s1] rendered frame 10 in 2.4s (35204 polys)
+00:28.467  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0012.png'
+[g_wid_f180_p85_low_s1] rendered frame 12 in 4.8s (35288 polys)
+00:33.276  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0013.png'
+[g_wid_f180_p85_low_s1] rendered frame 13 in 4.8s (35280 polys)
+00:36.220  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0014.png'
+[g_wid_f180_p85_low_s1] rendered frame 14 in 2.9s (35328 polys)
+00:38.665  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0016.png'
+[g_wid_f180_p85_low_s1] rendered frame 16 in 2.4s (35556 polys)
+00:41.052  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0017.png'
+[g_wid_f180_p85_low_s1] rendered frame 17 in 2.4s (35636 polys)
+00:44.428  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0018.png'
+[g_wid_f180_p85_low_s1] rendered frame 18 in 3.4s (35632 polys)
+00:47.019  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0020.png'
+[g_wid_f180_p85_low_s1] rendered frame 20 in 2.6s (35632 polys)
+00:51.921  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0021.png'
+[g_wid_f180_p85_low_s1] rendered frame 21 in 4.9s (35580 polys)
+00:55.193  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0022.png'
+[g_wid_f180_p85_low_s1] rendered frame 22 in 3.3s (35536 polys)
+00:57.091  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0024.png'
+[g_wid_f180_p85_low_s1] rendered frame 24 in 1.9s (35924 polys)
+00:59.541  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0025.png'
+[g_wid_f180_p85_low_s1] rendered frame 25 in 2.5s (36028 polys)
+01:01.799  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0026.png'
+[g_wid_f180_p85_low_s1] rendered frame 26 in 2.3s (36136 polys)
+01:06.560  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0028.png'
+[g_wid_f180_p85_low_s1] rendered frame 28 in 4.8s (36288 polys)
+01:08.970  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0029.png'
+[g_wid_f180_p85_low_s1] rendered frame 29 in 2.4s (36264 polys)
+01:11.151  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0030.png'
+[g_wid_f180_p85_low_s1] rendered frame 30 in 2.2s (35908 polys)
+01:15.953  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0032.png'
+[g_wid_f180_p85_low_s1] rendered frame 32 in 4.8s (35536 polys)
+01:20.656  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0033.png'
+[g_wid_f180_p85_low_s1] rendered frame 33 in 4.7s (35732 polys)
+01:25.889  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0034.png'
+[g_wid_f180_p85_low_s1] rendered frame 34 in 5.2s (35552 polys)
+01:28.586  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0036.png'
+[g_wid_f180_p85_low_s1] rendered frame 36 in 2.7s (35728 polys)
+01:30.565  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0037.png'
+[g_wid_f180_p85_low_s1] rendered frame 37 in 2.0s (35552 polys)
+01:35.445  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0038.png'
+[g_wid_f180_p85_low_s1] rendered frame 38 in 4.9s (35648 polys)
+01:38.680  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0040.png'
+[g_wid_f180_p85_low_s1] rendered frame 40 in 3.2s (35632 polys)
+01:41.379  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0097.png'
+[g_wid_f180_p85_low_s1] rendered frame 97 in 2.7s (35776 polys)
+01:43.953  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0098.png'
+[g_wid_f180_p85_low_s1] rendered frame 98 in 2.6s (35928 polys)
+01:47.088  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0100.png'
+[g_wid_f180_p85_low_s1] rendered frame 100 in 3.1s (36168 polys)
+01:49.473  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0101.png'
+[g_wid_f180_p85_low_s1] rendered frame 101 in 2.4s (36296 polys)
+01:51.954  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0102.png'
+[g_wid_f180_p85_low_s1] rendered frame 102 in 2.5s (36252 polys)
+01:54.640  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0104.png'
+[g_wid_f180_p85_low_s1] rendered frame 104 in 2.7s (35964 polys)
+01:57.049  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0105.png'
+[g_wid_f180_p85_low_s1] rendered frame 105 in 2.4s (35412 polys)
+02:00.062  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0106.png'
+[g_wid_f180_p85_low_s1] rendered frame 106 in 3.0s (35584 polys)
+02:02.650  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0108.png'
+[g_wid_f180_p85_low_s1] rendered frame 108 in 2.6s (35752 polys)
+02:05.188  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0109.png'
+[g_wid_f180_p85_low_s1] rendered frame 109 in 2.5s (35848 polys)
+02:10.007  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0110.png'
+[g_wid_f180_p85_low_s1] rendered frame 110 in 4.8s (35592 polys)
+02:14.672  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0112.png'
+[g_wid_f180_p85_low_s1] rendered frame 112 in 4.7s (35536 polys)
+02:17.629  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0113.png'
+[g_wid_f180_p85_low_s1] rendered frame 113 in 3.0s (35696 polys)
+02:22.418  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0114.png'
+[g_wid_f180_p85_low_s1] rendered frame 114 in 4.8s (35968 polys)
+02:24.742  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0116.png'
+[g_wid_f180_p85_low_s1] rendered frame 116 in 2.3s (36136 polys)
+02:29.749  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0117.png'
+[g_wid_f180_p85_low_s1] rendered frame 117 in 5.0s (36144 polys)
+02:32.345  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0118.png'
+[g_wid_f180_p85_low_s1] rendered frame 118 in 2.6s (36076 polys)
+02:34.533  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0120.png'
+[g_wid_f180_p85_low_s1] rendered frame 120 in 2.2s (36016 polys)
+02:39.443  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0121.png'
+[g_wid_f180_p85_low_s1] rendered frame 121 in 4.9s (36160 polys)
+02:42.542  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0122.png'
+[g_wid_f180_p85_low_s1] rendered frame 122 in 3.1s (36464 polys)
+02:46.194  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0124.png'
+[g_wid_f180_p85_low_s1] rendered frame 124 in 3.7s (36988 polys)
+02:48.671  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0125.png'
+[g_wid_f180_p85_low_s1] rendered frame 125 in 2.5s (36656 polys)
+02:51.850  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0126.png'
+[g_wid_f180_p85_low_s1] rendered frame 126 in 3.2s (36288 polys)
+02:53.632  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0128.png'
+[g_wid_f180_p85_low_s1] rendered frame 128 in 1.8s (35552 polys)
+02:56.413  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0129.png'
+[g_wid_f180_p85_low_s1] rendered frame 129 in 2.8s (35980 polys)
+02:59.298  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0130.png'
+[g_wid_f180_p85_low_s1] rendered frame 130 in 2.9s (36180 polys)
+03:01.784  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0132.png'
+[g_wid_f180_p85_low_s1] rendered frame 132 in 2.5s (36380 polys)
+03:03.989  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0133.png'
+[g_wid_f180_p85_low_s1] rendered frame 133 in 2.2s (36192 polys)
+03:08.940  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0134.png'
+[g_wid_f180_p85_low_s1] rendered frame 134 in 5.0s (35832 polys)
+03:11.826  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0136.png'
+[g_wid_f180_p85_low_s1] rendered frame 136 in 2.9s (35384 polys)
+03:14.599  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0137.png'
+[g_wid_f180_p85_low_s1] rendered frame 137 in 2.8s (35344 polys)
+03:17.659  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0138.png'
+[g_wid_f180_p85_low_s1] rendered frame 138 in 3.1s (35428 polys)
+03:20.056  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0140.png'
+[g_wid_f180_p85_low_s1] rendered frame 140 in 2.4s (35844 polys)
+03:23.432  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0141.png'
+[g_wid_f180_p85_low_s1] rendered frame 141 in 3.4s (35876 polys)
+03:28.645  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0142.png'
+[g_wid_f180_p85_low_s1] rendered frame 142 in 5.2s (35868 polys)
+03:31.324  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0144.png'
+[g_wid_f180_p85_low_s1] rendered frame 144 in 2.7s (35656 polys)
+03:34.607  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0145.png'
+[g_wid_f180_p85_low_s1] rendered frame 145 in 3.3s (35884 polys)
+03:37.348  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0146.png'
+[g_wid_f180_p85_low_s1] rendered frame 146 in 2.7s (36176 polys)
+03:41.920  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0148.png'
+[g_wid_f180_p85_low_s1] rendered frame 148 in 4.6s (36124 polys)
+03:43.640  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0149.png'
+[g_wid_f180_p85_low_s1] rendered frame 149 in 1.7s (35948 polys)
+03:45.804  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0150.png'
+[g_wid_f180_p85_low_s1] rendered frame 150 in 2.2s (35736 polys)
+03:49.066  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0152.png'
+[g_wid_f180_p85_low_s1] rendered frame 152 in 3.3s (36028 polys)
+03:54.073  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0153.png'
+[g_wid_f180_p85_low_s1] rendered frame 153 in 5.0s (35788 polys)
+03:56.768  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0154.png'
+[g_wid_f180_p85_low_s1] rendered frame 154 in 2.7s (35984 polys)
+03:59.118  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0156.png'
+[g_wid_f180_p85_low_s1] rendered frame 156 in 2.4s (35904 polys)
+04:03.677  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0157.png'
+[g_wid_f180_p85_low_s1] rendered frame 157 in 4.6s (35684 polys)
+04:08.667  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0158.png'
+[g_wid_f180_p85_low_s1] rendered frame 158 in 5.0s (35688 polys)
+04:12.270  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0160.png'
+[g_wid_f180_p85_low_s1] rendered frame 160 in 3.6s (35796 polys)
+04:17.096  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0161.png'
+[g_wid_f180_p85_low_s1] rendered frame 161 in 4.8s (35868 polys)
+04:21.892  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0162.png'
+[g_wid_f180_p85_low_s1] rendered frame 162 in 4.8s (35832 polys)
+04:23.667  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0164.png'
+[g_wid_f180_p85_low_s1] rendered frame 164 in 1.8s (35612 polys)
+04:25.884  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0165.png'
+[g_wid_f180_p85_low_s1] rendered frame 165 in 2.2s (35524 polys)
+04:30.871  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0166.png'
+[g_wid_f180_p85_low_s1] rendered frame 166 in 5.0s (35952 polys)
+04:35.488  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0168.png'
+[g_wid_f180_p85_low_s1] rendered frame 168 in 4.6s (36636 polys)
+04:40.179  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0169.png'
+[g_wid_f180_p85_low_s1] rendered frame 169 in 4.7s (36496 polys)
+04:42.547  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0170.png'
+[g_wid_f180_p85_low_s1] rendered frame 170 in 2.4s (36412 polys)
+04:44.608  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0172.png'
+[g_wid_f180_p85_low_s1] rendered frame 172 in 2.1s (35864 polys)
+04:46.813  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0173.png'
+[g_wid_f180_p85_low_s1] rendered frame 173 in 2.2s (35784 polys)
+04:48.781  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0174.png'
+[g_wid_f180_p85_low_s1] rendered frame 174 in 2.0s (35808 polys)
+04:53.722  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0176.png'
+[g_wid_f180_p85_low_s1] rendered frame 176 in 4.9s (36040 polys)
+04:55.997  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0177.png'
+[g_wid_f180_p85_low_s1] rendered frame 177 in 2.3s (35912 polys)
+05:00.705  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0178.png'
+[g_wid_f180_p85_low_s1] rendered frame 178 in 4.7s (36052 polys)
+05:02.944  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0180.png'
+[g_wid_f180_p85_low_s1] rendered frame 180 in 2.2s (35932 polys)
+05:07.468  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0181.png'
+[g_wid_f180_p85_low_s1] rendered frame 181 in 4.5s (35972 polys)
+05:09.685  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0182.png'
+[g_wid_f180_p85_low_s1] rendered frame 182 in 2.2s (36124 polys)
+05:14.702  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0184.png'
+[g_wid_f180_p85_low_s1] rendered frame 184 in 5.0s (36116 polys)
+05:19.381  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0185.png'
+[g_wid_f180_p85_low_s1] rendered frame 185 in 4.7s (36180 polys)
+05:23.959  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0186.png'
+[g_wid_f180_p85_low_s1] rendered frame 186 in 4.6s (36028 polys)
+05:28.511  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0188.png'
+[g_wid_f180_p85_low_s1] rendered frame 188 in 4.6s (36132 polys)
+05:33.296  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0189.png'
+[g_wid_f180_p85_low_s1] rendered frame 189 in 4.8s (36496 polys)
+05:38.186  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0190.png'
+[g_wid_f180_p85_low_s1] rendered frame 190 in 4.9s (36752 polys)
+05:40.435  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0192.png'
+[g_wid_f180_p85_low_s1] rendered frame 192 in 2.2s (36692 polys)
+05:45.591  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0193.png'
+[g_wid_f180_p85_low_s1] rendered frame 193 in 5.2s (36348 polys)
+05:47.799  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0194.png'
+[g_wid_f180_p85_low_s1] rendered frame 194 in 2.2s (35888 polys)
+05:52.599  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0196.png'
+[g_wid_f180_p85_low_s1] rendered frame 196 in 4.8s (36068 polys)
+05:54.797  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0197.png'
+[g_wid_f180_p85_low_s1] rendered frame 197 in 2.2s (36036 polys)
+05:59.587  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0198.png'
+[g_wid_f180_p85_low_s1] rendered frame 198 in 4.8s (36080 polys)
+06:01.574  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0200.png'
+[g_wid_f180_p85_low_s1] rendered frame 200 in 2.0s (36124 polys)
+06:03.832  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0201.png'
+[g_wid_f180_p85_low_s1] rendered frame 201 in 2.3s (35968 polys)
+06:08.486  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0202.png'
+[g_wid_f180_p85_low_s1] rendered frame 202 in 4.7s (35848 polys)
+06:13.008  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0204.png'
+[g_wid_f180_p85_low_s1] rendered frame 204 in 4.5s (36036 polys)
+06:15.269  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0205.png'
+[g_wid_f180_p85_low_s1] rendered frame 205 in 2.3s (35996 polys)
+06:17.532  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0206.png'
+[g_wid_f180_p85_low_s1] rendered frame 206 in 2.3s (35980 polys)
+06:22.336  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0208.png'
+[g_wid_f180_p85_low_s1] rendered frame 208 in 4.8s (35660 polys)
+06:27.534  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0209.png'
+[g_wid_f180_p85_low_s1] rendered frame 209 in 5.2s (35984 polys)
+06:29.774  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0210.png'
+[g_wid_f180_p85_low_s1] rendered frame 210 in 2.2s (36100 polys)
+06:31.884  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0212.png'
+[g_wid_f180_p85_low_s1] rendered frame 212 in 2.1s (36748 polys)
+06:36.715  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0213.png'
+[g_wid_f180_p85_low_s1] rendered frame 213 in 4.8s (36800 polys)
+06:38.944  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0214.png'
+[g_wid_f180_p85_low_s1] rendered frame 214 in 2.2s (36628 polys)
+06:41.164  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0216.png'
+[g_wid_f180_p85_low_s1] rendered frame 216 in 2.2s (35928 polys)
+06:43.248  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0217.png'
+[g_wid_f180_p85_low_s1] rendered frame 217 in 2.1s (35760 polys)
+06:47.911  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0218.png'
+[g_wid_f180_p85_low_s1] rendered frame 218 in 4.7s (35804 polys)
+06:52.768  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0220.png'
+[g_wid_f180_p85_low_s1] rendered frame 220 in 4.9s (36084 polys)
+06:55.098  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0221.png'
+[g_wid_f180_p85_low_s1] rendered frame 221 in 2.3s (36224 polys)
+06:59.968  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0222.png'
+[g_wid_f180_p85_low_s1] rendered frame 222 in 4.9s (36000 polys)
+07:02.237  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0224.png'
+[g_wid_f180_p85_low_s1] rendered frame 224 in 2.3s (35860 polys)
+07:04.422  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0225.png'
+[g_wid_f180_p85_low_s1] rendered frame 225 in 2.2s (35800 polys)
+07:08.989  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0226.png'
+[g_wid_f180_p85_low_s1] rendered frame 226 in 4.6s (35944 polys)
+07:11.118  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0228.png'
+[g_wid_f180_p85_low_s1] rendered frame 228 in 2.1s (36100 polys)
+07:13.413  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0229.png'
+[g_wid_f180_p85_low_s1] rendered frame 229 in 2.3s (36096 polys)
+07:18.072  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0230.png'
+[g_wid_f180_p85_low_s1] rendered frame 230 in 4.7s (36220 polys)
+07:20.292  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0232.png'
+[g_wid_f180_p85_low_s1] rendered frame 232 in 2.2s (35636 polys)
+07:25.099  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0233.png'
+[g_wid_f180_p85_low_s1] rendered frame 233 in 4.8s (36080 polys)
+07:29.766  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0234.png'
+[g_wid_f180_p85_low_s1] rendered frame 234 in 4.7s (36376 polys)
+07:32.077  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0236.png'
+[g_wid_f180_p85_low_s1] rendered frame 236 in 2.3s (36712 polys)
+07:34.299  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0237.png'
+[g_wid_f180_p85_low_s1] rendered frame 237 in 2.2s (36588 polys)
+07:36.708  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0238.png'
+[g_wid_f180_p85_low_s1] rendered frame 238 in 2.4s (36288 polys)
+07:41.321  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_g_wid_f180_p85_low_s1/g_wid_f180_p85_low_s1_0240.png'
+[g_wid_f180_p85_low_s1] rendered frame 240 in 4.6s (35920 polys)
+[g_wid_f180_p85_low_s1] DONE rendered 138 frames in 461s, res 400, samples 48
 Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
 
 Blender quit

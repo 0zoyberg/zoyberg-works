@@ -398,15 +398,15 @@ def frame(t):
     if t < SEC["B"][1]: return frame_B(t)
     if t < SEC["C"][1]: return frame_C(t)
     if t < SEC["D"][1]:
-        im = frame_D(t); return blend(sim_C(SEC["C"][1] - 1e-3), im, ease((t - 5.0) / 0.3)) if t < 5.3 else im
+        im = frame_D(t); return blend(sim_C(SEC["C"][1] - 1 / FPS), im, ease((t - 5.0) / 0.3)) if t < 5.3 else im
     if t < SEC["E"][1]:
-        im = frame_E(t); return blend(frame_D(SEC["D"][1] - 1e-3), im, ease((t - 8.0) / 0.3)) if t < 8.3 else im
+        im = frame_E(t); return blend(frame_D(SEC["D"][1] - 1 / FPS), im, ease((t - 8.0) / 0.3)) if t < 8.3 else im
     if t < SEC["F"][1]:
-        im = frame_F(t); return blend(frame_E(SEC["E"][1] - 1e-3), im, ease((t - 10.0) / 0.3)) if t < 10.3 else im
+        im = frame_F(t); return blend(frame_E(SEC["E"][1] - 1 / FPS), im, ease((t - 10.0) / 0.3)) if t < 10.3 else im
     if t < SEC["G"][1]:
-        im = frame_G(t); return blend(frame_F(SEC["F"][1] - 1e-3), im, ease((t - 16.0) / 0.3)) if t < 16.3 else im
+        im = frame_G(t); return blend(frame_F(SEC["F"][1] - 1 / FPS), im, ease((t - 16.0) / 0.3)) if t < 16.3 else im
     if t < SEC["Hh"][1]:
-        im = frame_H(t); return blend(frame_G(SEC["G"][1] - 1e-3), im, ease((t - 21.0) / 0.3)) if t < 21.3 else im
+        im = frame_H(t); return blend(frame_G(SEC["G"][1] - 1 / FPS), im, ease((t - 21.0) / 0.3)) if t < 21.3 else im
     return frame_I(t)
 
 def compose(mode, only=None):

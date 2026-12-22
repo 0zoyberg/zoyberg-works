@@ -125,8 +125,8 @@ def lufs(x):
     tail = o[o.rfind("Summary:"):]
     I = float(tail.split("I:")[1].split("LUFS")[0]); pk = float(tail.split("Peak:")[1].split("dBFS")[0]); return I, pk
 st = st / max(1e-9, np.abs(st).max()) * 0.5
-def limit(x, knee=0.7, top=0.89):
-    """soft limiter: untouched below the knee, peaks bent so that nothing exceeds -1 dBFS"""
+def limit(x, knee=0.6, top=0.79):
+    """soft limiter: untouched below the knee, samples never above -2 dBFS, so that the true (between-sample) peak stays near -1 dBFS"""
     a = np.abs(x); y = np.where(a <= knee, a, knee + (top - knee) * np.tanh((a - knee) / (top - knee))); return np.sign(x) * y
 g = 1.0
 for _ in range(6):                       # gain -> limiter -> measure, until the result is -16 LUFS

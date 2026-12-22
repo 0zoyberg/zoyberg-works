@@ -1,148 +1,100 @@
-00:07.721  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0037.png'
-[yw] rendered frame 37 in 7.1s (33396 polys)
-00:16.396  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0038.png'
-[yw] rendered frame 38 in 8.7s (31192 polys)
-00:22.116  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0040.png'
-[yw] rendered frame 40 in 5.7s (29484 polys)
-00:28.852  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0041.png'
-[yw] rendered frame 41 in 6.7s (29376 polys)
-00:35.613  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0042.png'
-[yw] rendered frame 42 in 6.8s (29428 polys)
-00:41.757  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0044.png'
-[yw] rendered frame 44 in 6.1s (29444 polys)
-00:51.395  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0045.png'
-[yw] rendered frame 45 in 9.6s (29396 polys)
-01:00.642  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0046.png'
-[yw] rendered frame 46 in 9.2s (29568 polys)
-01:08.943  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0048.png'
-[yw] rendered frame 48 in 8.3s (29628 polys)
-01:14.790  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0049.png'
-[yw] rendered frame 49 in 5.8s (29568 polys)
-01:21.245  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0050.png'
-[yw] rendered frame 50 in 6.5s (29844 polys)
-01:27.567  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0052.png'
-[yw] rendered frame 52 in 6.3s (30468 polys)
-01:33.461  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0053.png'
-[yw] rendered frame 53 in 5.9s (31468 polys)
-01:40.029  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0054.png'
-[yw] rendered frame 54 in 6.6s (32604 polys)
-01:47.741  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0056.png'
-[yw] rendered frame 56 in 7.7s (34768 polys)
-01:53.663  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0057.png'
-[yw] rendered frame 57 in 5.9s (35612 polys)
-01:59.434  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0058.png'
-[yw] rendered frame 58 in 5.8s (36128 polys)
-02:06.443  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0060.png'
-[yw] rendered frame 60 in 7.0s (37196 polys)
-02:18.783  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0061.png'
-[yw] rendered frame 61 in 12.3s (36212 polys)
-02:45.865  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0062.png'
-[yw] rendered frame 62 in 27.1s (34056 polys)
-02:53.341  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0064.png'
-[yw] rendered frame 64 in 7.5s (31172 polys)
-02:59.382  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0065.png'
-[yw] rendered frame 65 in 6.0s (31720 polys)
-03:09.154  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0066.png'
-[yw] rendered frame 66 in 9.8s (32396 polys)
-03:17.134  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0068.png'
-[yw] rendered frame 68 in 8.0s (34192 polys)
-03:23.234  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0069.png'
-[yw] rendered frame 69 in 6.1s (33224 polys)
-03:33.081  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0070.png'
-[yw] rendered frame 70 in 9.8s (31076 polys)
-03:45.454  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0072.png'
-[yw] rendered frame 72 in 12.4s (29584 polys)
-03:58.488  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0073.png'
-[yw] rendered frame 73 in 13.0s (29544 polys)
-04:10.464  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0074.png'
-[yw] rendered frame 74 in 12.0s (29564 polys)
-04:21.892  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0076.png'
-[yw] rendered frame 76 in 11.4s (29524 polys)
-04:33.034  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0077.png'
-[yw] rendered frame 77 in 11.1s (29696 polys)
-04:44.795  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0078.png'
-[yw] rendered frame 78 in 11.8s (29784 polys)
-04:57.094  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0080.png'
-[yw] rendered frame 80 in 12.3s (29740 polys)
-05:07.364  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0081.png'
-[yw] rendered frame 81 in 10.3s (29724 polys)
-05:17.694  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0082.png'
-[yw] rendered frame 82 in 10.3s (29728 polys)
-05:32.037  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0084.png'
-[yw] rendered frame 84 in 14.3s (29644 polys)
-05:45.025  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0125.png'
-[yw] rendered frame 125 in 13.0s (30080 polys)
-05:57.615  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0126.png'
-[yw] rendered frame 126 in 12.6s (30364 polys)
-06:10.338  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0128.png'
-[yw] rendered frame 128 in 12.7s (30468 polys)
-06:23.573  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0129.png'
-[yw] rendered frame 129 in 13.2s (30588 polys)
-06:51.676  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0130.png'
-[yw] rendered frame 130 in 28.1s (31008 polys)
-07:06.624  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0132.png'
-[yw] rendered frame 132 in 14.9s (32156 polys)
-07:20.747  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0133.png'
-[yw] rendered frame 133 in 14.1s (32424 polys)
-07:34.471  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0134.png'
-[yw] rendered frame 134 in 13.7s (32204 polys)
-07:47.257  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0136.png'
-[yw] rendered frame 136 in 12.8s (31632 polys)
-08:01.932  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0137.png'
-[yw] rendered frame 137 in 14.7s (31876 polys)
-08:13.686  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0138.png'
-[yw] rendered frame 138 in 11.8s (32112 polys)
-08:25.243  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0140.png'
-[yw] rendered frame 140 in 11.6s (34492 polys)
-08:38.270  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0141.png'
-[yw] rendered frame 141 in 13.0s (35900 polys)
-08:50.297  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0142.png'
-[yw] rendered frame 142 in 12.0s (37232 polys)
-09:04.688  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0144.png'
-[yw] rendered frame 144 in 14.4s (32928 polys)
-09:18.570  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0145.png'
-[yw] rendered frame 145 in 13.9s (30808 polys)
-09:31.944  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0146.png'
-[yw] rendered frame 146 in 13.4s (30404 polys)
-10:06.693  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0148.png'
-[yw] rendered frame 148 in 34.7s (29796 polys)
-10:36.048  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0149.png'
-[yw] rendered frame 149 in 29.4s (29804 polys)
-10:49.777  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0150.png'
-[yw] rendered frame 150 in 13.7s (29860 polys)
-11:01.113  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0152.png'
-[yw] rendered frame 152 in 11.3s (29616 polys)
-11:13.195  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0153.png'
-[yw] rendered frame 153 in 12.1s (29492 polys)
-11:26.521  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0154.png'
-[yw] rendered frame 154 in 13.3s (29744 polys)
-11:41.559  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0156.png'
-[yw] rendered frame 156 in 15.0s (30424 polys)
-11:58.864  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0157.png'
-[yw] rendered frame 157 in 17.3s (30512 polys)
-12:16.766  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0158.png'
-[yw] rendered frame 158 in 17.9s (30536 polys)
-12:30.878  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0160.png'
-[yw] rendered frame 160 in 14.1s (30172 polys)
-12:43.018  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0161.png'
-[yw] rendered frame 161 in 12.1s (30136 polys)
-12:57.034  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0162.png'
-[yw] rendered frame 162 in 14.0s (30600 polys)
-13:12.071  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0164.png'
-[yw] rendered frame 164 in 15.0s (31004 polys)
-13:27.873  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0165.png'
-[yw] rendered frame 165 in 15.8s (31532 polys)
-13:39.659  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0166.png'
-[yw] rendered frame 166 in 11.8s (32068 polys)
-13:59.539  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0168.png'
-[yw] rendered frame 168 in 19.9s (33404 polys)
-14:14.313  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0169.png'
-[yw] rendered frame 169 in 14.8s (33420 polys)
-14:28.712  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0170.png'
-[yw] rendered frame 170 in 14.4s (30888 polys)
-14:43.712  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0172.png'
-[yw] rendered frame 172 in 15.0s (29940 polys)
-[yw] DONE rendered 72 frames in 883s, res 960, samples 64
+00:12.869  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0029.png'
+[yw] rendered frame 29 in 11.9s (31420 polys)
+00:25.952  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0030.png'
+[yw] rendered frame 30 in 13.1s (32168 polys)
+00:32.162  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0032.png'
+[yw] rendered frame 32 in 6.2s (33744 polys)
+00:43.965  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0033.png'
+[yw] rendered frame 33 in 11.8s (36240 polys)
+01:06.076  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0034.png'
+[yw] rendered frame 34 in 22.1s (36108 polys)
+01:31.558  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0036.png'
+[yw] rendered frame 36 in 25.5s (35364 polys)
+01:38.393  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0085.png'
+[yw] rendered frame 85 in 6.8s (29740 polys)
+02:03.199  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0086.png'
+[yw] rendered frame 86 in 24.8s (29680 polys)
+02:29.414  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0088.png'
+[yw] rendered frame 88 in 26.2s (30364 polys)
+02:37.118  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0089.png'
+[yw] rendered frame 89 in 7.7s (30908 polys)
+02:49.625  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0090.png'
+[yw] rendered frame 90 in 12.5s (31672 polys)
+03:00.475  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0092.png'
+[yw] rendered frame 92 in 10.8s (33076 polys)
+03:13.526  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0093.png'
+[yw] rendered frame 93 in 13.1s (33312 polys)
+03:23.084  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0094.png'
+[yw] rendered frame 94 in 9.6s (31920 polys)
+03:30.172  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0096.png'
+[yw] rendered frame 96 in 7.1s (29824 polys)
+03:37.476  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0097.png'
+[yw] rendered frame 97 in 7.3s (29656 polys)
+04:00.221  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0098.png'
+[yw] rendered frame 98 in 22.7s (29756 polys)
+04:23.434  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0100.png'
+[yw] rendered frame 100 in 23.2s (30056 polys)
+04:49.498  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0101.png'
+[yw] rendered frame 101 in 26.1s (29924 polys)
+05:02.556  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0102.png'
+[yw] rendered frame 102 in 13.1s (29592 polys)
+05:23.524  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0104.png'
+[yw] rendered frame 104 in 21.0s (29668 polys)
+05:32.056  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0105.png'
+[yw] rendered frame 105 in 8.5s (29732 polys)
+05:44.165  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0106.png'
+[yw] rendered frame 106 in 12.1s (29804 polys)
+05:55.066  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0108.png'
+[yw] rendered frame 108 in 10.9s (29832 polys)
+06:16.276  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0109.png'
+[yw] rendered frame 109 in 21.2s (29828 polys)
+06:25.081  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0110.png'
+[yw] rendered frame 110 in 8.8s (30032 polys)
+06:34.660  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0112.png'
+[yw] rendered frame 112 in 9.6s (30548 polys)
+06:43.597  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0113.png'
+[yw] rendered frame 113 in 8.9s (30996 polys)
+06:54.028  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0114.png'
+[yw] rendered frame 114 in 10.4s (31648 polys)
+07:02.543  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0116.png'
+[yw] rendered frame 116 in 8.5s (32748 polys)
+07:09.962  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0117.png'
+[yw] rendered frame 117 in 7.4s (32968 polys)
+07:18.313  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0118.png'
+[yw] rendered frame 118 in 8.4s (31808 polys)
+07:31.272  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0120.png'
+[yw] rendered frame 120 in 13.0s (29836 polys)
+07:43.805  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0121.png'
+[yw] rendered frame 121 in 12.5s (29368 polys)
+08:06.051  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0122.png'
+[yw] rendered frame 122 in 22.2s (29412 polys)
+08:14.005  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0124.png'
+[yw] rendered frame 124 in 8.0s (30056 polys)
+08:27.605  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0173.png'
+[yw] rendered frame 173 in 13.6s (29980 polys)
+08:40.283  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0174.png'
+[yw] rendered frame 174 in 12.7s (29896 polys)
+08:55.439  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0176.png'
+[yw] rendered frame 176 in 15.2s (29900 polys)
+09:03.766  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0177.png'
+[yw] rendered frame 177 in 8.3s (29752 polys)
+09:15.365  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0178.png'
+[yw] rendered frame 178 in 11.6s (29904 polys)
+09:24.630  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0180.png'
+[yw] rendered frame 180 in 9.3s (30176 polys)
+09:35.840  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0181.png'
+[yw] rendered frame 181 in 11.2s (30208 polys)
+09:42.371  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0182.png'
+[yw] rendered frame 182 in 6.5s (30144 polys)
+09:53.332  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0184.png'
+[yw] rendered frame 184 in 11.0s (30108 polys)
+10:20.127  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0185.png'
+[yw] rendered frame 185 in 26.8s (29936 polys)
+10:28.243  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0186.png'
+[yw] rendered frame 186 in 8.1s (29988 polys)
+10:35.325  render           | Saved: '~/zoyberg-work/coffee-walk/frames/m_yw/yw_0188.png'
+[yw] rendered frame 188 in 7.1s (30516 polys)
+[yw] DONE rendered 48 frames in 634s, res 960, samples 64
 Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
 
 Blender quit

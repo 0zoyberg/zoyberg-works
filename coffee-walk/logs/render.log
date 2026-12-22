@@ -36,3 +36,16 @@
 23:06:20 w0 mesh g_nar_f180_p85_low_s1 exit=0 78s total, 42 frames rendered, render time 77s rendered 42 frames in 77s, res 400, samples 48
 23:06:21 w2 mesh g_std_f180_p95_low_s1 exit=0 87s total, 42 frames rendered, render time 86s rendered 42 frames in 85s, res 400, samples 48
 23:08:36 w1 mesh g_wid_f180_p85_low_s1 exit=0 169s total, 42 frames rendered, render time 167s rendered 42 frames in 168s, res 400, samples 48
+00:32:12 final render pass started (render_mesh.py, 3 workers)
+00:42:48 w2 mesh yw exit=0 637s total, 48 frames rendered, render time 634s rendered 48 frames in 634s, res 960, samples 64
+00:47:35 w1 mesh hero_best exit=0 924s total, 110 frames rendered, render time 921s rendered 110 frames in 921s, res 800, samples 64
+00:47:53 w2 mesh g_std_f140_p85_low_s1 exit=0 305s total, 138 frames rendered, render time 303s rendered 138 frames in 303s, res 400, samples 48
+00:52:52 w1 mesh g_std_f200_p85_low_s1 exit=0 317s total, 138 frames rendered, render time 316s rendered 138 frames in 315s, res 400, samples 48
+00:52:57 w0 mesh hero_worst exit=0 1245s total, 110 frames rendered, render time 1243s rendered 110 frames in 1243s, res 704, samples 64
+00:53:19 w2 mesh g_std_f240_p85_low_s1 exit=0 326s total, 138 frames rendered, render time 324s rendered 138 frames in 325s, res 400, samples 48
+00:58:13 w0 mesh g_std_f180_p80_low_s1 exit=0 316s total, 138 frames rendered, render time 315s rendered 138 frames in 315s, res 400, samples 48
+00:58:21 w2 mesh g_std_f180_p90_low_s1 exit=0 302s total, 138 frames rendered, render time 302s rendered 138 frames in 301s, res 400, samples 48
+00:58:29 w1 mesh g_std_f180_p70_low_s1 exit=0 337s total, 138 frames rendered, render time 336s rendered 138 frames in 335s, res 400, samples 48
+01:02:52 w2 mesh g_nar_f180_p85_low_s1 exit=0 271s total, 138 frames rendered, render time 270s rendered 138 frames in 270s, res 400, samples 48
+01:02:55 w0 mesh g_std_f180_p95_low_s1 exit=0 282s total, 138 frames rendered, render time 281s rendered 138 frames in 281s, res 400, samples 48
+01:06:11 w1 mesh g_wid_f180_p85_low_s1 exit=0 462s total, 138 frames rendered, render time 462s rendered 138 frames in 461s, res 400, samples 48
