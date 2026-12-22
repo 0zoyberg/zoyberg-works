@@ -1,0 +1,1 @@
+{"mode": "walk", "cup": {"name": "standard", "diam": 0.07, "height": 0.1}, "fill": 0.7, "step_freq": 1.8, "noise": "low", "seed": 1, "n_steps": 20, "fps": 48, "cache_dir": "cache/test_c", "id": "m_nb_fps48", "out": "work/m_nb_fps48.json"}

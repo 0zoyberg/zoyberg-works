@@ -1,0 +1,1 @@
+{"mode": "still", "cup": {"name": "standard", "diam": 0.07, "height": 0.1}, "fill": 0.85, "duration": 0.25, "dx": 0.0025, "fps": 60, "fractions": false, "band": 3.0, "id": "d_nofrac_band3", "out": "work/d_nofrac_band3.json"}

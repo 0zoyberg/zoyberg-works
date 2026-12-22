@@ -1,0 +1,1 @@
+{"mode": "impulse", "cup": {"name": "standard", "diam": 0.07, "height": 0.1}, "fill": 0.85, "duration": 2.0, "a0": 1.5, "t0": 0.1, "tau": 0.05, "fps": 60, "dx": 0.0025, "timesteps_min": 3, "method": "APIC", "id": "v_apic3", "out": "work/v_apic3.json"}

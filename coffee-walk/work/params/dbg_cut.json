@@ -1,0 +1,1 @@
+{"mode": "walk", "step_freq": 1.8, "noise": "low", "seed": 1, "n_steps": 2, "cup": {"name": "standard", "diam": 0.07, "height": 0.1}, "fill": 0.85, "cache_dir": "cache/dbg_cut", "id": "dbg_cut", "out": "work/dbg_cut.json", "mesh": true, "settle": 0.1, "render": {"frames": [27], "dir": "work", "prefix": "dbg_cut", "cutaway": true, "debug": true, "samples": 32}}

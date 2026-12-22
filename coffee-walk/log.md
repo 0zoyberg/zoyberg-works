@@ -1,0 +1,128 @@
+# coffee-walk log
+
+Times are local (EST), 2026-12-21. Times marked `~` are taken from file timestamps, the rest from the clock when the step ran.
+
+## Step 1
+
+### Timeline
+
+| time | what |
+|---|---|
+| 16:44:47 | `started.txt` written. `pgrep -fl Blender`: no Blender running. Blender 5.3.0 confirmed. Machine: Apple M1 Pro, 8 cores, 16 GB |
+| ~16:45 | `.venv` (python 3.12) with pillow 13.0.0, numpy 2.5.5, matplotlib 3.11.2. ffmpeg 9.0.1 has no drawtext (confirmed), all text will be drawn with Pillow |
+| ~16:45 | read `input/clip_note.txt` (use `walk6.mov`, own clip, "8x slow-mo") and `input/mug.txt` (9.0 cm inside, 5.5 cm deep, coffee 5.0 cm deep) |
+| ~16:46 | metadata of `input/walk6.mov` stripped in place: `ffmpeg -i input/walk6.mov -map_metadata -1 -c copy input/walk6_clean.mov`, then the clean file moved over the original. Before: sha256 starts `7fcce9d1e6af2de2`; it was already clean (only the encoder tag, no dates, no GPS, no device). After: h264 1920x1080, 30 fps, 458 frames, 15.267 s, 21,336,189 bytes. The other clips in `input/` were not touched and are not used |
+| ~16:46 to 18:40 | real clip measured (see "Real clip") |
+| ~16:55 to 18:32 | `forcing.py`, `sim.py`, solver tests and slosh validation (see "Solver settings"). In between: pause asked by the owner; one short test that was already running finished by itself, nothing was started during the pause |
+| 18:32 | resumed. `pgrep -fl Blender`: none |
+| ~18:38 | test runs with literature amplitudes: nothing spills (see "Walking model") |
+| ~18:40 to 18:50 | carrying hand tracked in the clip (`clip_hand.py`, `clip_hand_fit.py`) |
+| ~18:50 to 19:10 | spill measurement reworked and checked on pour tests (see "Spill measurement") |
+| 19:11 to 19:13 | six official step 1 runs (`params/step1/*.json` -> `data/step1/*.json`) |
+| ~19:14 to 19:24 | render look (`look.py`), 8 stills in `stills/` |
+| ~19:25 to 19:45 | `physics.md`, `data/clip.json`, this log, commit |
+
+### Real clip (`input/walk6.mov`) -> `data/clip.json`
+
+* Tools: `clip_sheet.py` (numbered contact sheets), `clip_track.py` (template tracking, sub-pixel), `clip_hand.py` + `clip_hand_fit.py` (carrying hand).
+* Camera is static within about 1 px to frame 400. Duplicated frames at 153, 174, 184, 239, 245, 252, 259, 306, 313, 315, 322, 412.
+* Heel strikes (foot comes to rest): frames 177, 236, 318, 402 (+-3). Intervals 59, 82, 84 frames. 0.40 steps per file second.
+* First spill: frame 246 (first visible crossing of the front lip), unmistakable by 248 to 250. A pale drip on the handle side is visible from frame 244, so a small earlier spill hidden by the hand is possible. The person enters the frame already walking: the label is `STEP 2 IN FRAME`.
+* **Slow-motion factor: the note says 8x, the footage says about 4x.** (1) 0.40 steps per file second is 1.60 steps/s at 4x and 3.2 steps/s at 8x (a sprint cadence, the person walks). (2) The falling stream near the mug fits free fall at 3.7x to 4.8x. (3) The coffee takes 42.5 file frames from the mug to the floor: 0.62 m of fall at 4x, 0.15 m at 8x. 4x is used; the owner is asked to confirm at STOP 1.
+* Mug: opaque, so the fill is taken from `input/mug.txt`.
+* Walking speed 0.73 m/s (hand track), cross-check 0.8 +- 0.15 m/s (stride of the feet).
+* Hand motion at the step frequency: forward 8 to 10 mm (0.81 to 1.00 m/s^2), vertical 9 mm (0.90 to 0.93 m/s^2), second harmonic of the forward motion 0.24 to 0.47 m/s^2. Only 2.5 steps are in view.
+* Errors and fixes while measuring: trackers that follow "the dark blob" jumped to the oven door and to a shirt shadow; a template refreshed every frame drifted about 30 px. Fix: 72 px template refreshed every 6 frames; checked by eye on crops of frames 228 to 420 (`work/hand_check.jpg`).
+
+### Simulation set-up (`sim.py`)
+
+* Cup's frame: the cup is a static collision object in a small domain; walking is scene gravity changed every frame, `g_eff = (-a_x, 0, -9.81 - a_z)`.
+* Cup: cylinder inside, wall 4 mm, bottom 6 mm. Domain: 12.5 mm free around the cup, 30 mm above, 15 mm below, **sides and bottom open** so spilled liquid falls out and cannot pool or come back.
+* Grid 3.0 mm (standard cup 35 x 35 x 51 cells), 40 frames/s, one solver step per frame (CFL 4), FLIP ratio 1.0, narrow band 3 cells, particle radius 1.4, 8 particles per cell.
+* Proof that the force reaches the liquid (`data/step1/val_impulse.json`, `val_still.json`): surface tilt before the pulse 0.01 mm, after a sideways pulse (1.5 m/s^2 for 0.05 s) it oscillates with 14 mm amplitude front to back; with no force the volume stays 321.4 -> 321.5 mL and the level 84.6 mm for 12 s.
+
+### Validation (standard mug 7 x 10 cm, 85 % full, sideways pulse)
+
+| | Hz | vs analytic 3.615 Hz |
+|---|---|---|
+| analytic first mode | 3.615 | |
+| simulation, damped sine fit of the surface tilt (`validate_fit.py`) | 3.206 | -11.3 % |
+| simulation, FFT peak of the centre of mass (`analyze_slosh.py`) | 3.268 | -9.6 % |
+| simulation, spacing of the extrema | 3.111 | -13.9 % |
+
+Within the 15 % limit by all three estimates, but always low: **the simulated mug sloshes about 11 % slower than a real one**, so its resonance with the walk sits at about 1.6 steps/s instead of 1.8. Quality factor about 10 to 15.
+
+### Solver settings: errors and fixes
+
+| problem | cause | fix |
+|---|---|---|
+| liquid collapsed (level 82 -> 3 mm in 0.5 s) | "fractional obstacles" on | off |
+| frequency 14 % low, Q 1.7 | 3 solver steps per frame: every step damps | 40 fps, 1 step per frame, CFL 4 |
+| 120 fps: 13 % low, Q 3.6 | same | same |
+| APIC method: 0.58 Hz | broken for this set-up | FLIP |
+| 3.5 mm grid: 18 % low | too coarse | 3.0 mm (2.5 mm: 8 % low but twice the time) |
+| cache format RAW not accepted | Blender 5.3 offers only UNI and OPENVDB | OPENVDB (UNI is slower and bigger) |
+| liquid volume drifts down while sloshing with nothing spilled (8 to 47 mL in 10 to 20 steps) | FLIP particles bunch up | particle radius 1.4 (tested 1.0, 1.2, 1.4, 1.5, 1.6, 1.75, 2.0: drift 32, 29, 1, 3, 28, 72, 265 mL in the same no-spill test). Not affected by: resampling limits, "delete in obstacle", 48 fps, full band |
+| closed domain: spilled liquid pooled and grew to 411 mL | particle resampling inflates thin layers | open sides and bottom |
+| spilled particles are deleted by the solver within about 1 s | | spill is measured inside the cup, not outside |
+| stills: white block instead of coffee | the liquid source shape was rendered | hidden from the render; lights reduced 10x |
+
+### Spill measurement (how mL and the first-spill step are obtained)
+
+1. **In-cup volume** at every frame = sum over the grid columns inside the cup of the height of the highest particle in the column, times the column area.
+2. **Deficit** = in-cup volume at the start (frames 2 to 6) minus at the end (last 0.5 s, liquid at rest after 1.5 s of standing).
+3. Liquid has **crossed the wall** if at any frame at least 0.1 mL of particles are beyond the outer wall.
+4. **spilled mL** = deficit if liquid crossed the wall, otherwise 0 (then the deficit is recorded as solver drift).
+5. **First spill** = first frame with at least 0.1 mL beyond the outer wall; step number = which step of the walk that frame is in, counted from standstill.
+
+Check against a known answer, slow tilt ("pour test": sideways acceleration ramped up in 2 s, held 1 s, ramped down; the liquid left in an upright cylinder tilted to the rim is known from geometry):
+
+| pour test | geometry says | simulation deficit |
+|---|---|---|
+| standard 85 %, 6 m/s^2 | 24.7 mL | 25.5 mL |
+| standard 85 %, 8 m/s^2 | 52.1 mL | 48.7 mL |
+| wide 85 %, 5 m/s^2 | 69.6 mL | 54.0 mL |
+| real mug 91 %, 3 m/s^2 | 55.7 mL | 56.8 mL |
+
+The largest miss (wide cup, 15.6 mL) equals 2.4 mm of level, less than one grid cell: **the rim height is only known to about one cell (3 mm)**.
+
+Two other measures were tried and rejected: counting the liquid outside the cup (the solver deletes it) and the flow of particles over the rim (overstates the pour tests 1.4 to 3.4 times, because the volume one particle stands for is not constant).
+
+**Known weakness: solver drift.** With nothing spilled the in-cup volume still changes while sloshing. Measured with tall-wall twins (same liquid, same forcing, wall too high to spill): standard cup mid test 1.4 mL, "your walk" 2.2 mL, and 33.7 mL in the worst case tried (wide cup 70 % at 1.6 steps/s with high noise, old abrupt start). So small spills (a few mL) are below the resolution, and for violent cases a twin run is needed. Plan for the sweep: every run in which liquid crossed the wall gets a tall-wall twin and `spilled = deficit(run) - deficit(twin)`, both raw numbers kept.
+
+### Walking model: what changed and why
+
+* First model: cup-level amplitudes from the literature (0.30 m/s^2 forward, 0.50 vertical at 1.8 steps/s). Result: mid test no spill; "your walk" no spill (surface 1.5 to 2.5 mm below the rim at closest); 95 % full with high noise at most about 0.6 mL once. The real walk did spill.
+* The hand in the clip moves 3 to 5 times more. Model changed to the measured amplitudes (`forcing.py`, `physics.md` section 5) **before** any sweep.
+* The periodic sway used to start at full size in the first frame (a jump of 1.26 m/s^2). Changed to a smooth growth over the first 2 steps.
+
+### Official step 1 runs (3 Blender processes in parallel, 2 threads each)
+
+| run | what | result | wall time |
+|---|---|---|---|
+| `val_impulse` | validation pulse, 4 s | 3.206 Hz, see above | 18 s |
+| `val_still` | no force, 12 s | volume 321.4 -> 321.5 mL | 49 s |
+| `t_mid` | standard 85 %, 1.8 steps/s, noise low, seed 1, 20 steps | no spill (deficit -0.07 mL); 0.2 mL beyond the wall once, in step 15; highest surface 99.8 mm, rim 100 mm | 57 s (506 frames) |
+| `t_mid_twin` | same with a 16 cm wall | drift 1.4 mL | 72 s |
+| `yourwalk` | real mug 9 x 5.5 cm, coffee 5.0 cm, 1.60 steps/s, 0.73 m/s, noise low, seed 1, 20 steps | **first spill in step 2** (0.43 mL beyond the wall at 0.70 s), big spills in steps 3 and 6; deficit 20.5 mL in 20 steps | 87 s (562 frames) |
+| `yourwalk_twin` | same with a 13 cm wall | drift 2.2 mL -> 18.3 mL spilled after drift | 88 s |
+
+"Your walk", real against simulated first spill: real `STEP 2 IN FRAME` (frame 246; the walk began before the clip), simulation step 2 from standstill. Both spill within the first steps; the two step counts do not start at the same moment, so the equal number is partly luck.
+
+Run time for the sweep: narrow cup about 41 s, standard 57 s, wide 85 s per run with three in parallel, mean about 61 s -> **about 265 runs in 90 minutes** with 3 processes, or about 170 parameter points if every spilling run also gets its tall-wall twin.
+
+A run with the liquid mesh switched on and 3 threads gave slightly different small numbers than the same parameters without mesh and 2 threads (0.03 against 0.20 mL beyond the wall in the mid test). Repeatability with identical settings will be measured in step 2.
+
+### Stills (`stills/`, not in git)
+
+`mid_0002, mid_0027, mid_0079, mid_0191, mid_0324, mid_0435` (mid test: rest, start-up tilt, steps 4, 9, 15, 20) and `yourwalk_0057, yourwalk_0140` (spills in steps 3 and 6). Cut-away side view at the plane through the cup axis, Cycles, 64 samples, about 7 s per frame at 1080 x 1080 (the first frame of a new set-up took 160 s once, for the shader build).
+
+### Sources read online (physics.md)
+
+Mayer & Krechetnikov 2012: publisher page is paywalled; text read from the authors' slides (pdfs.semanticscholar.org/b399/d9c761f11d326c50d72c1c82325f6a627812.pdf) and an unofficial copy (ildidu.altervista.org/ignobel/immagini/walkingcaffe.pdf). Values marked "read from their graph" are approximate.
+
+### Files to move to the macOS Trash at the end (nothing deleted so far)
+
+* `cache/` test bakes, about 5 GB: `t_impulse, d_nofrac, d_band3, d_nofrac_band3, v_dx25, v_dx25_band3, v_dx35, v_tmin3, v_fps120, v_apic3, v_flip1, v_flip1_t2, v_flip1_dx3, dbg_cut, dbg_nocut, test_a, test_b, test_c, still_mid, still_yw`.
+* `work/` scratch: `clip/` and `full/` (extracted frames, 64 MB), contact sheets, debug renders `dbg_*.png`.
+* Cache policy for the sweep: each of the 3 workers reuses one cache folder (Blender overwrites its own replay cache); only the hero bakes are kept until the video is done.

@@ -1,0 +1,1 @@
+{"mode": "walk", "step_freq": 1.6, "speed": 0.73, "noise": "low", "seed": 1, "n_steps": 20, "cup": {"name": "real_clip_mug_tallwall", "diam": 0.09, "height": 0.13}, "fill": 0.38461538461538464, "cache_dir": "cache/test_b", "id": "yourwalk_twin", "out": "work/yourwalk_twin.json"}

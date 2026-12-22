@@ -1,0 +1,16 @@
+{
+ "mode": "walk",
+ "step_freq": 1.8,
+ "noise": "low",
+ "seed": 1,
+ "n_steps": 20,
+ "cup": {
+  "name": "standard_tallwall",
+  "diam": 0.07,
+  "height": 0.16
+ },
+ "fill": 0.53125,
+ "cache_dir": "cache/test_c",
+ "id": "t_mid_twin",
+ "out": "data/step1/t_mid_twin.json"
+}

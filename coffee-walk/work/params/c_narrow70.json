@@ -1,0 +1,1 @@
+{"cup": {"name": "narrow", "diam": 0.06, "height": 0.1}, "fill": 0.7, "step_freq": 2.2, "noise": "high", "seed": 3, "cache_dir": "cache/test_c", "id": "c_narrow70", "mode": "walk", "n_steps": 20, "out": "work/c_narrow70.json"}

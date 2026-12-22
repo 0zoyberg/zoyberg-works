@@ -1,0 +1,1 @@
+{"id": "t_impulse", "mode": "impulse", "cup": {"name": "standard", "diam": 0.07, "height": 0.10}, "fill": 0.85, "duration": 1.0, "a0": 1.5, "t0": 0.1, "tau": 0.05, "dx": 0.0025, "fps": 60, "out": "work/t_impulse.json", "dump_frames": [2, 30]}

@@ -1,0 +1,1 @@
+{"mode": "walk", "cup": {"name": "standard", "diam": 0.07, "height": 0.1}, "fill": 0.85, "step_freq": 1.8, "noise": "low", "seed": 1, "n_steps": 10, "particle_min": 0, "particle_max": 1000, "cache_dir": "cache/test_b", "id": "k_noresamp", "out": "work/k_noresamp.json"}

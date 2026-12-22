@@ -1,0 +1,1 @@
+{"cup": {"name": "real_clip_mug", "diam": 0.09, "height": 0.055}, "fill": 0.9090909090909091, "step_freq": 1.6, "speed": 0.8, "noise": "off", "seed": 1, "n_steps": 20, "cache_dir": "cache/test_c", "id": "yourwalk_off", "mode": "walk", "out": "work/yourwalk_off.json"}

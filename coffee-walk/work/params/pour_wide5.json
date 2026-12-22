@@ -1,0 +1,1 @@
+{"cup": {"name": "wide", "diam": 0.09, "height": 0.08}, "fill": 0.85, "a_max": 5.0, "cache_dir": "cache/test_c", "id": "pour_wide5", "mode": "tilt", "out": "work/pour_wide5.json", "expected_ml": 69.57042520399125}

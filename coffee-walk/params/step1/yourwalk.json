@@ -1,0 +1,17 @@
+{
+ "mode": "walk",
+ "step_freq": 1.6,
+ "speed": 0.73,
+ "noise": "low",
+ "seed": 1,
+ "n_steps": 20,
+ "cup": {
+  "name": "real_clip_mug",
+  "diam": 0.09,
+  "height": 0.055
+ },
+ "fill": 0.9090909090909091,
+ "cache_dir": "cache/test_a",
+ "id": "yourwalk",
+ "out": "data/step1/yourwalk.json"
+}

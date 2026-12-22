@@ -1,0 +1,1 @@
+{"cup": {"name": "standard", "diam": 0.07, "height": 0.1}, "fill": 0.85, "a_max": 6.0, "cache_dir": "cache/test_a", "id": "pour_std6", "mode": "tilt", "out": "work/pour_std6.json", "expected_ml": 24.65597812341442}

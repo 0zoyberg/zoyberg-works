@@ -1,0 +1,1 @@
+{"cup": {"name": "wide_tall", "diam": 0.09, "height": 0.13}, "fill": 0.43076923076923074, "step_freq": 1.6, "noise": "high", "seed": 2, "cache_dir": "cache/test_b", "id": "c_wide70_tall", "mode": "walk", "n_steps": 20, "out": "work/c_wide70_tall.json"}

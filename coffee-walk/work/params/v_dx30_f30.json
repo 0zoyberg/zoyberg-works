@@ -1,0 +1,1 @@
+{"mode": "impulse", "cup": {"name": "standard", "diam": 0.07, "height": 0.1}, "fill": 0.85, "duration": 2.0, "a0": 1.5, "t0": 0.1, "tau": 0.05, "flip_ratio": 1.0, "cfl": 4.0, "dx": 0.003, "fps": 30, "cache_dir": "cache/test_c", "id": "v_dx30_f30", "out": "work/v_dx30_f30.json"}
