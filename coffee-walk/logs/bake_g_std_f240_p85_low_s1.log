@@ -1,0 +1,8 @@
+[g_std_f240_p85_low_s1] velocity check: |v| mean 0.0026 max 0.0328
+[g_std_f240_p85_low_s1] frame 100/395 n=41518 v_in=110.1 v_out=0.01 t=28.5s
+[g_std_f240_p85_low_s1] frame 200/395 n=47786 v_in=113.8 v_out=0.01 t=51.4s
+[g_std_f240_p85_low_s1] frame 300/395 n=49013 v_in=113.1 v_out=0.00 t=74.2s
+[g_std_f240_p85_low_s1] DONE spilled=30.15 mL (count 0.00, level deficit +30.15, N 36847->48180, crossed True, outside peak 2.35) first_step=3 V0nom=327.1 Vmeas=124.4 Vend=111.3 wall=99.1s grid=(35, 35, 51) cell=3.00mm
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

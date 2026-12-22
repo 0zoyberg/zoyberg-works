@@ -1,0 +1,9 @@
+[hero_worst_dx25] velocity check: |v| mean 0.0026 max 0.0264
+[hero_worst_dx25] frame 100/462 n=80518 v_in=124.3 v_out=0.00 t=93.7s
+[hero_worst_dx25] frame 200/462 n=84972 v_in=123.2 v_out=0.00 t=184.4s
+[hero_worst_dx25] frame 300/462 n=83216 v_in=117.9 v_out=0.00 t=243.6s
+[hero_worst_dx25] frame 400/462 n=85431 v_in=118.9 v_out=0.00 t=316.0s
+[hero_worst_dx25] DONE spilled=94.97 mL (count 0.00, level deficit +94.97, N 72955->85903, crossed True, outside peak 12.26) first_step=1 V0nom=483.5 Vmeas=142.5 Vend=116.4 wall=365.3s grid=(50, 50, 53) cell=2.50mm
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

@@ -1,0 +1,23 @@
+{
+ "id": "hero_best",
+ "mode": "walk",
+ "cup": {
+  "name": "narrow",
+  "diam": 0.06,
+  "height": 0.1
+ },
+ "fill": 0.7,
+ "step_freq": 2.0,
+ "noise": "high",
+ "seed": 1,
+ "n_steps": 20,
+ "out": "data/step3/hero_best.json",
+ "cache_dir": "cache/b_hero_best",
+ "mesh": true,
+ "export_mesh": {
+  "dir": "cache/b_hero_best/mesh",
+  "frames": "all"
+ },
+ "dx": 0.002,
+ "source_run": "nar_f200_p70_high_s1"
+}

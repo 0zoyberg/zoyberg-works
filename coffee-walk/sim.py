@@ -148,9 +148,22 @@ fs.surface_distance = P.get("flow_surface_distance", 0.0)
 RENDER = P.get("render")            # {"frames": [...], "dir": "stills", "prefix": "x", "samples": 64}
 if RENDER:
     import look
-    look.setup(scene, dom, cup, liq, R, HC, WALL, BOTTOM, half, zmin, zmax, res=RENDER.get("res", 1080),
+    cam = look.setup(scene, dom, cup, liq, R, HC, WALL, BOTTOM, half, zmin, zmax, res=RENDER.get("res", 1080),
                samples=RENDER.get("samples", 64), cutaway=RENDER.get("cutaway", True), revolve=revolve, box=box)
     os.makedirs(os.path.join(HERE, RENDER.get("dir", "stills")), exist_ok=True)
+    RFRAMES = set(RENDER["frames"])
+    # what the compositor needs to place the picture: metres across the square image, and the camera centre
+    RENDER_META = dict(res=RENDER.get("res", 1080), ortho_scale_m=cam.data.ortho_scale, cam_x_m=cam.location[0], cam_z_m=cam.location[2],
+                       domain_half_m=half, zmin_m=zmin, zmax_m=zmax, cup_R_m=R, cup_height_m=HC, wall_m=WALL, bottom_m=BOTTOM)
+    if RENDER.get("skip_existing"):
+        RFRAMES = {f for f in RFRAMES if not os.path.exists(os.path.join(HERE, RENDER.get("dir", "stills"), f"{RENDER.get('prefix', RUN_ID)}_{f:04d}.png"))}
+
+# surface mesh export: the bake stores the liquid surface of the listed frames; render_mesh.py draws them later.
+# (Rendering inside this process changes the run slightly, log.md step 3, so picture and numbers are kept apart.)
+EXPORT = P.get("export_mesh")       # {"dir": "cache/<id>/mesh", "frames": "all" | [..]}
+if EXPORT:
+    EXDIR = os.path.join(HERE, EXPORT["dir"]); os.makedirs(EXDIR, exist_ok=True)
+    EXFRAMES = None if EXPORT.get("frames", "all") == "all" else set(EXPORT["frames"])
 
 if P.get("save_blend"):
     bpy.ops.wm.save_as_mainfile(filepath=os.path.join(HERE, P["save_blend"]))
@@ -228,7 +241,7 @@ for f in range(1, NF + 1):
     bk = cupm & (co[:, 0] < -0.6 * R) & (np.abs(co[:, 1]) < 0.4 * R) & (r < R + WALL / 2)
     tr["zf"].append(float(np.percentile(z[fr], 97)) if fr.sum() > 10 else 0.0)
     tr["zb"].append(float(np.percentile(z[bk], 97)) if bk.sum() > 10 else 0.0)
-    if RENDER and f in RENDER["frames"]:
+    if RENDER and f in RFRAMES:
         t_r = time.time()
         if RENDER.get("debug"):
             me = ev.data; vz = np.array([v.co.z for v in me.vertices]); vy = np.array([v.co.y for v in me.vertices])
@@ -237,6 +250,13 @@ for f in range(1, NF + 1):
         scene.render.filepath = os.path.join(HERE, RENDER.get("dir", "stills"), f"{RENDER.get('prefix', RUN_ID)}_{f:04d}.png")
         bpy.ops.render.render(write_still=True)
         print(f"[{RUN_ID}] rendered frame {f} in {time.time()-t_r:.1f}s", flush=True)
+    if EXPORT and (EXFRAMES is None or f in EXFRAMES):
+        me = ev.data; nv, nl, npoly = len(me.vertices), len(me.loops), len(me.polygons)
+        vco = np.empty(nv * 3, dtype=np.float32); me.vertices.foreach_get("co", vco)
+        vi = np.empty(nl, dtype=np.int32); me.loops.foreach_get("vertex_index", vi)
+        lt = np.empty(npoly, dtype=np.int32); me.polygons.foreach_get("loop_total", lt)
+        sm = np.empty(npoly, dtype=bool); me.polygons.foreach_get("use_smooth", sm)
+        np.savez(os.path.join(EXDIR, f"m_{f:04d}.npz"), co=vco, vi=vi, lt=lt.astype(np.int8), smooth=np.array([bool(sm.any()) if npoly else False]))
     if P.get("dump_frames") and f in P["dump_frames"]:
         np.save(os.path.join(CACHE, f"parts_{f:04d}.npy"), co.astype(np.float32))
     if f % 100 == 0:
@@ -316,6 +336,9 @@ if MODE == "walk":
         ps_vcol.append(round(float(v_col[mk[-1]]), 2)); ps_out.append(round(float(v_out[mk].max()), 3)); ps_top.append(round(float(top[mk].max()) * 1000, 2))
     ps_left = [round(float(left_ml[np.nonzero((t >= st[k]) & (t < st[k + 1]))[0][-1]]), 3) for k in range(len(st) - 1)]
     res_out["per_step"] = dict(v_col_end_ml=ps_vcol, outside_max_ml=ps_out, surface_max_mm=ps_top, spilled_so_far_ml=ps_left)
+res_out["geom"] = dict(domain_half_m=half, zmin_m=zmin, zmax_m=zmax, cup_R_m=R, cup_height_m=HC, wall_m=WALL, bottom_m=BOTTOM)
+if RENDER:
+    res_out["render_meta"] = RENDER_META
 if P.get("trace_mode", "full") == "steps":
     del res_out["trace"]
 os.makedirs(os.path.dirname(OUT), exist_ok=True)

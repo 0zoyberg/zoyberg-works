@@ -1,0 +1,19 @@
+{
+ "id": "hero_worst_dx20",
+ "mode": "walk",
+ "cup": {
+  "name": "wide",
+  "diam": 0.09,
+  "height": 0.08
+ },
+ "fill": 0.95,
+ "step_freq": 2.0,
+ "noise": "high",
+ "seed": 1,
+ "n_steps": 20,
+ "out": "data/step3/hero_worst_dx20.json",
+ "cache_dir": "cache/hero_worst_dx20",
+ "dx": 0.002,
+ "mesh": true,
+ "source_run": "wid_f200_p95_high_s1"
+}

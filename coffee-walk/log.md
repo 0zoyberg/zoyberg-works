@@ -200,3 +200,134 @@ high). Then 6 repeat runs (same parameters and seed twice more for the worst, th
 * **Slip:** at about 21:23 I removed `data/score_auto.md` with `rm` instead of moving it to the Trash. It was a draft that `score.py` had written a minute earlier and is identical to the first version of `data/score.md`; nothing else was deleted. From here on nothing is removed except by moving it to the Trash at the end.
 * `refine.py` (the border rule written before phase A) was not used, see "Phase B". The twin-check phase of `sweep.py` was not run.
 * More throw-away items for the Trash at the end: `cache/w0, w1, w2` (sweep worker caches), `work/*.json` test outputs stay in git as the record.
+
+## Step 3: the video (started 21:32 after "Так" at STOP 2)
+
+### Timeline
+
+| time | what |
+|---|---|
+| 21:32 | `pgrep -fl Blender`: none running. Re-read the step 3 brief, looked at clip frames 150 to 300, planned the shots |
+| 21:36 to 21:50 | three test bakes of the hero runs at a finer grid (2.0 and 2.5 mm), same parameters and seed |
+| 21:38 to 21:46 | `video.py` (timeline, compositor, Pillow text), `plan.py` (which logged runs play which part), `render_all.py`, `sound.py` |
+| 21:45 | render jobs started: "your walk", grid tiles, then the hero runs (never more than 3 Blender processes) |
+
+### Hero runs at a finer grid (same parameters, same seed)
+
+| run | grid | spilled | first drop over the rim | Blender time |
+|---|---|---|---|---|
+| worst realistic (wide, 95 %, 2.0 steps/s, noise high, seed 1), sweep | 3.0 mm | 83.0 mL | step 2 (0.575 s) | 97 s |
+| same | 2.5 mm | 95.0 mL | step 1 (0.475 s) | 365 s |
+| same | 2.0 mm | 89.4 mL | step 1 (0.475 s) | 788 s |
+| best realistic (narrow, 70 %, 2.0 steps/s, noise high, seed 1), sweep | 3.0 mm | 0 (nothing over the rim) | none | 38 s |
+| same | 2.0 mm | 0 (nothing over the rim; level change +1.3 mL) | none | 312 s |
+
+The three grids agree within the noise of the measure (24 mL) and step by step (in-cup volume after steps 3 / 10 / 20:
+462, 408, 403 mL at 3 mm; 454, 405, 393 at 2.5 mm; 451, 408, 406 at 2.0 mm). The first drop crosses the rim one step
+earlier on the finer grids (0.2 mL at the end of step 1). **The video uses the 2.0 mm bakes and their own numbers**
+(89 mL, first spill step 1), not the sweep's 83 mL / step 2. Both are given in `stats.md`.
+
+Why the best hero is the narrow cup at 70 % and not the wide cup at 70 %: with the same shaky walk the wide cup at
+70 % still spilled 26 mL in the sweep (`wid_f200_p70_high_s1`); narrow and standard cups at 70 % spilled nothing. Both
+hero runs use the identical walk (2.0 steps/s, noise high, seed 1), so the cups in the split screen really move in sync.
+
+### Decisions and facts about the picture
+
+* **Freeze frame = clip frame 250**, not 246. Frame 246 is the first visible crossing of the rim (`data/clip.json`);
+  at 250 (4 file frames = 0.03 s real later) the coffee over the rim is clear. The labels are unchanged (step 2 in
+  frame, 1.6 steps/s). `FILL ~91 %` comes from the owner's ruler (`input/mug.txt`), the mug is opaque, so the label
+  says "measured with a ruler".
+* The clip plays from frame 202 to 250 in its own slow motion (label `REAL · 4x SLOW-MO`, the measured factor), cropped
+  to the left 1080 px of the frame; the freeze is at 1.6 s. Then the frozen picture is only enlarged (3.4x on the mug).
+  Nothing in the footage is changed. Red line and mug position were measured by eye on frame 250 at 5x zoom.
+* Sim pictures are shown in a thin-line window = the simulated box. Liquid that leaves the box is gone (open borders).
+* Sim sections play in real time (sim frame nearest to the video time; the sim has 40 frames/s, the video 30).
+* Split screen: 1x, then 0.5x from 0.15 s before to 1.05 s after the first drop over the rim, then 1x; it ends in
+  step 8 of 20. The counter under each cup is "spilled so far" = level drop at the end of each finished step, made
+  monotone from below (never more than any later reading), 0 before the first crossing, and ends at the logged value.
+  The cup's motion in the frame = the walking model's acceleration integrated twice, everything slower than 1 Hz
+  removed (camera moving at the mean walking speed), drawn at the same scale as the cup.
+* Tile labels in the 3x3 grid are the numbers of the bakes that are on screen (re-baked with the surface mesh on),
+  see the table below; the counter `127 RUNS` is the sweep (`data/sweep.csv`).
+
+### Errors and fixes (step 3)
+
+* `ffmpeg -vsync 0` does not exist in this build -> `-fps_mode passthrough`. Frame numbering checked against the
+  step 1 extraction (frame 250 matches).
+* `sim.py`: I turned the list of frames to render into a set inside the parameters, the result file could not be
+  written (JSON). One broken file `data/step3/g_std_f240_p85_low_s1.json` was produced and then overwritten by the
+  proper run. Fixed (separate variable).
+* Turning on the surface mesh changes a run slightly (the solver makes extra calls): `std_f240_p85_low_s1` gives
+  28.8 mL with mesh, 30.2 mL in the sweep, same first-spill step. So the tiles are labelled with their own numbers.
+* 21:51 stopped my own hero render job after 1 minute to widen the slow-motion window, restarted it.
+* Sound: searched Wikimedia Commons (no account) for CC0 footsteps on a floor and for water slosh / splash: nothing
+  usable (one spoken word, thunder, a thud). **All sim sounds are synthesised in `sound.py`**, triggered by the
+  simulation traces; the real part keeps the clip's own sound. No sound file was downloaded, so there is no
+  `sound_credit.txt`.
+
+### Error: rendering inside the bake process changes the run (found 22:21 to 22:30)
+
+The first render pass (21:45 to 22:29) ran each simulation again and rendered the needed frames in the same Blender
+process (`sim.py` with `render`). Its results are not the same as a bake without rendering:
+
+| run | bake without render | bake with render in the same process |
+|---|---|---|
+| hero worst, 2.0 mm | 89.4 mL, first drop over the rim at frame 20 | 91.5 mL, frame 21 |
+| hero best, 2.0 mm | nothing over the rim (most outside the wall at one time: 0.08 mL, below the 0.1 mL threshold) | 0.36 mL outside the wall in step 17: "crossed", level change +8.8 mL |
+| your walk, 3 mm | 20.5 mL, step 2 (step 1 run, no mesh) | 20.6 mL, step 2 |
+| tile standard 85 % 2.0 steps/s | sweep: crossed in step 9, level drop -0.8 mL | nothing over the rim |
+
+Runs with identical settings and no rendering repeat exactly (step 2). So the renderer, which reads the fluid cache
+back for its own copy of the scene, disturbs the solver. Consequences if left alone: numbers of the same run differ
+between the preview pass and the final pass, and frames from two slightly different simulations would be mixed.
+
+**Fix (22:30):** picture and numbers are separated.
+
+1. `sim.py` + `export_mesh`: one clean bake per run (no rendering) that stores the liquid surface of every frame
+   (`cache/b_<run>/mesh/m_%04d.npz`) and the result JSON (`data/step3/<run>.json`).
+2. `render_mesh.py`: draws stored surfaces with the same look (`look.py`), no simulation. Preview and final use the
+   same bake, so every number on screen belongs to the liquid on screen, and the final needs no new bake.
+
+The results and logs of the first render pass are kept as the record (`data/step3/renderpass/`, `logs/render_*.log`);
+its 656 pictures (`frames/yw`, `frames/hero_*`, `frames/g_*`) are not used and go to the Trash at the end.
+
+Note on the best hero: its "nothing over the rim" rests on a small margin (0.08 mL seen beyond the wall against the
+0.1 mL threshold fixed in step 1), and one disturbed re-bake had a 0.36 mL drop in step 17. In the 3 mm sweep run it
+was 0.01 mL. The level in the cup does not drop in any of them.
+
+### Clean bakes and render-only pass (22:32 to 23:08)
+
+| time | what |
+|---|---|
+| 22:32 to 22:44 | 12 clean bakes with surface export (3 at once): heroes at 2.0 mm, "your walk" and 9 grid tiles at 3 mm; 0 failed |
+| 22:44 to 23:08 | `render_mesh.py`: 614 pictures for the preview (72 "your walk" at 960 px, 82 + 82 hero at 704 / 800 px, 9 x 42 tiles at 400 px), 3 Blender processes, about 7 to 13 s per picture when three share the GPU |
+| 23:08 to 23:10 | preview composed (`video.py compose preview`), sound (`sound.py preview`), mux, three stills |
+
+The clean bakes repeat the logged runs exactly, so every label in the video equals the log:
+
+* hero worst: 89.38 mL, first drop over the rim in step 1 (= test bake 89.38 mL); hero best: nothing over the rim, level change +1.31 mL (= test bake); "your walk": 20.47 mL, step 2 (= step 1 run 20.47 mL). So the surface mesh does not change a run; rendering in the same process did.
+* grid tiles, level drop / crossed the rim / first step:
+
+| tile | sweep run | clean bake (shown in the video) | discarded bake-and-render pass |
+|---|---|---|---|
+| standard, 85 %, 1.4 steps/s | -11.63 mL, crossed 0, step 0 | -11.63 mL, crossed 0, step 0 | -12.04 mL, crossed 0, step 0 |
+| standard, 85 %, 2.0 steps/s | -0.79 mL, crossed 1, step 9 | -0.79 mL, crossed 1, step 9 | -3.46 mL, crossed 0, step 0 |
+| standard, 85 %, 2.4 steps/s | +30.15 mL, crossed 1, step 3 | +30.15 mL, crossed 1, step 3 | +28.80 mL, crossed 1, step 3 |
+| standard, 70 %, 1.8 steps/s | +0.65 mL, crossed 0, step 0 | +0.65 mL, crossed 0, step 0 | +0.81 mL, crossed 0, step 0 |
+| standard, 80 %, 1.8 steps/s | +0.52 mL, crossed 0, step 0 | +0.52 mL, crossed 0, step 0 | +0.94 mL, crossed 0, step 0 |
+| standard, 90 %, 1.8 steps/s | -0.44 mL, crossed 1, step 3 | -0.44 mL, crossed 1, step 3 | +0.72 mL, crossed 1, step 3 |
+| standard, 95 %, 1.8 steps/s | +13.13 mL, crossed 1, step 2 | +13.13 mL, crossed 1, step 2 | +13.21 mL, crossed 1, step 2 |
+| narrow, 85 %, 1.8 steps/s | +8.94 mL, crossed 1, step 4 | +8.94 mL, crossed 1, step 4 | +8.72 mL, crossed 1, step 4 |
+| wide, 85 %, 1.8 steps/s | +4.82 mL, crossed 0, step 0 | +4.82 mL, crossed 0, step 0 | -0.95 mL, crossed 1, step 19 |
+
+### Preview (`out/preview.mp4`, 23:10)
+
+* 10.0 s = seven windows of the 24 s timeline (1.0-2.4, 3.2-4.4, 5.6-6.8, 8.4-9.6, 11.0-12.4, 16.4-18.6, 21.4-22.8 s), hard cuts between them. 1080x1080, 30 fps, H.264 yuv420p, AAC 48 kHz.
+* Sound: -16.0 LUFS integrated (ffmpeg ebur128), peak -0.9 dBFS, 0.5 s fade-in, 1 s fade-out; 24 footsteps and 32 splashes triggered by the simulation traces (`data/step3/sound_preview.json` lists every event). I cannot listen to it; levels and event times are checked, the character of the synthesised sounds is not.
+* Looked at 8 frames taken from the finished file (`work/pv_a.jpg`, `work/pv_b.jpg`): liquid clearly visible, no overlaps after two fixes (the wide tile covered its neighbour's label -> every tile now shows the same 104 mm window; `FIRST SPILL` tag ran off the frame -> anchored to the right edge). Smallest captions raised to 24 px.
+* The split-screen counter uses the same three classes as the tables: `0 mL` until coffee crosses the rim, `<24 mL` while the level drop is below the noise, then the number.
+* Stills: `out/still_1.png` (2.3 s, frozen real frame with the measured numbers), `out/still_2.png` (12.2 s, grid), `out/still_3.png` (18.0 s, split screen).
+
+### For the Trash at the end (step 3 so far)
+
+`frames/yw`, `frames/hero_worst`, `frames/hero_best`, `frames/g_*` (pictures of the discarded pass), `cache/hero_worst_dx20`, `cache/hero_worst_dx25`, `cache/hero_best_dx20`, `cache/hero_worst`, `cache/hero_best`, `cache/yw`, `cache/g_*` (caches of test and discarded bakes), `work/t_*.png|jpg`, `work/pv*`, `work/_lufs.wav`, `frames/comp_preview`. Kept until the final is done: `cache/b_*` (clean bakes with the stored surfaces), `frames/m_*`, `frames/real`.

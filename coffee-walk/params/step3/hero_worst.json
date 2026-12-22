@@ -1,0 +1,23 @@
+{
+ "id": "hero_worst",
+ "mode": "walk",
+ "cup": {
+  "name": "wide",
+  "diam": 0.09,
+  "height": 0.08
+ },
+ "fill": 0.95,
+ "step_freq": 2.0,
+ "noise": "high",
+ "seed": 1,
+ "n_steps": 20,
+ "out": "data/step3/hero_worst.json",
+ "cache_dir": "cache/b_hero_worst",
+ "mesh": true,
+ "export_mesh": {
+  "dir": "cache/b_hero_worst/mesh",
+  "frames": "all"
+ },
+ "dx": 0.002,
+ "source_run": "wid_f200_p95_high_s1"
+}

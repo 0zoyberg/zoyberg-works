@@ -1,0 +1,22 @@
+{
+ "id": "g_wid_f180_p85_low_s1",
+ "mode": "walk",
+ "cup": {
+  "name": "wide",
+  "diam": 0.09,
+  "height": 0.08
+ },
+ "fill": 0.85,
+ "step_freq": 1.8,
+ "noise": "low",
+ "seed": 1,
+ "n_steps": 20,
+ "out": "data/step3/g_wid_f180_p85_low_s1.json",
+ "cache_dir": "cache/b_g_wid_f180_p85_low_s1",
+ "mesh": true,
+ "export_mesh": {
+  "dir": "cache/b_g_wid_f180_p85_low_s1/mesh",
+  "frames": "all"
+ },
+ "source_run": "wid_f180_p85_low_s1"
+}

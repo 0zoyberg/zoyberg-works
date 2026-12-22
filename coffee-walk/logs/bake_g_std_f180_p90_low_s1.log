@@ -1,0 +1,10 @@
+[g_std_f180_p90_low_s1] velocity check: |v| mean 0.0012 max 0.0149
+[g_std_f180_p90_low_s1] frame 100/506 n=41881 v_in=118.3 v_out=0.00 t=21.8s
+[g_std_f180_p90_low_s1] frame 200/506 n=47553 v_in=120.1 v_out=0.00 t=44.5s
+[g_std_f180_p90_low_s1] frame 300/506 n=50930 v_in=123.0 v_out=0.00 t=66.4s
+[g_std_f180_p90_low_s1] frame 400/506 n=52258 v_in=122.6 v_out=0.00 t=90.7s
+[g_std_f180_p90_low_s1] frame 500/506 n=53598 v_in=122.9 v_out=0.00 t=111.7s
+[g_std_f180_p90_low_s1] DONE spilled=0.00 mL (count 0.00, level deficit -0.44, N 37078->53738, crossed True, outside peak 1.25) first_step=3 V0nom=346.4 Vmeas=125.1 Vend=123.1 wall=112.9s grid=(35, 35, 51) cell=3.00mm
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

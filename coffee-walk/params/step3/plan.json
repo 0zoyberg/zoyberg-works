@@ -1,0 +1,132 @@
+{
+ "reference": "std_f180_p85_low_s1",
+ "grid": [
+  "std_f140_p85_low_s1",
+  "std_f200_p85_low_s1",
+  "std_f240_p85_low_s1",
+  "std_f180_p70_low_s1",
+  "std_f180_p80_low_s1",
+  "std_f180_p90_low_s1",
+  "std_f180_p95_low_s1",
+  "nar_f180_p85_low_s1",
+  "wid_f180_p85_low_s1"
+ ],
+ "hero": {
+  "hero_worst": "wid_f200_p95_high_s1",
+  "hero_best": "nar_f200_p70_high_s1"
+ },
+ "hero_dx": 0.002,
+ "params": {
+  "yw": "params/step3/yw.json",
+  "hero_worst": "params/step3/hero_worst.json",
+  "hero_best": "params/step3/hero_best.json",
+  "g_std_f140_p85_low_s1": "params/step3/g_std_f140_p85_low_s1.json",
+  "g_std_f200_p85_low_s1": "params/step3/g_std_f200_p85_low_s1.json",
+  "g_std_f240_p85_low_s1": "params/step3/g_std_f240_p85_low_s1.json",
+  "g_std_f180_p70_low_s1": "params/step3/g_std_f180_p70_low_s1.json",
+  "g_std_f180_p80_low_s1": "params/step3/g_std_f180_p80_low_s1.json",
+  "g_std_f180_p90_low_s1": "params/step3/g_std_f180_p90_low_s1.json",
+  "g_std_f180_p95_low_s1": "params/step3/g_std_f180_p95_low_s1.json",
+  "g_nar_f180_p85_low_s1": "params/step3/g_nar_f180_p85_low_s1.json",
+  "g_wid_f180_p85_low_s1": "params/step3/g_wid_f180_p85_low_s1.json"
+ },
+ "results": {
+  "yw": "data/step3/yw.json",
+  "hero_worst": "data/step3/hero_worst.json",
+  "hero_best": "data/step3/hero_best.json",
+  "g_std_f140_p85_low_s1": "data/step3/g_std_f140_p85_low_s1.json",
+  "g_std_f200_p85_low_s1": "data/step3/g_std_f200_p85_low_s1.json",
+  "g_std_f240_p85_low_s1": "data/step3/g_std_f240_p85_low_s1.json",
+  "g_std_f180_p70_low_s1": "data/step3/g_std_f180_p70_low_s1.json",
+  "g_std_f180_p80_low_s1": "data/step3/g_std_f180_p80_low_s1.json",
+  "g_std_f180_p90_low_s1": "data/step3/g_std_f180_p90_low_s1.json",
+  "g_std_f180_p95_low_s1": "data/step3/g_std_f180_p95_low_s1.json",
+  "g_nar_f180_p85_low_s1": "data/step3/g_nar_f180_p85_low_s1.json",
+  "g_wid_f180_p85_low_s1": "data/step3/g_wid_f180_p85_low_s1.json"
+ },
+ "timing": {
+  "yw": "data/step1/yourwalk.json",
+  "hero_worst": "data/step3/hero_worst_dx20.json",
+  "hero_best": "data/step3/hero_best_dx20.json",
+  "g_std_f140_p85_low_s1": "runs/std_f140_p85_low_s1.json",
+  "g_std_f200_p85_low_s1": "runs/std_f200_p85_low_s1.json",
+  "g_std_f240_p85_low_s1": "runs/std_f240_p85_low_s1.json",
+  "g_std_f180_p70_low_s1": "runs/std_f180_p70_low_s1.json",
+  "g_std_f180_p80_low_s1": "runs/std_f180_p80_low_s1.json",
+  "g_std_f180_p90_low_s1": "runs/std_f180_p90_low_s1.json",
+  "g_std_f180_p95_low_s1": "runs/std_f180_p95_low_s1.json",
+  "g_nar_f180_p85_low_s1": "runs/nar_f180_p85_low_s1.json",
+  "g_wid_f180_p85_low_s1": "runs/wid_f180_p85_low_s1.json"
+ },
+ "res": {
+  "yw": 960,
+  "hero_worst": 704,
+  "hero_best": 800,
+  "g_std_f140_p85_low_s1": 400,
+  "g_std_f200_p85_low_s1": 400,
+  "g_std_f240_p85_low_s1": 400,
+  "g_std_f180_p70_low_s1": 400,
+  "g_std_f180_p80_low_s1": 400,
+  "g_std_f180_p90_low_s1": 400,
+  "g_std_f180_p95_low_s1": 400,
+  "g_nar_f180_p85_low_s1": 400,
+  "g_wid_f180_p85_low_s1": 400
+ },
+ "samples": {
+  "yw": 64,
+  "hero_worst": 64,
+  "hero_best": 64,
+  "g_std_f140_p85_low_s1": 48,
+  "g_std_f200_p85_low_s1": 48,
+  "g_std_f240_p85_low_s1": 48,
+  "g_std_f180_p70_low_s1": 48,
+  "g_std_f180_p80_low_s1": 48,
+  "g_std_f180_p90_low_s1": 48,
+  "g_std_f180_p95_low_s1": 48,
+  "g_nar_f180_p85_low_s1": 48,
+  "g_wid_f180_p85_low_s1": 48
+ },
+ "rule": {
+  "line1": "FILL IT TO 70 %,",
+  "line2": "NOT TO THE RIM",
+  "evidence": "SIM, NORMAL WALK, STEADY HAND:  70 % FULL: 0 OF 9 SPILLED  \u00b7  90-95 % FULL: 18 OF 18"
+ },
+ "freeze_frame": 250,
+ "freeze_note": "first visible crossing of the rim is frame 246 (data/clip.json); the picture is frozen 4 file frames later (0.03 s real), where the coffee over the rim is clear",
+ "mug_px": {
+  "note": "measured by eye on frame 250 at 5x zoom (work/mug250_grid.jpg), source pixels of the 1920x1080 frame",
+  "axis_x": 620,
+  "rim_y": 168,
+  "outer_width": 116,
+  "anchor": [
+   620,
+   215
+  ],
+  "surface": [
+   [
+    598,
+    177
+   ],
+   [
+    628,
+    175
+   ],
+   [
+    652,
+    171
+   ],
+   [
+    672,
+    168
+   ],
+   [
+    688,
+    174
+   ],
+   [
+    699,
+    192
+   ]
+  ]
+ }
+}

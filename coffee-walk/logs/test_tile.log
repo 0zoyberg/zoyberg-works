@@ -1,0 +1,36 @@
+[g_std_f240_p85_low_s1] velocity check: |v| mean 0.0026 max 0.0328
+00:25.732  render           | Saved: '~/zoyberg-work/coffee-walk/frames/g_std_f240_p85_low_s1/g_std_f240_p85_low_s1_0060.png'
+[g_std_f240_p85_low_s1] rendered frame 60 in 3.3s
+00:28.543  render           | Saved: '~/zoyberg-work/coffee-walk/frames/g_std_f240_p85_low_s1/g_std_f240_p85_low_s1_0061.png'
+[g_std_f240_p85_low_s1] rendered frame 61 in 2.2s
+00:31.145  render           | Saved: '~/zoyberg-work/coffee-walk/frames/g_std_f240_p85_low_s1/g_std_f240_p85_low_s1_0062.png'
+[g_std_f240_p85_low_s1] rendered frame 62 in 2.1s
+[g_std_f240_p85_low_s1] frame 100/395 n=41210 v_in=109.3 v_out=0.00 t=47.6s
+01:24.693  render           | Saved: '~/zoyberg-work/coffee-walk/frames/g_std_f240_p85_low_s1/g_std_f240_p85_low_s1_0200.png'
+[g_std_f240_p85_low_s1] rendered frame 200 in 2.0s
+[g_std_f240_p85_low_s1] frame 200/395 n=48269 v_in=114.5 v_out=0.00 t=84.2s
+[g_std_f240_p85_low_s1] frame 300/395 n=49297 v_in=114.9 v_out=0.00 t=120.8s
+Traceback (most recent call last):
+  File "~/zoyberg-work/coffee-walk/sim.py", line 330, in <module>
+    json.dump(res_out, open(OUT, "w"))
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Applications/Blender.app/Contents/Resources/5.3/python/lib/python3.13/json/__init__.py", line 181, in dump
+    for chunk in iterable:
+                 ^^^^^^^^
+  File "/Applications/Blender.app/Contents/Resources/5.3/python/lib/python3.13/json/encoder.py", line 435, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/Applications/Blender.app/Contents/Resources/5.3/python/lib/python3.13/json/encoder.py", line 409, in _iterencode_dict
+    yield from chunks
+  File "/Applications/Blender.app/Contents/Resources/5.3/python/lib/python3.13/json/encoder.py", line 409, in _iterencode_dict
+    yield from chunks
+  File "/Applications/Blender.app/Contents/Resources/5.3/python/lib/python3.13/json/encoder.py", line 409, in _iterencode_dict
+    yield from chunks
+  File "/Applications/Blender.app/Contents/Resources/5.3/python/lib/python3.13/json/encoder.py", line 442, in _iterencode
+    o = _default(o)
+  File "/Applications/Blender.app/Contents/Resources/5.3/python/lib/python3.13/json/encoder.py", line 182, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+                    f'is not JSON serializable')
+TypeError: Object of type set is not JSON serializable
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

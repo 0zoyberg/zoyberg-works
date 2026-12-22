@@ -1,0 +1,31 @@
+{
+ "id": "g_std_f240_p85_low_s1",
+ "mode": "walk",
+ "cup": {
+  "name": "standard",
+  "diam": 0.07,
+  "height": 0.1
+ },
+ "fill": 0.85,
+ "step_freq": 2.4,
+ "noise": "low",
+ "seed": 1,
+ "n_steps": 20,
+ "out": "data/step3/g_std_f240_p85_low_s1.json",
+ "cache_dir": "cache/g_std_f240_p85_low_s1",
+ "mesh": true,
+ "source_run": "std_f240_p85_low_s1",
+ "render": {
+  "frames": [
+   60,
+   61,
+   62,
+   200
+  ],
+  "dir": "frames/g_std_f240_p85_low_s1",
+  "prefix": "g_std_f240_p85_low_s1",
+  "res": 400,
+  "samples": 48,
+  "skip_existing": true
+ }
+}

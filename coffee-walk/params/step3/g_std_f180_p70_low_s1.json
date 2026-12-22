@@ -1,0 +1,22 @@
+{
+ "id": "g_std_f180_p70_low_s1",
+ "mode": "walk",
+ "cup": {
+  "name": "standard",
+  "diam": 0.07,
+  "height": 0.1
+ },
+ "fill": 0.7,
+ "step_freq": 1.8,
+ "noise": "low",
+ "seed": 1,
+ "n_steps": 20,
+ "out": "data/step3/g_std_f180_p70_low_s1.json",
+ "cache_dir": "cache/b_g_std_f180_p70_low_s1",
+ "mesh": true,
+ "export_mesh": {
+  "dir": "cache/b_g_std_f180_p70_low_s1/mesh",
+  "frames": "all"
+ },
+ "source_run": "std_f180_p70_low_s1"
+}
