@@ -387,3 +387,21 @@ Asked by the owner after seeing the final: the numbers of the freeze should be o
 * The last second (23 to 24 s) returns to the same frozen frame with the same graphics.
 * New file: 1080x1080, 30 fps, 720 frames, 24.00 s, H.264 yuv420p + AAC 48 kHz, 5.0 MB; measured again: -16.1 LUFS, true peak -1.0 dBFS. `out/still_1.png` is now at 2.9 s (was 2.3 s).
 * For the Trash later (not moved yet, the owner may want to compare): `out/coffee_walk_1x1_v1.mp4`, `out/still_1_v1.png`, `work/video_final_v1.mp4`, `frames/comp_final` (rebuilt by `compose`).
+
+## Step 3, change after the final: new sound, light music and light effects (2026-12-22)
+
+Asked by the owner: take the awful sounds out, put light music and light sound effects instead.
+
+| time | what |
+|---|---|
+| 02:40 | measured the first mix (`work/sound_final_v1.wav`): the level sits near silence (median of 50 ms windows -45 dB) with bursts up to -5 dB, 75 % of the energy under 150 Hz (the step thumps), the rest band noise (slosh, splashes) and the slowed clip's own sound. That is why it was unpleasant: loud bangs and hiss out of silence |
+| 02:48 | `sound.py` rewritten. Music: 12 bars at 120 beats per minute (so 3, 5, 8, 10, 16, 21, 23 s fall on beats), soft pad chords, a kalimba-like arpeggio, a soft bass, all in C major. Effects: a soft low "tok" on each step, a short water-drop tone on each spill, four rising notes when the freeze labels appear, two notes when the rule appears. Everything is made of sine tones; no noise source, no downloaded file, so still no `sound_credit.txt` |
+| 02:49 | second pass: less pad and bass, softer taps, a quiet octave on top of the melody (the first pass had 67 % of its energy in 150 to 500 Hz, too thick) |
+| 02:49 | `video.py mux final`: picture untouched (`work/video_final.mp4`), only the sound replaced |
+
+* Kept from before: step taps on the step times of the run on screen and drops when liquid appears beyond the cup wall, both from the simulation traces (`data/step3/sound_final.json` lists every event). 24 steps (C 3, D 1, E 3, F 10, G 7) and 26 drops (C 3, D 2, E 2, F 12, G 7); 6 more drops in the grid part are left out because they fell within 0.12 s of another one.
+* Removed: the slosh noise, the noise splashes, the thump steps, and the real clip's own sound (0 to 2.1 s and 23 to 24 s). This departs from the brief ("real clip keeps its own sound") on the owner's request; it is one block in the first version of `sound.py` (git) if it is wanted back under the music.
+* Measured on the finished mp4: -16.0 LUFS integrated, true peak -3.9 dBFS, loudness range 1.5 LU (the first mix had bursts 40 dB above its median). No sample reaches the limiter. Energy: 10 % under 150 Hz, 61 % 150 to 500 Hz, 29 % 500 Hz to 2 kHz, nothing above 5 kHz. 0.5 s fade-in, 1 s fade-out as before.
+* **I cannot listen.** The numbers and the spectrogram say: tonal, even, no noise, no bangs. Whether the tune is pleasant only the owner can tell.
+* Kept, not overwritten: `out/coffee_walk_1x1_v2.mp4` (the picture of this version with the first sound), `work/sound_final_v1.wav`, `data/step3/sound_final_v1.json`. `out/preview.mp4` still has the first sound.
+* For the Trash later, with the files listed in the section above: `out/coffee_walk_1x1_v2.mp4`, `work/sound_final_v1.wav`.

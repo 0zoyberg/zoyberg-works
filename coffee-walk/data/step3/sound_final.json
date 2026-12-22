@@ -1,8 +1,9 @@
 {
  "mode": "final",
+ "version": 2,
  "seconds": 24.0,
- "integrated_lufs": -16.1,
- "true_peak_dbfs": -1.0,
+ "integrated_lufs": -16.0,
+ "true_peak_dbfs": -3.9,
  "events": [
   [
    3.027,
@@ -113,18 +114,6 @@
    1.69
   ],
   [
-   11.23,
-   "splash",
-   "g_std_f180_p90_low_s1",
-   0.56
-  ],
-  [
-   11.258,
-   "splash",
-   "g_std_f240_p85_low_s1",
-   2.35
-  ],
-  [
    11.68,
    "splash",
    "g_std_f240_p85_low_s1",
@@ -141,18 +130,6 @@
    "splash",
    "g_std_f240_p85_low_s1",
    2.2
-  ],
-  [
-   11.957,
-   "splash",
-   "g_std_f180_p95_low_s1",
-   0.79
-  ],
-  [
-   11.99,
-   "splash",
-   "g_std_f180_p90_low_s1",
-   0.55
   ],
   [
    12.095,
@@ -203,12 +180,6 @@
    0.51
   ],
   [
-   13.715,
-   "splash",
-   "g_std_f180_p90_low_s1",
-   0.39
-  ],
-  [
    13.902,
    "step",
    "g_std_f180_p70_low_s1",
@@ -237,12 +208,6 @@
    "splash",
    "g_std_f240_p85_low_s1",
    0.77
-  ],
-  [
-   15.343,
-   "splash",
-   "g_std_f180_p90_low_s1",
-   0.54
   ],
   [
    15.582,
@@ -341,6 +306,60 @@
    1.6
   ]
  ],
- "real_clip_gain": 240.03404519531162,
- "note": "sim sounds synthesised in sound.py; events come from the simulation traces"
+ "drops_skipped_as_too_close": 6,
+ "share_of_samples_in_limiter": 8.246527777777777e-06,
+ "music": {
+  "bpm": 120,
+  "bars": [
+   [
+    0.0,
+    "C"
+   ],
+   [
+    2.0,
+    "Am"
+   ],
+   [
+    4.0,
+    "F"
+   ],
+   [
+    6.0,
+    "G"
+   ],
+   [
+    8.0,
+    "C"
+   ],
+   [
+    10.0,
+    "Am"
+   ],
+   [
+    12.0,
+    "F"
+   ],
+   [
+    14.0,
+    "G"
+   ],
+   [
+    16.0,
+    "C"
+   ],
+   [
+    18.0,
+    "Am"
+   ],
+   [
+    20.0,
+    "F"
+   ],
+   [
+    22.0,
+    "Ce"
+   ]
+  ]
+ },
+ "note": "music and effects synthesised from sine tones in sound.py; step taps and spill drops come from the simulation traces; the real clip's own sound is not used"
 }

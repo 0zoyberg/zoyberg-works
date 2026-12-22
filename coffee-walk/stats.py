@@ -72,5 +72,9 @@ for name in ("out/coffee_walk_1x1.mp4", "out/preview.mp4"):
 for m in ("final", "preview"):
     p = f"data/step3/sound_{m}.json"
     if os.path.exists(p):
-        d = J(p); w(f"* sound ({m}): {d['integrated_lufs']:.1f} LUFS integrated, peak {d['true_peak_dbfs']:.1f} dBFS, {sum(1 for e in d['events'] if e[1] == 'step')} footsteps and {sum(1 for e in d['events'] if e[1] == 'splash')} splashes in the 24 s timeline, triggered by the simulation logs; sim sounds synthesised (`sound.py`), real part = the clip's own sound.")
+        d = J(p); ns = sum(1 for e in d['events'] if e[1] == 'step'); nd = sum(1 for e in d['events'] if e[1] == 'splash')
+        if d.get("version", 1) >= 2:
+            w(f"* sound ({m}, second version): {d['integrated_lufs']:.1f} LUFS integrated, peak {d['true_peak_dbfs']:.1f} dBFS; quiet music at 120 beats per minute plus {ns} soft step taps and {nd} spill drops in the 24 s timeline, triggered by the simulation logs ({d['drops_skipped_as_too_close']} more drops left out because they fell within 0.12 s of another). All synthesised from sine tones (`sound.py`); the real clip's own sound is not used.")
+        else:
+            w(f"* sound ({m}, first version, replaced in the final): {d['integrated_lufs']:.1f} LUFS integrated, peak {d['true_peak_dbfs']:.1f} dBFS, {ns} footsteps and {nd} splashes in the 24 s timeline, triggered by the simulation logs; sim sounds synthesised (`sound.py`), real part = the clip's own sound.")
 open("stats.md", "w").write("\n".join(L) + "\n"); print("\n".join(L))
