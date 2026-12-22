@@ -186,7 +186,7 @@ high). Then 6 repeat runs (same parameters and seed twice more for the worst, th
 |---|---|
 | 21:08:11 to 21:19:44 | phase B, 31 runs, 0 failed |
 | 21:19:44 to 21:22:17 | 6 repeat runs |
-| 21:22 to 21:30 | `collect.py` -> `data/sweep.csv`, `data/noise.json`; `charts.py` -> `spill_map.png`, `cups.png`; `score.py` -> `data/score.md` |
+| 21:22 to 21:24 | `collect.py` -> `data/sweep.csv`, `data/noise.json`; `charts.py` -> `spill_map.png`, `cups.png`; `score.py` -> `data/score.md` |
 
 * 127 runs in `data/sweep.csv` (90 phase A, 31 phase B, 6 repeats) + 26 tall-wall drift checks = 153 Mantaflow runs, 32.0 minutes of simulated time, 182 minutes of Blender time. Seeds: 1 everywhere, 2 and 3 for two settings (column `seed`).
 * Noise level of the mL measure: 24 mL (largest level change among the 39 runs in which nothing crossed the rim: -12.7 to +23.2 mL, median size 4.8 mL).
@@ -197,6 +197,6 @@ high). Then 6 repeat runs (same parameters and seed twice more for the worst, th
 ### Housekeeping notes
 
 * `runs_bandmode/sweep_bandmode.csv` is the first, twin-corrected table of phase A. It is kept as the record of the rejected correction and is not used.
-* **Slip:** at about 21:30 I removed `data/score_auto.md` with `rm` instead of moving it to the Trash. It was a draft that `score.py` had written a minute earlier and is identical to the first version of `data/score.md`; nothing else was deleted. From here on nothing is removed except by moving it to the Trash at the end.
+* **Slip:** at about 21:23 I removed `data/score_auto.md` with `rm` instead of moving it to the Trash. It was a draft that `score.py` had written a minute earlier and is identical to the first version of `data/score.md`; nothing else was deleted. From here on nothing is removed except by moving it to the Trash at the end.
 * `refine.py` (the border rule written before phase A) was not used, see "Phase B". The twin-check phase of `sweep.py` was not run.
 * More throw-away items for the Trash at the end: `cache/w0, w1, w2` (sweep worker caches), `work/*.json` test outputs stay in git as the record.
