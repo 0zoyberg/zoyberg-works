@@ -1,0 +1,16 @@
+{
+ "mode": "walk",
+ "cup": {
+  "name": "standard",
+  "diam": 0.07,
+  "height": 0.1
+ },
+ "fill": 0.85,
+ "step_freq": 1.8,
+ "noise": "low",
+ "seed": 1,
+ "n_steps": 20,
+ "cache_dir": "cache/test_b",
+ "id": "t_mid",
+ "out": "data/method2/t_mid.json"
+}

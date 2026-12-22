@@ -27,7 +27,7 @@ HEAD = P.get("head", 0.03)             # free space above the rim
 FLOOR = P.get("floor", 0.015)          # free space under the cup
 CACHE = os.path.join(HERE, P.get("cache_dir", os.path.join("cache", RUN_ID)))
 OUT = os.path.join(HERE, P.get("out", os.path.join("runs", RUN_ID + ".json")))
-PPC = 8                                # particles per full cell (sampling 2 -> 2^3)
+PPC = P.get("particle_number", 2) ** 3   # particles per full cell
 SPILL_THRESH_ML = P.get("spill_thresh_ml", 0.1)
 
 # ---------------- forcing ----------------
@@ -105,14 +105,17 @@ d.timesteps_min = P.get("timesteps_min", 1)
 d.time_scale = 1.0
 d.simulation_method = P.get("method", "FLIP")
 d.flip_ratio = P.get("flip_ratio", 1.0)
-d.particle_number = 2
-d.particle_min = P.get("particle_min", PPC)
-d.particle_max = P.get("particle_max", 16)
-d.particle_radius = P.get("particle_radius", 1.4)   # Mantaflow volume knob; 1.4 conserves volume in no-spill controls (log.md)
+d.particle_number = P.get("particle_number", 2)
+# COUNT mode: particles in every liquid cell and no resampling, so the number of particles is conserved and
+# "how much left the cup" is simply counted (each particle stands for V0 / N0)
+COUNT = P.get("particle_mode", "band") == "count"
+d.particle_min = P.get("particle_min", 0 if COUNT else PPC)
+d.particle_max = P.get("particle_max", 1000 if COUNT else 16)
+d.particle_radius = P.get("particle_radius", 1.2 if COUNT else 1.4)   # Mantaflow volume knob, chosen on no-spill controls (log.md)
 d.particle_randomness = 0.1
-d.particle_band_width = P.get("band", 3.0)      # narrow-band FLIP (Blender default): best volume conservation in our tests (log.md)
+d.particle_band_width = P.get("band", 1000.0 if COUNT else 3.0)      # narrow-band FLIP (Blender default): best volume conservation in our tests (log.md)
 d.use_fractions = P.get("fractions", False)   # fractional obstacles make the liquid collapse at this scale (log.md)
-d.delete_in_obstacle = P.get("delete_in_obstacle", True)
+d.delete_in_obstacle = P.get("delete_in_obstacle", not COUNT)
 d.use_mesh = bool(P.get("mesh", False))
 if d.use_mesh:
     d.mesh_scale = P.get("mesh_scale", 2)
@@ -157,7 +160,7 @@ V0_NOM = math.pi * R * R * H_LIQ * 1e6          # mL
 cellvol = None
 dmin = np.array([-half, -half, zmin])
 ncell = np.array([nx, nx, nz])
-tr = {k: [] for k in ("v_in", "v_above", "v_out", "v_col", "n", "n_out", "comx", "zf", "zb", "flux")}
+tr = {k: [] for k in ("v_in", "v_above", "v_out", "v_col", "n", "n_out", "comx", "zf", "zb", "flux", "n_in")}
 t_wall0 = time.time()
 dg = bpy.context.evaluated_depsgraph_get()
 
@@ -211,7 +214,7 @@ for f in range(1, NF + 1):
     tr["v_in"].append(region_volume(lin, inside, cellvol))
     tr["v_above"].append(region_volume(lin, above, cellvol))
     tr["v_out"].append(region_volume(lin, out, cellvol))
-    tr["n"].append(int(len(co))); tr["n_out"].append(int(out.sum()))
+    tr["n"].append(int(len(co))); tr["n_out"].append(int(out.sum())); tr["n_in"].append(int(len(co) - out.sum()))
     # liquid left in the cup = sum over grid columns of the surface height (top particle of the column),
     # for all particles within the cup radius. Independent of sloshing and of particle resampling.
     incup = r < R + WALL / 2
@@ -261,7 +264,30 @@ first_step = 0
 if first_t is not None and MODE == "walk":
     st = F["step_times"]
     first_step = int(min(np.searchsorted(st, first_t, side="right"), len(st) - 1))
+# particle count bookkeeping (meaningful in COUNT mode): N0 = particles at frame 2, each stands for V0_NOM / N0
+N0 = int(tr["n"][1]) if NF > 1 else 1
+ml_per_particle = V0_NOM / max(N0, 1)
+n_in = np.array(tr["n_in"], dtype=float)
+left_ml = np.maximum(0.0, (N0 - n_in)) * ml_per_particle; left_ml[0] = 0.0     # liquid no longer in the cup, per frame
+spilled_count = float(left_ml[-1])
+out_ml = np.array(tr["n_out"], dtype=float) * ml_per_particle
+if COUNT:
+    # SPILL METHOD, COUNT mode (the one used for all results from step 2 on, log.md):
+    #  * liquid has crossed the wall if at any frame >= SPILL_THRESH_ML of particles are beyond the outer wall
+    #  * spilled mL = (particles no longer in the cup) x V0 / N0 if liquid crossed the wall, else 0
+    #  * first spill = first frame with >= SPILL_THRESH_ML beyond the outer wall
+    crossed = bool(out_ml.max() >= SPILL_THRESH_ML)
+    spilled = spilled_count if crossed else 0.0
+    idx = np.nonzero(out_ml >= SPILL_THRESH_ML)[0]
+    first_frame = int(idx[0]) + 1 if len(idx) else 0
+    first_t = float(t[idx[0]]) if len(idx) else None
+    first_step = 0
+    if first_t is not None and MODE == "walk":
+        first_step = int(min(np.searchsorted(F["step_times"], first_t, side="right"), len(F["step_times"]) - 1))
 res_out = dict(
+    particle_mode=("count" if COUNT else "band"), n0=N0, ml_per_particle=ml_per_particle, spilled_count_ml=spilled_count,
+    particles_lost_total=int(N0 - tr["n"][-1]), level_change_ml=float(col1 - col0), level_drift_ml=float((col1 - col0) + spilled_count),
+    outside_peak_count_ml=float(out_ml.max()),
     id=RUN_ID, params=P, blender=bpy.app.version_string, mode=MODE,
     cup=dict(R=R, height=HC, wall=WALL), fill=FILL, liquid_depth=H_LIQ,
     volume_nominal_ml=V0_NOM, volume_measured_frame2_ml=v_first,
@@ -278,8 +304,20 @@ res_out = dict(
     trace=dict(t=[round(float(x), 5) for x in t], ax=[round(float(x), 4) for x in F["ax"]], az=[round(float(x), 4) for x in F["az"]],
                v_in=[round(x, 3) for x in tr["v_in"]], v_above=[round(x, 3) for x in tr["v_above"]],
                v_out=[round(x, 3) for x in tr["v_out"]], v_col=[round(x, 3) for x in tr["v_col"]], flux=[round(x, 3) for x in tr["flux"]], n_out=tr["n_out"], comx=[round(x, 6) for x in tr["comx"]],
-               zf=[round(x, 5) for x in tr["zf"]], zb=[round(x, 5) for x in tr["zb"]]),
+               zf=[round(x, 5) for x in tr["zf"]], zb=[round(x, 5) for x in tr["zb"]], left_ml=[round(float(x), 3) for x in left_ml]),
 )
+if MODE == "walk":
+    # per-step summary (always saved): in-cup volume at the end of each step, most liquid seen beyond the wall
+    # during the step, highest surface at the front/back wall during the step
+    st = F["step_times"]; top = np.maximum(np.array(tr["zf"]), np.array(tr["zb"]))
+    ps_vcol, ps_out, ps_top = [], [], []
+    for k in range(len(st) - 1):
+        mk = np.nonzero((t >= st[k]) & (t < st[k + 1]))[0]
+        ps_vcol.append(round(float(v_col[mk[-1]]), 2)); ps_out.append(round(float(v_out[mk].max()), 3)); ps_top.append(round(float(top[mk].max()) * 1000, 2))
+    ps_left = [round(float(left_ml[np.nonzero((t >= st[k]) & (t < st[k + 1]))[0][-1]]), 3) for k in range(len(st) - 1)]
+    res_out["per_step"] = dict(v_col_end_ml=ps_vcol, outside_max_ml=ps_out, surface_max_mm=ps_top, spilled_so_far_ml=ps_left)
+if P.get("trace_mode", "full") == "steps":
+    del res_out["trace"]
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 json.dump(res_out, open(OUT, "w"))
-print(f"[{RUN_ID}] DONE spilled={spilled:.2f} mL (raw deficit {col0-col1:+.2f}, crossed wall {crossed}, outside peak {v_out.max():.2f}) first_step={first_step} V0nom={V0_NOM:.1f} Vmeas={v_first:.1f} Vend={res_out['volume_end_total_ml']:.1f} wall={wall:.1f}s grid={res} cell={cell*1000:.2f}mm", flush=True)
+print(f"[{RUN_ID}] DONE spilled={spilled:.2f} mL (count {spilled_count:.2f}, level deficit {col0-col1:+.2f}, N {N0}->{tr["n"][-1]}, crossed {crossed}, outside peak {v_out.max():.2f}) first_step={first_step} V0nom={V0_NOM:.1f} Vmeas={v_first:.1f} Vend={res_out['volume_end_total_ml']:.1f} wall={wall:.1f}s grid={res} cell={cell*1000:.2f}mm", flush=True)

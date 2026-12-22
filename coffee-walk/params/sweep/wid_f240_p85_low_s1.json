@@ -1,0 +1,1 @@
+{"id": "wid_f240_p85_low_s1", "phase": "A", "mode": "walk", "cup": {"name": "wide", "diam": 0.09, "height": 0.08}, "fill": 0.85, "step_freq": 2.4, "noise": "low", "seed": 1, "n_steps": 20, "trace_mode": "steps", "out": "runs/wid_f240_p85_low_s1.json", "cache_dir": "cache/w0"}

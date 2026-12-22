@@ -1,0 +1,1 @@
+{"id": "wid_f140_p85_low_s1_twin", "phase": "A", "mode": "walk", "cup": {"name": "wide_tallwall", "diam": 0.09, "height": 0.14}, "fill": 0.4857142857142857, "step_freq": 1.4, "noise": "low", "seed": 1, "n_steps": 20, "trace_mode": "steps", "out": "runs/wid_f140_p85_low_s1_twin.json", "twin_of": "wid_f140_p85_low_s1", "cache_dir": "cache/w2"}

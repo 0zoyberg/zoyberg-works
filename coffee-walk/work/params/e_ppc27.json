@@ -1,0 +1,1 @@
+{"mode": "walk", "cup": {"name": "wide_tallwall", "diam": 0.09, "height": 0.14}, "fill": 0.4857142857142857, "step_freq": 1.4, "noise": "low", "seed": 1, "n_steps": 10, "particle_number": 3, "particle_min": 27, "particle_max": 54, "cache_dir": "cache/test_a", "id": "e_ppc27", "out": "work/e_ppc27.json"}

@@ -1,0 +1,1 @@
+{"id": "wid_f200_p95_high_s1_rep2", "phase": "repeat", "mode": "walk", "cup": {"name": "wide", "diam": 0.09, "height": 0.08}, "fill": 0.95, "step_freq": 2.0, "noise": "high", "seed": 1, "n_steps": 20, "trace_mode": "steps", "out": "runs/wid_f200_p95_high_s1_rep2.json", "cache_dir": "cache/w1"}

@@ -1,0 +1,1 @@
+{"mode": "walk", "cup": {"name": "standard", "diam": 0.07, "height": 0.1}, "fill": 0.7, "step_freq": 1.6, "noise": "low", "seed": 1, "n_steps": 20, "cache_dir": "cache/test_b", "id": "s2_std160_p70", "out": "work/s2_std160_p70.json", "timesteps_min": 2}

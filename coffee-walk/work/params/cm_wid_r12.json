@@ -1,0 +1,1 @@
+{"mode": "walk", "cup": {"name": "wide_tallwall", "diam": 0.09, "height": 0.14}, "fill": 0.4857142857142857, "step_freq": 1.4, "noise": "low", "seed": 1, "n_steps": 20, "particle_radius": 1.2, "cache_dir": "cache/test_a", "id": "cm_wid_r12", "out": "work/cm_wid_r12.json", "particle_mode": "count", "delete_in_obstacle": false}

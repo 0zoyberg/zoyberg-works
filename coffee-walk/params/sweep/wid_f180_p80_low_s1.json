@@ -1,0 +1,1 @@
+{"id": "wid_f180_p80_low_s1", "phase": "B", "mode": "walk", "cup": {"name": "wide", "diam": 0.09, "height": 0.08}, "fill": 0.8, "step_freq": 1.8, "noise": "low", "seed": 1, "n_steps": 20, "trace_mode": "steps", "out": "runs/wid_f180_p80_low_s1.json", "cache_dir": "cache/w2"}

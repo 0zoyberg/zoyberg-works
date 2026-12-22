@@ -1,0 +1,1 @@
+{"id": "std_f200_p95_off_s1", "phase": "A", "mode": "walk", "cup": {"name": "standard", "diam": 0.07, "height": 0.1}, "fill": 0.95, "step_freq": 2.0, "noise": "off", "seed": 1, "n_steps": 20, "trace_mode": "steps", "out": "runs/std_f200_p95_off_s1.json", "cache_dir": "cache/w0"}

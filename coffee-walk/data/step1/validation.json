@@ -1,0 +1,1 @@
+{"file": "data/step1/val_impulse.json", "f_sim_hz": 3.206, "f_analytic_hz": 3.615, "diff_percent": -11.3, "decay_per_s": 1.0, "Q": 10.1, "tilt_amp_mm": 13.96, "tilt_before_pulse_mm": 0.01, "fit_rms_mm": 0.925, "cell_mm": 3.0, "fps": 40}

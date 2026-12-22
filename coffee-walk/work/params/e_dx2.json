@@ -1,0 +1,1 @@
+{"mode": "walk", "cup": {"name": "wide_tallwall", "diam": 0.09, "height": 0.14}, "fill": 0.4857142857142857, "step_freq": 1.4, "noise": "low", "seed": 1, "n_steps": 10, "dx": 0.002, "cache_dir": "cache/test_b", "id": "e_dx2", "out": "work/e_dx2.json"}

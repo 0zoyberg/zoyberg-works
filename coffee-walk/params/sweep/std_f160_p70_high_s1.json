@@ -1,0 +1,1 @@
+{"id": "std_f160_p70_high_s1", "phase": "B", "mode": "walk", "cup": {"name": "standard", "diam": 0.07, "height": 0.1}, "fill": 0.7, "step_freq": 1.6, "noise": "high", "seed": 1, "n_steps": 20, "trace_mode": "steps", "out": "runs/std_f160_p70_high_s1.json", "cache_dir": "cache/w0"}

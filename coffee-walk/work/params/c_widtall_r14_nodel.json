@@ -1,0 +1,1 @@
+{"mode": "walk", "cup": {"name": "wide_tallwall", "diam": 0.09, "height": 0.14}, "fill": 0.4857142857142857, "step_freq": 1.4, "noise": "low", "seed": 1, "n_steps": 20, "particle_radius": 1.4, "cache_dir": "cache/test_c", "id": "c_widtall_r14_nodel", "out": "work/c_widtall_r14_nodel.json", "particle_mode": "count", "delete_in_obstacle": false}

@@ -1,0 +1,1 @@
+{"id": "std_f240_p70_low_s1_twin", "phase": "A", "mode": "walk", "cup": {"name": "standard_tallwall", "diam": 0.07, "height": 0.16}, "fill": 0.43749999999999994, "step_freq": 2.4, "noise": "low", "seed": 1, "n_steps": 20, "trace_mode": "steps", "out": "runs/std_f240_p70_low_s1_twin.json", "twin_of": "std_f240_p70_low_s1", "cache_dir": "cache/w0"}

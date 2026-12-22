@@ -1,0 +1,1 @@
+{"id": "wid_f140_p70_low_s1", "phase": "A", "mode": "walk", "cup": {"name": "wide", "diam": 0.09, "height": 0.08}, "fill": 0.7, "step_freq": 1.4, "noise": "low", "seed": 1, "n_steps": 20, "trace_mode": "steps", "out": "runs/wid_f140_p70_low_s1.json", "cache_dir": "cache/w1"}

@@ -1,0 +1,21 @@
+{
+ "noise": {
+  "n_runs_nothing_crossed": 39,
+  "deficit_min_ml": -12.65,
+  "deficit_max_ml": 23.19,
+  "abs_median_ml": 4.82,
+  "abs_p90_ml": 16.97,
+  "noise_ml": 24.0,
+  "tall_wall_twins": {
+   "n": 26,
+   "drift_min_ml": -38.49,
+   "drift_max_ml": 22.18
+  }
+ },
+ "totals": {
+  "runs": 127,
+  "twins": 26,
+  "sim_seconds": 1922.0,
+  "wall_minutes_blender": 181.5
+ }
+}

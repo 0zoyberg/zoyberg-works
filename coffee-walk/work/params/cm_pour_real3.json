@@ -1,0 +1,1 @@
+{"mode": "tilt", "cup": {"name": "real_clip_mug", "diam": 0.09, "height": 0.055}, "fill": 0.9090909090909091, "a_max": 3.0, "expected_ml": 55.7, "cache_dir": "cache/test_c", "id": "cm_pour_real3", "out": "work/cm_pour_real3.json"}

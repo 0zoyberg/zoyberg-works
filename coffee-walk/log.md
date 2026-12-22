@@ -126,3 +126,77 @@ Mayer & Krechetnikov 2012: publisher page is paywalled; text read from the autho
 * `cache/` test bakes, about 5 GB: `t_impulse, d_nofrac, d_band3, d_nofrac_band3, v_dx25, v_dx25_band3, v_dx35, v_tmin3, v_fps120, v_apic3, v_flip1, v_flip1_t2, v_flip1_dx3, dbg_cut, dbg_nocut, test_a, test_b, test_c, still_mid, still_yw`.
 * `work/` scratch: `clip/` and `full/` (extracted frames, 64 MB), contact sheets, debug renders `dbg_*.png`.
 * Cache policy for the sweep: each of the 3 workers reuses one cache folder (Blender overwrites its own replay cache); only the hero bakes are kept until the video is done.
+
+## Step 2
+
+### Timeline
+
+| time | what |
+|---|---|
+| 19:46:26 | owner said "так". `pgrep -fl Blender`: none. `sweep.py` (3 workers, 2 threads each, one reused cache folder per worker), `collect.py`, `charts.py`, `refine.py` written |
+| 19:46:33 | phase A started: 90 runs on a grid (3 cups x 6 step rates x fills 70/85/95 % at noise low, plus noise off/high at 1.6/1.8/2.0 steps/s and fills 85/95 %), seed 1, tall-wall twins added automatically |
+| 20:30 | all 90 runs done (0 failed); 64 of 90 had liquid beyond the wall; twins running |
+| 20:35:58 | **phase A stopped by hand** after 25 of 64 twins (my own processes, killed by name). Reason below |
+
+### Error: the mL measure of step 1 does not survive the sweep
+
+* In the sweep the solver's volume drift is much larger than in the step 1 tests, and of both signs. In runs where
+  **nothing** crossed the wall the in-cup volume changed by -12.7 to +23.2 mL (standard cup), -8.5 to +18.3 mL (narrow),
+  and the tall-wall twins drifted from -38.5 to +22.2 mL. The drift is largest near the step rate where the simulated
+  cup resonates (1.4 to 1.6 steps/s), exactly where the result matters.
+* A twin does not cancel it: the twin keeps all its liquid and sloshes higher than the real run, so its drift is not
+  the run's drift (example: wide 85 % at 1.4 steps/s, run deficit 68 mL, twin -38 mL, "corrected" 107 mL).
+* What is always sound: whether liquid crossed the wall and in which step it first did (a direct observation of
+  particles outside the cup).
+
+### What was tried to fix it (20:36 to 21:08), all on no-spill controls and pour tests
+
+| attempt | result | verdict |
+|---|---|---|
+| count particles instead of volume: particles in every cell, no resampling, so their number is conserved ("count mode") | with "delete particles in obstacle" on, 26 to 42 % of the particles vanish with nothing spilled; with it off only 0.3 to 0.9 % vanish. But then the liquid is not tied to the particle count: the level rises or falls by itself (wide tall-wall control at 1.4 steps/s: -130 mL at particle radius 1.0, +24 at 1.2, +31 at 1.3, +54 at 1.4; standard 70 % at 1.6 steps/s: -19 mL at 1.2) and after a spill the level grows back. Pour tests: 32.7 mL counted against 24.7 mL from geometry, 59.3 against 55.7. "Your walk": 37.4 mL counted while the level fell only 3.6 mL (the solver made 34 mL of liquid) | rejected as the main measure; kept as an upper bound for cross-checks (`data/method2/`) |
+| 27 particles per cell | drift +27 mL in 10 steps in the worst control | no better |
+| 2 mm grid | drift +96 mL in the same control, 4 times slower | worse |
+| 2 solver steps per frame | no drift for 8 steps, then a steady gain (+31 and +46 mL in 20 steps); slosh 14.5 % low, Q 6.5 | rejected |
+| flow of particles over the rim ("outflow index") | 1.5 to 3.5 times the true volume in pour tests, and more than the cup holds in the most violent runs | diagnostic only |
+| tall-wall twin as drift correction | twin sloshes higher than the run, drifts differently (-38.5 to +22.2 mL) | rejected; the 26 twin runs stay in `runs/` as drift evidence |
+
+Conclusion: at 3 mm cells this solver keeps the liquid volume only to about +-5 to 9 % during resonant sloshing,
+whatever the settings. **Final method (band mode as in step 1, no correction, honest noise level):**
+
+* spilled mL = level deficit if liquid crossed the wall, otherwise 0;
+* the noise of that number is measured, not assumed: it is the largest level change among the sweep runs in which
+  nothing crossed the wall (`data/noise.json`);
+* three classes in every table and chart: `0` (nothing crossed the rim), `small` (crossed, amount below the noise),
+  `clear` (at least the noise level).
+
+The 90 phase A runs were made with exactly these solver settings, so they are the sweep; nothing was re-run.
+The step 1 numbers stand ("your walk" 20.5 mL, which is below the noise level and is therefore class `small`).
+
+### Phase B (21:08): refinement
+
+The rule written before phase A (`refine.py`, border = 3 mL) cannot be used: 3 mL is far below the noise. Phase B
+instead refines the one parameter that changes the outcome in normal walking, the fill level: 80 % and 90 % and
+70 % with high noise, for 3 cups at 1.6, 1.8, 2.0 steps/s (27 runs), plus seeds 2 and 3 for the reference run
+(standard, 85 %, 1.8 steps/s, noise low) and for the worst realistic run of phase A (wide, 95 %, 2.0 steps/s, noise
+high). Then 6 repeat runs (same parameters and seed twice more for the worst, the reference and a no-spill run).
+
+### Sweep result (21:22)
+
+| time | what |
+|---|---|
+| 21:08:11 to 21:19:44 | phase B, 31 runs, 0 failed |
+| 21:19:44 to 21:22:17 | 6 repeat runs |
+| 21:22 to 21:30 | `collect.py` -> `data/sweep.csv`, `data/noise.json`; `charts.py` -> `spill_map.png`, `cups.png`; `score.py` -> `data/score.md` |
+
+* 127 runs in `data/sweep.csv` (90 phase A, 31 phase B, 6 repeats) + 26 tall-wall drift checks = 153 Mantaflow runs, 32.0 minutes of simulated time, 182 minutes of Blender time. Seeds: 1 everywhere, 2 and 3 for two settings (column `seed`).
+* Noise level of the mL measure: 24 mL (largest level change among the 39 runs in which nothing crossed the rim: -12.7 to +23.2 mL, median size 4.8 mL).
+* Repeat runs (same parameters, same seed, same thread count): identical to 0.0 mL and the same first-spill step, three settings. One run is reproducible.
+* Worst realistic: wide cup, 95 % full, 2.0 steps/s, noise high: 83 mL (seeds 2 and 3: 118 and 108 mL). Best: 0 mL, nothing over the rim (28 of 90 realistic runs). Threshold (3x): passed against the noise level (3.5x).
+* Everything else is in `data/score.md`, generated by `score.py`.
+
+### Housekeeping notes
+
+* `runs_bandmode/sweep_bandmode.csv` is the first, twin-corrected table of phase A. It is kept as the record of the rejected correction and is not used.
+* **Slip:** at about 21:30 I removed `data/score_auto.md` with `rm` instead of moving it to the Trash. It was a draft that `score.py` had written a minute earlier and is identical to the first version of `data/score.md`; nothing else was deleted. From here on nothing is removed except by moving it to the Trash at the end.
+* `refine.py` (the border rule written before phase A) was not used, see "Phase B". The twin-check phase of `sweep.py` was not run.
+* More throw-away items for the Trash at the end: `cache/w0, w1, w2` (sweep worker caches), `work/*.json` test outputs stay in git as the record.

@@ -1,0 +1,1 @@
+{"id": "nar_f220_p95_low_s1", "phase": "A", "mode": "walk", "cup": {"name": "narrow", "diam": 0.06, "height": 0.1}, "fill": 0.95, "step_freq": 2.2, "noise": "low", "seed": 1, "n_steps": 20, "trace_mode": "steps", "out": "runs/nar_f220_p95_low_s1.json", "cache_dir": "cache/w2"}
