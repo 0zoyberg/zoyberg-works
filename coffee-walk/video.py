@@ -12,7 +12,7 @@ data/sweep.csv. Text is drawn with Pillow (this ffmpeg has no drawtext).
 """
 import sys, os, json, csv, math, subprocess, functools
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont, ImageChops
+from PIL import Image, ImageDraw, ImageFont, ImageChops, ImageFilter
 
 HERE = os.path.dirname(os.path.abspath(__file__)); os.chdir(HERE)
 W = H = 1080; FPS = 30; DUR = 24.0
@@ -184,7 +184,7 @@ def cup_line(key):
 
 # ------------------------------------------------------------------ real clip parts
 MUG = PLAN["mug_px"]            # in the frozen frame (source pixels): axis x, rim y, outer width, anchor point, surface polyline
-Z1 = 3.4; Q1 = (540.0, 600.0)   # zoom on the frozen frame and where the anchor ends up on the canvas
+Z1 = 1.0; Q1 = tuple(MUG["anchor"])   # no zoom on the frozen frame (was 3.4x: too soft); the graphics sit on the full frame
 def real_view(n, k):
     """clip frame n; k = 0 the plain 1:1 crop (left 1080 px of the frame), k = 1 zoomed on the mug"""
     s = lerp(1.0, Z1, k); P = MUG["anchor"]; Q = (lerp(P[0], Q1[0], k), lerp(P[1], Q1[1], k))
@@ -196,24 +196,64 @@ def real_view(n, k):
 def real_tags(d, a_small=True):
     pill(d, 36, H - 36 - 44, f"REAL · {SLOW}x SLOW-MO", 26, dot=RED)
 
-def freeze_panel(base, to_canvas, alpha, compact=False):
-    """analysis graphics over the frozen frame: red line along the liquid surface and the measured numbers"""
-    def draw(d, lay):
-        pts = [to_canvas(*p) for p in MUG["surface"]]
-        d.line(pts, fill=RED + (255,), width=5 if not compact else 3, joint="curve")
-        x, y = pts[-1]
-        if not compact:
-            d.line([(x + 6, y - 6), (W - 150, y - 96)], fill=RED + (255,), width=2)
-            pill(d, W - 36, y - 96 - 50, "FIRST SPILL", 28, fg=WHITE, bg=RED, anchor="r")
-        y0 = H - 250
-        d.rounded_rectangle([36, y0, W - 36, y0 + 150], radius=22, fill=WHITE + (245,))
-        cols = [(STEP_TAG.replace(" IN FRAME", ""), "IN FRAME"), (f"{STEP_RATE:.1f} STEPS/S", "COUNTED FROM THE CLIP"), (f"FILL ~{FILL_PCT:.0f} %", "MEASURED WITH A RULER")]
-        cw = (W - 72) / 3
-        for i, (big, small) in enumerate(cols):
-            cx = 36 + cw * (i + 0.5)
-            d.text((cx, y0 + 56), big, font=font(50), fill=INK, anchor="mm"); d.text((cx, y0 + 112), small, font=font(24), fill=GREY, anchor="mm")
-            if i: d.line([(36 + cw * i, y0 + 26), (36 + cw * i, y0 + 124)], fill=LINE, width=2)
-    return overlay(base, draw, alpha)
+# where the graphics sit on the frozen frame (source pixels of frame 250, read by eye at 2x and 5x zoom)
+FOOT1 = (232, 878)              # heel of the rear foot: heel strike 1 (frame 177)
+FOOT2 = (655, 1046)             # toe of the front foot: heel strike 2 (frame 236), the step of the first spill
+RULER_TOP = (589, 178)          # front rim of the mug, where the ruler starts
+MUG_TILT = 6.0                  # degrees the mug leans in the frozen frame
+
+def ptext(lay, xy, s, size, fill=WHITE, anchor="la", bold=True, shadow=190):
+    """text straight on the photo: a soft dark shadow under it instead of a panel"""
+    f = font(size, bold)
+    if shadow:
+        sh = Image.new("RGBA", lay.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).text(xy, s, font=f, fill=(0, 0, 0, shadow), anchor=anchor)
+        lay.alpha_composite(sh.filter(ImageFilter.GaussianBlur(6))); lay.alpha_composite(sh.filter(ImageFilter.GaussianBlur(2)))
+    ImageDraw.Draw(lay).text(xy, s, font=f, fill=fill, anchor=anchor)
+
+def pline(lay, pts, fill, width):
+    sh = Image.new("RGBA", lay.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).line(pts, fill=(0, 0, 0, 150), width=width + 2)
+    lay.alpha_composite(sh.filter(ImageFilter.GaussianBlur(3))); ImageDraw.Draw(lay).line(pts, fill=fill, width=width)
+
+def step_marks(base, tc, a1, a2):
+    """the two steps seen in the frame, written on the floor next to the feet"""
+    def d1(d, lay):
+        x1, y1 = tc(*FOOT1); bx = x1 - 20
+        pline(lay, [(bx, y1 - 34), (bx, y1 + 16)], WHITE + (255,), 4); ptext(lay, (bx - 16, y1 - 9), "STEP 1", 40, anchor="rm")
+    def d2(d, lay):
+        x2, y2 = tc(*FOOT2); bx = x2 + 34; top = y2 - 128
+        pline(lay, [(x2 + 6, y2 - 8), (bx, y2 - 40)], RED + (255,), 3); pline(lay, [(bx, top), (bx, top + 140)], RED + (255,), 5)
+        ptext(lay, (bx + 18, top - 4), STEP_TAG.replace(" IN FRAME", ""), 58)
+        ptext(lay, (bx + 18, top + 62), f"{STEP_RATE:.1f} STEPS/S", 40)
+        ptext(lay, (bx + 18, top + 114), "COUNTED IN FRAME", 24, fill=(235, 232, 226))
+    return overlay(overlay(base, d1, a1), d2, a2)
+
+def mug_marks(base, tc, s, a_spill, a_fill):
+    """at the mug: red line along the liquid surface, FIRST SPILL, and the ruler with the fill"""
+    def spill(d, lay):
+        pts = [tc(*p) for p in MUG["surface"]]
+        pline(lay, pts, RED + (255,), 4); x, y = pts[-1]
+        d.line([(x + 5, y - 5), (x + 46, y - 44)], fill=RED + (255,), width=2)
+        pill(d, x + 40, y - 44 - 40, "FIRST SPILL", 26, fg=WHITE, bg=RED, pad=(14, 8))
+    def fill(d, lay):
+        m = view("yw"); pxmm = MUG["outer_width"] * s / ((m["cup_R_m"] + m["wall_m"]) * 2000)       # the ruler is to the mug's scale
+        depth = CLIP["mug"]["inside_depth_cm"] * 10 * pxmm; coffee = CLIP["mug"]["coffee_depth_cm"] * 10 * pxmm
+        px, py = tc(*RULER_TOP); t = Image.new("RGBA", lay.size, (0, 0, 0, 0)); td = ImageDraw.Draw(t)
+        td.line([(px, py), (px, py + depth)], fill=INK + (255,), width=2)
+        for i in range(int(round(CLIP["mug"]["inside_depth_cm"])) + 1):
+            yy = py + depth - i * 10 * pxmm; td.line([(px, yy), (px + 9, yy)], fill=INK + (255,), width=2)
+        td.line([(px, py), (px + 9, py)], fill=INK + (255,), width=2)
+        td.line([(px - 5, py + depth), (px - 5, py + depth - coffee)], fill=RED + (255,), width=5)
+        lay.alpha_composite(t.rotate(-MUG_TILT, resample=Image.BICUBIC, center=(px, py)))
+        lx, ly = FILL_AT
+        ptext(lay, (lx, ly), f"FILL ~{FILL_PCT:.0f} %", 40); ptext(lay, (lx, ly + 44), "MEASURED BY RULER", 24, fill=(235, 232, 226))
+    return overlay(overlay(base, spill, a_spill), fill, a_fill)
+
+FILL_AT = (432, 80)             # top left of the fill label, above the mug (canvas px)
+def freeze_view(t):
+    """the frozen frame at video time t with its graphics, one after another (t beyond 2.6 s = everything shown)"""
+    im, tc = real_view(FREEZE_FRAME, 0)
+    im = step_marks(im, tc, fade(t, T_FREEZE + 0.03, 0.2), fade(t, T_FREEZE + 0.2, 0.2))
+    return mug_marks(im, tc, 1.0, fade(t, T_FREEZE + 0.5, 0.2), fade(t, T_FREEZE + 0.8, 0.2))
 
 # ------------------------------------------------------------------ sections
 def yw_place(k):
@@ -229,16 +269,15 @@ def frame_A(t):
     d = ImageDraw.Draw(im); chrome(d, True); real_tags(d); return im
 
 def frame_B(t):
-    k = ease((t - T_FREEZE) / 0.6); im, tc = real_view(FREEZE_FRAME, k)
-    im = freeze_panel(im, tc, fade(t, T_FREEZE + 0.45, 0.3))
+    im = freeze_view(t)
     d = ImageDraw.Draw(im); chrome(d, True); real_tags(d); return im
 
 def sim_C(t):
-    yw = run("yw"); ts = sim_time(t)["yw"]; k = ease((t - 3.6) / 0.8)
+    yw = run("yw"); ts = sim_time(t)["yw"]; k = ease((t - 3.15) / 0.9)
     s, cx, by = yw_place(k)
     im = Image.new("RGB", (W, H), BG); put_sim(im, "yw", ts, s, cx, by, head_mm=30.0, border=k)
     d = ImageDraw.Draw(im); chrome(d)
-    a = fade(t, 3.5, 0.3)
+    a = fade(t, 3.8, 0.3)
     def draw(d, lay):
         pill(d, 60, 130, "SIM", 44, fg=WHITE, bg=INK, pad=(22, 12))
         txt = f"SIM SPILLS: STEP {yw['first_spill_step']}" if yw["crossed_wall"] else "SIM: NO SPILL"
@@ -249,7 +288,7 @@ def sim_C(t):
 def frame_C(t):
     b = sim_C(t)
     if t < 3.7:
-        a, tc = real_view(FREEZE_FRAME, 1); a = freeze_panel(a, tc, 1.0)
+        a = freeze_view(t)
         d = ImageDraw.Draw(a); chrome(d, True); real_tags(d)
         return blend(a, b, ease((t - 3.0) / 0.7))
     return b
@@ -389,7 +428,7 @@ def frame_H(t):
     return overlay(im, draw, a)
 
 def frame_I(t):
-    a = frame_H(t); b, tc = real_view(FREEZE_FRAME, 0); b = freeze_panel(b, tc, 1.0, compact=True)
+    a = frame_H(t); b = freeze_view(SEC["C"][0])
     d = ImageDraw.Draw(b); chrome(d, True); real_tags(d)
     return blend(a, b, ease((t - 23.0) / 0.45))
 

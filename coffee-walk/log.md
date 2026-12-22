@@ -366,3 +366,24 @@ The clean bakes repeat the logged runs exactly, so every label in the video equa
 * scratch (`work/`): `_lufs.wav` (4.4M), `clip` (21M), `full` (64M), `dbg_cut_0027.png` (840K), `dbg_nocut_0027.png` (1.0M), `dbg_sheet.jpg` (20K), `pv` (2.9M), `sheet_a.jpg` (208K), `sheet_all.jpg` (364K), `sheet_b.jpg` (224K), `sheet_c.jpg` (216K), `sheet_d.jpg` (224K), `sheet_e.jpg` (508K), `sheet_f.jpg` (252K), `sheet_g.jpg` (228K), `stills_sheet.jpg` (84K), `t_8.6.png` (376K), `t_9.5.png` (372K), `t_a.png` (668K), `t_ab.jpg` (128K), `t_b.png` (592K), `t_c0.png` (524K), `t_c1.png` (356K), `t_c2.png` (372K), `t_c3.png` (372K), `t_ce.jpg` (88K), `t_f.png` (336K), `t_f_0.3.png` (656K), `t_f_0.9.png` (628K), `t_f_23.5.png` (616K), `t_fa.jpg` (136K), `t_h0.png` (340K), `t_h1.png` (324K), `t_h2.png` (328K), `t_h3.png` (336K), `t_hero.jpg` (52K), `t_hh.jpg` (204K), `video_preview.mp4` (2.0M), `sound_preview.wav` (1.8M)
 
 Kept in the folder, not in git: `cache/b_*` (the 12 clean bakes with the stored surfaces, 12 GB), `frames/m_*` (2124 pictures) and `frames/real` (clip frames), so the video can be recomposed or re-rendered without a new bake; `work/video_final.mp4`, `work/sound_final.wav`; measurement pictures in `work/` (`clip_plan.jpg`, `hand_check.jpg`, `mug*.jpg`, `strike*.jpg`, `watch_find.jpg`, `pv_a.jpg`, `pv_b.jpg`, `fv_*.jpg`); `out/preview.mp4`; `.venv`.
+
+## Step 3, change after the final: the freeze graphics sit on the photo (2026-12-22)
+
+Asked by the owner after seeing the final: the numbers of the freeze should be on the photo itself, not on a separate white panel, and the frame need not be zoomed in so much.
+
+| time | what |
+|---|---|
+| 02:05 | looked at the frozen frame (clip frame 250) plain and zoomed. The 3.4x zoom is soft (a 116 px wide mug blown up to 394 px) |
+| 02:10 | `video.py`: the white panel is gone and the freeze is no longer zoomed (`Z1 = 1.0`). On the full frame, one after another: `STEP 1` at the rear foot (1.6 s), `STEP 2`, `1.6 STEPS/S`, `COUNTED IN FRAME` at the front foot (1.8 s), the red line along the liquid surface with `FIRST SPILL` (2.1 s), a ruler drawn on the mug with `FILL ~91 %`, `MEASURED BY RULER` (2.4 s). White text with a soft shadow, no panel |
+| 02:12 | first try failed: `NameError: ImageFilter` (import missing). Added to the import line |
+| 02:17 | first version kept as `out/coffee_walk_1x1_v1.mp4`, `out/still_1_v1.png`, `work/video_final_v1.mp4` (nothing overwritten without a copy) |
+| 02:17 to 02:18 | `video.py compose final` (720 frames), `mux final` with the unchanged `work/sound_final.wav`, stills. No Blender run, no new bake or render: the same 2124 simulation pictures |
+| 02:19 | looked at 12 frames taken from the new file (`work/fv2_0.jpg`) and 9 more around the freeze |
+
+* Nothing measured has changed: the same numbers as before (`STEP 2 IN FRAME`, 1.6 steps/s, fill 91 % from `input/mug.txt`), only where they are drawn. Positions of the labels (`FOOT1`, `FOOT2`, `RULER_TOP`, mug tilt 6 degrees) were read by eye on frame 250; they place graphics, they are not measurements.
+* The ruler on the mug is to the mug's scale (5.5 cm inside depth, red bar = 5.0 cm of coffee). The mug is opaque: the fill comes from the owner's ruler, not from the footage, hence `MEASURED BY RULER`.
+* `STEP 1` is new on screen: heel strike 1 (clip frame 177), the rear foot in the frozen frame. Counted in frame, like step 2.
+* Because the mug is small in the unzoomed frame, the sim cup now starts at the real mug's place and size and grows to the centre during the cross-fade (it starts moving at 3.15 s instead of 3.6 s); the `SIM SPILLS` text comes at 3.8 s instead of 3.5 s so the cup never passes under it. Sim time, the sound and every other section are unchanged.
+* The last second (23 to 24 s) returns to the same frozen frame with the same graphics.
+* New file: 1080x1080, 30 fps, 720 frames, 24.00 s, H.264 yuv420p + AAC 48 kHz, 5.0 MB; measured again: -16.1 LUFS, true peak -1.0 dBFS. `out/still_1.png` is now at 2.9 s (was 2.3 s).
+* For the Trash later (not moved yet, the owner may want to compare): `out/coffee_walk_1x1_v1.mp4`, `out/still_1_v1.png`, `work/video_final_v1.mp4`, `frames/comp_final` (rebuilt by `compose`).

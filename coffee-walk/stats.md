@@ -48,7 +48,7 @@ Every number here is read from the logs by `stats.py`.
 
 ## The video
 
-* `out/coffee_walk_1x1.mp4`: 1080x1080, 30/1 fps, h264 yuv420p, 720 frames, 24.00 s, audio aac 48000 Hz, 5.2 MB.
+* `out/coffee_walk_1x1.mp4`: 1080x1080, 30/1 fps, h264 yuv420p, 720 frames, 24.00 s, audio aac 48000 Hz, 5.0 MB.
 * `out/preview.mp4`: 1080x1080, 30/1 fps, h264 yuv420p, 300 frames, 10.00 s, audio aac 48000 Hz, 2.4 MB.
 * sound (final): -16.1 LUFS integrated, peak -1.0 dBFS, 24 footsteps and 32 splashes in the 24 s timeline, triggered by the simulation logs; sim sounds synthesised (`sound.py`), real part = the clip's own sound.
 * sound (preview): -16.0 LUFS integrated, peak -0.9 dBFS, 24 footsteps and 32 splashes in the 24 s timeline, triggered by the simulation logs; sim sounds synthesised (`sound.py`), real part = the clip's own sound.
