@@ -55,3 +55,18 @@ Finished: 2026-12-22 20:07:50 EST
 
 ### More throwaway files (left in place)
 `prev_frames/`, `test/prev_old/`, `test/blind2/`, `test/enc_*.mp4`, `test/a_*.m4a`, new images and scripts in `test/`, `anim.blend1` if present.
+
+## Step 3: final render
+Finished: 2026-12-22 22:31:30 EST
+- 360 Cycles frames in `frames/`, one run without a restart, 20:31:25 to 22:30:14 (`logs/final_run.log`, `logs/render_frames.log`). Estimate after 10 frames was 1.75 h (`logs/time_left.txt`); it took longer because frames with dust and strong motion blur are slower.
+- Every frame was read back: right size, no solid black blocks, the largest changes between frames are at the slip (136 to 141).
+- Flicker (`logs/flicker.log`, 0..255): tower at rest 0.05. While it moves, the plain measure is 3.6 to 4.0, mostly moving fine detail; after a blur that leaves only blotches it is 0.25 to 0.28. Neighbouring frames 45 to 48 were also compared by eye: stable. Not every frame was compared this way.
+- Final mp4 read back (`logs/final_check.log`): 360 frames, 15.000 s. Loop seam 0.45 of 255 (rendered frames 0.04), no sound step. 12 frames were looked at.
+- `src/strip.sh` removed the encoder text without re-encoding; decoded picture and sound are identical.
+- Stills: `out/still_1.png` (frame 1, rest), `still_2.png` (135, tug), `still_3.png` (146, largest lean on a frame), with the readout.
+
+### Still open
+Marble a little too clean, cloud edges soft, cathedral simplified, one flat dust band around frame 160. The sound was checked by measurement, not by ear.
+
+### More throwaway files (left in place)
+`frames/` can go once the video is accepted. `test/strip.mp4`, `test/fin_mid.png`, `test/final_12.png`, `test/marble_*.png`.

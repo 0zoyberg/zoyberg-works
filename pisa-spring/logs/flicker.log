@@ -1,0 +1,11 @@
+FLICKER tower     mean 0.048  worst frame 340: 0.136  p99 of pixels 0.33
+FLICKER cathedral mean 0.044  worst frame 310: 0.063  p99 of pixels 0.50
+FLICKER sky       mean 0.032  worst frame 310: 0.038  p99 of pixels 0.33
+FLICKER grass     mean 0.035  worst frame 302: 0.042  p99 of pixels 0.33
+FLICKER whole-frame brightness jump, largest 0.0017
+FLICKER_LOW frames 40-60 blur 0: mean 3.579, p99 29.50, worst frame mean 3.764
+FLICKER_LOW frames 40-60 blur 3: mean 0.553, p99 2.50, worst frame mean 0.568
+FLICKER_LOW frames 40-60 blur 8: mean 0.279, p99 1.00, worst frame mean 0.290
+FLICKER_LOW frames 230-250 blur 0: mean 3.962, p99 40.00, worst frame mean 6.595
+FLICKER_LOW frames 230-250 blur 3: mean 0.694, p99 4.00, worst frame mean 0.873
+FLICKER_LOW frames 230-250 blur 8: mean 0.248, p99 1.00, worst frame mean 0.289

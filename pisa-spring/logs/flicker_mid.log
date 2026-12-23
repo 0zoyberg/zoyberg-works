@@ -1,0 +1,3 @@
+FLICKER_LOW frames 40-60 blur 0: mean 3.579, p99 29.50, worst frame mean 3.764
+FLICKER_LOW frames 40-60 blur 3: mean 0.553, p99 2.50, worst frame mean 0.568
+FLICKER_LOW frames 40-60 blur 8: mean 0.279, p99 1.00, worst frame mean 0.290

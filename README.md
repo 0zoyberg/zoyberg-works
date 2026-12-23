@@ -23,4 +23,5 @@ Heavy files (final `.mp4` and `.blend`) are attached to the [Releases](../../rel
 | `world-turtle*` | World Turtle |
 | `ebbets-field` | Ebbets Field, "then and now" series |
 | `coffee-walk` | Why coffee spills, 127 Mantaflow simulations |
+| `pisa-spring` | Leaning Tower of Pisa on a spring |
 | `montazh-kit` | Editing and sound scripts shared by all works |

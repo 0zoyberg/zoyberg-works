@@ -1,0 +1,1 @@
+after 10 frames: first 21.5 s, mean of the next 9 = 18.0 s, time left 1.75 h
