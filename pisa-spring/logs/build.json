@@ -1,0 +1,15 @@
+{
+ "columns": {
+  "ground": 15,
+  "galleries": 180,
+  "belfry": 12,
+  "total": 207
+ },
+ "bells": 7,
+ "grass_patches": 635,
+ "people": 8,
+ "objects": 745,
+ "vertices_unique": 1634714,
+ "vertices_instanced": 31361761,
+ "build_seconds": 2.1
+}

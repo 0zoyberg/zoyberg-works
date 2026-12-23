@@ -1,0 +1,5 @@
+RENDER stills/1_rest_3.97.png rest main 1080 192 21.5 s
+RENDER stills/2_upright_0.png up main 1080 192 23.0 s
+LEAN 10.83784449293554
+RENDER stills/3_extreme_10.84.png max main 1080 192 23.8 s
+RENDER stills/4_close_belfry.png rest close 1080 192 35.3 s

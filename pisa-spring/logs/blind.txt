@@ -1,0 +1,6 @@
+round1: P=new(d1) Q=old(round0)
+round1 result: P (new) wins
+round2: K=old(round1) M=new(f1)
+round2 result: M (new) wins
+round3: A=new(i1) B=old(round2)
+round3 result: B (old, round2) wins -> round 3 rejected, round 2 restored

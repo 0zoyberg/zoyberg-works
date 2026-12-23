@@ -1,0 +1,5 @@
+References only, never shown in the video. Source: Wikimedia Commons.
+ref_hero.jpg: File:The Leaning Tower of Pisa SB.jpeg, Saffron Blaze, CC BY-SA 3.0
+ref_front.jpg: File:Exterior of the Leaning Tower (Pisa) in April 2024.jpg, PaestumPaestum, CC BY 4.0
+ref_base.jpg: File:Base inclination - Leaning Tower of Pisa - Pisa 2014.jpg, José Luiz, CC BY-SA 3.0
+ref_square.jpg: File:Cathedral and Bell Tower, Square of Miracles, Pisa (29409772904).jpg, Ray in Manila, CC BY 2.0
