@@ -1,0 +1,18 @@
+ANGLE TEST (axis of the evaluated mesh, base centre to top centre; allowed 0.05)
+ frame   1  lean(t)   3.970  measured   3.970  diff +0.0000  ok
+ frame  92  lean(t)   0.000  measured   0.000  diff +0.0000  ok
+ frame 135  lean(t)  -4.996  measured  -4.996  diff +0.0000  ok
+ frame 146  lean(t)  10.810  measured  10.810  diff +0.0000  ok
+ frame 360  lean(t)   3.970  measured   3.970  diff +0.0000  ok
+LOOP TEST (frame 361 against frame 1; allowed 0.02 m)
+ ring      0.0000 cm  ok
+ hook      0.0000 cm  ok
+ boom tip  0.0000 cm  ok
+ tower mesh largest vertex difference 0.0000 cm
+ flag mesh  largest vertex difference 0.0000 cm
+ cable mesh largest vertex difference 0.0000 cm
+ other objects that differ: none | dust or birds visible in 1 / 361: 0 / 0
+ puffs still visible at 9.0 s: 0
+CLEARANCE (hook + cable against tower and crane, every 2nd frame after the slip)
+ closest to the tower wall: 0.74 m (frame 349); closest to boom or jib away from the tip: 1.97 m (frame 245)
+RESULT ALL PASS

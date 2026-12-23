@@ -1,0 +1,4 @@
+LOOP frames decoded 1080
+LOOP seam 360 steps [0.012, 0.011, 0.008, 0.008, 0.582, 0.004, 0.008, 0.009, 0.009] (5th value is the seam)
+LOOP seam 720 steps [0.012, 0.011, 0.008, 0.008, 0.582, 0.004, 0.008, 0.009, 0.009] (5th value is the seam)
+AUDIO seam step 0.00098, largest step in the 50 ms around it 0.00543, samples 720000

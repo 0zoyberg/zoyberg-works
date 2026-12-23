@@ -172,7 +172,8 @@ BLOCK_TOP = 3.05 * HK
 
 
 def hook():
-    """Origin = bearing point in the throat, +Z along the cable. Opening on the -X side."""
+    """Origin = bearing point in the throat, +Z along the cable. Opening on the +X side, so the ring can slip out
+    when the tower whips to the right, and slide back in when the hook returns from the left."""
     mb = MB()
     pts, rad = [], []
     for z in (1.62, 1.3, 1.05):
@@ -199,5 +200,5 @@ def hook():
     mb.merge(q, lambda P: np.stack([P[:, 0], P[:, 2], P[:, 1] + 2.36], -1))
     mb.tube([[0, -.32, 2.36], [0, .32, 2.36]], .08, 14, STEEL)
     mb.tube([[0, 0, 2.70], [0, 0, 2.90], [0, 0, BLOCK_TOP / HK]], [.11, .09, .055], 12, STEEL)                 # cable socket
-    big = MB(); big.merge(mb, lambda P: P * HK)
+    big = MB(); big.merge(mb, lambda P: P * np.array([-HK, HK, HK]))
     return big

@@ -31,3 +31,27 @@ The 3 "most CG" points are therefore still open: cathedral reads simplified, mar
 
 ### Throwaway files (left in place)
 `test/` (test renders, contact sheets, small check scripts), `variants/round3/`, `tex/clouds_new.exr`, `scene.blend1` if present, `__pycache__/`.
+
+## Step 2: motion, sound, preview
+Finished: 2026-12-22 20:07:50 EST
+- `src/animate.py` keys every frame (0 to 362) and saves `anim.blend`. The wobble is an animated damped spring, lean(t) from the brief, not a physics simulation.
+- `src/tests.py` on the evaluated Blender scene: angle error 0.0000 degrees at frames 1, 92, 135, 146, 360; ring, hook and boom tip 0.0000 cm apart between frames 361 and 1; all pass (`logs/tests.log`).
+- Clearance, every 2nd frame from 137 to 349: hook and cable at least 0.74 m from the tower wall (frame 349, on the way back to the ring), 1.97 m from the boom.
+- Sound: `src/sound.py`, numpy only. -16.0 LUFS, true peak -1.9 dBFS, loudest 0.1 s starts at 5.72 s, inside the BOING (`logs/sound.log`). Checked by measurement, not by ear.
+- Preview: 360 EEVEE frames, 540x540, `out/preview.mp4`; contact sheet `out/contact_24.png`.
+- Loop: rendered frames 360 and 1 differ by 0.004 of 255 on average. In the encoded preview the seam is 0.58 of 255 (compression only; it was 1.13 before the first frame got a higher quality). Sound seam: no step (`logs/loop.log`).
+
+### Found and fixed
+- Hook opening faced away from the ring's exit direction: mirrored in `src/crane.py`, so it changed since the step 1 stills.
+- Dust first looked like small separate clouds. Now 224 fainter, larger puffs. Blind subagent, old against new: new wins, modestly.
+- Black block at the tower edge in a Cycles test at frame 160: up to 15 dust cards overlap, but `src/renderset.py` allowed 6 transparent layers. Now 32; worst frame 187 is the same with 32 and 96 (max difference 1 of 255).
+
+### Simplified or done differently
+- Dust is soft camera-facing cards, not a volume. EEVEE shows it and the clouds grainy; Cycles test frames are smooth.
+- One blind round for this step (dust only), not three. Its other two points, marble too clean and cloud edges, are the same ones left open in step 1.
+- One dust plume at the top right at about 1 s after the slip is a rather flat band. Left as is.
+- Birds are 1.35 times pigeon size so that they can be seen.
+- Encoding: one keyframe for the whole clip, first frame at higher quality, for the loop.
+
+### More throwaway files (left in place)
+`prev_frames/`, `test/prev_old/`, `test/blind2/`, `test/enc_*.mp4`, `test/a_*.m4a`, new images and scripts in `test/`, `anim.blend1` if present.
