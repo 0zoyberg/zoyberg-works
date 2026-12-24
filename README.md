@@ -24,4 +24,5 @@ Heavy files (final `.mp4` and `.blend`) are attached to the [Releases](../../rel
 | `ebbets-field` | Ebbets Field, "then and now" series |
 | `coffee-walk` | Why coffee spills, 127 Mantaflow simulations |
 | `pisa-spring` | Leaning Tower of Pisa on a spring |
+| `snow-globe-opus`, `snow-globe-fable` | Interactive Christmas snow globe, one index.html each (Three.js). Same prompt; Fable also got the Opus video as a reference midway. Open index.html in Chrome and shake it |
 | `montazh-kit` | Editing and sound scripts shared by all works |
