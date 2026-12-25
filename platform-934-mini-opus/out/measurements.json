@@ -1,0 +1,67 @@
+{
+ "engine": "Blender 5.3.0, Cycles, Metal GPU",
+ "resolution": [
+  1440,
+  1620
+ ],
+ "fps": 24,
+ "frames": 360,
+ "samples": {
+  "min": 18,
+  "max": 59,
+  "mean": 38.3,
+  "stills": 512
+ },
+ "noise_threshold": 0.01,
+ "frames_written_as_plain_white": [
+  342,
+  347
+ ],
+ "seconds_per_frame": {
+  "mean": 93.2,
+  "max": 230.9
+ },
+ "total_render_hours": 9.17,
+ "peak_memory_gb": 4.82,
+ "objects": {
+  "frame_1": 907,
+  "frame_147": 908,
+  "frame_230": 1012
+ },
+ "triangles": {
+  "frame_1": 51740970,
+  "frame_147": 51748182,
+  "frame_230": 52892000
+ },
+ "lines_of_code": 2492,
+ "critic_rounds": 5,
+ "camera_check": {
+  "1": {
+   "position_error_cm": 0.0,
+   "aim_error_deg": 0.0,
+   "fov": 66.0
+  },
+  "118": {
+   "position_error_cm": 0.0,
+   "aim_error_deg": 0.0,
+   "fov": 66.0
+  },
+  "151": {
+   "position_error_cm": 0.0,
+   "aim_error_deg": 0.0,
+   "fov": 66.0
+  },
+  "230": {
+   "position_error_cm": 0.0,
+   "aim_error_deg": 0.0,
+   "fov": 66.0
+  },
+  "360": {
+   "position_error_cm": 0.0,
+   "aim_error_deg": 0.0,
+   "fov": 66.0
+  }
+ },
+ "camera_worst_error_all_360": 0.0,
+ "post": "dots of the denoiser removed on 144-166, brightness of 150 and 151 lifted, soft flicker averaged along the motion on 1-140 and 166-316, light grain"
+}

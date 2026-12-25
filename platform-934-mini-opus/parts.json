@@ -1,0 +1,10105 @@
+{
+ "unit": "cm",
+ "parts": [
+  {
+   "id": "table",
+   "group": "room",
+   "shape": "box",
+   "min": [
+    -150,
+    -190,
+    -4.6
+   ],
+   "max": [
+    150,
+    170,
+    -1.6
+   ],
+   "size": [
+    300,
+    360,
+    3.0
+   ],
+   "touches": [],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "paint_pot",
+   "group": "room",
+   "shape": "box",
+   "min": [
+    -22.4,
+    -53.4,
+    -1.6
+   ],
+   "max": [
+    -19.6,
+    -50.6,
+    1.5
+   ],
+   "size": [
+    2.8,
+    2.8,
+    3.1
+   ],
+   "touches": [
+    "table"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "paint_pot2",
+   "group": "room",
+   "shape": "box",
+   "min": [
+    -18.6,
+    -51.2,
+    -1.6
+   ],
+   "max": [
+    -16.2,
+    -48.8,
+    1.0
+   ],
+   "size": [
+    2.4,
+    2.4,
+    2.6
+   ],
+   "touches": [
+    "table"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "brush",
+   "group": "room",
+   "shape": "box",
+   "min": [
+    -13,
+    -52.5,
+    -1.6
+   ],
+   "max": [
+    -1,
+    -49.5,
+    -1.0
+   ],
+   "size": [
+    12,
+    3.0,
+    0.6
+   ],
+   "touches": [
+    "table"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "candles",
+   "group": "room",
+   "shape": "box",
+   "min": [
+    -66,
+    88,
+    -1.6
+   ],
+   "max": [
+    -48,
+    106,
+    16
+   ],
+   "size": [
+    18,
+    18,
+    17.6
+   ],
+   "touches": [
+    "table"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "candle_r",
+   "group": "room",
+   "shape": "box",
+   "min": [
+    60,
+    106,
+    -1.6
+   ],
+   "max": [
+    68,
+    114,
+    13
+   ],
+   "size": [
+    8,
+    8,
+    14.6
+   ],
+   "touches": [
+    "table"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "baseboard",
+   "group": "base",
+   "shape": "box",
+   "min": [
+    -34,
+    -44,
+    -1.6
+   ],
+   "max": [
+    34,
+    64,
+    -1.0
+   ],
+   "size": [
+    68,
+    108,
+    0.6
+   ],
+   "touches": [
+    "table"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "strip",
+   "group": "base",
+   "shape": "box",
+   "min": [
+    8.7,
+    -160,
+    -1.6
+   ],
+   "max": [
+    12.3,
+    -44,
+    -1.0
+   ],
+   "size": [
+    3.6,
+    116,
+    0.6
+   ],
+   "touches": [
+    "table",
+    "baseboard"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "wallC_pier_-36",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -0.6,
+    -37.5,
+    -1.0
+   ],
+   "max": [
+    0.6,
+    -34.5,
+    4.5
+   ],
+   "size": [
+    1.2,
+    3.0,
+    5.5
+   ],
+   "touches": [
+    "baseboard",
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "wallC_pier_-30",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -0.6,
+    -31.5,
+    -1.0
+   ],
+   "max": [
+    0.6,
+    -28.5,
+    4.5
+   ],
+   "size": [
+    1.2,
+    3.0,
+    5.5
+   ],
+   "touches": [
+    "baseboard",
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "wallC_pier_-24",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -0.6,
+    -25.5,
+    -1.0
+   ],
+   "max": [
+    0.6,
+    -22.5,
+    4.5
+   ],
+   "size": [
+    1.2,
+    3.0,
+    5.5
+   ],
+   "touches": [
+    "baseboard",
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "wallC_pier_-18",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -0.6,
+    -19.5,
+    -1.0
+   ],
+   "max": [
+    0.6,
+    -16.5,
+    4.5
+   ],
+   "size": [
+    1.2,
+    3.0,
+    5.5
+   ],
+   "touches": [
+    "baseboard",
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "wallC_pier_-12",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -0.6,
+    -13.5,
+    -1.0
+   ],
+   "max": [
+    0.6,
+    -10.5,
+    4.5
+   ],
+   "size": [
+    1.2,
+    3.0,
+    5.5
+   ],
+   "touches": [
+    "baseboard",
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "wallC_pier_-6",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -0.6,
+    -7.5,
+    -1.0
+   ],
+   "max": [
+    0.6,
+    -4.5,
+    4.5
+   ],
+   "size": [
+    1.2,
+    3.0,
+    5.5
+   ],
+   "touches": [
+    "baseboard",
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "wallC_pier_0",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -0.6,
+    -1.5,
+    -1.0
+   ],
+   "max": [
+    0.6,
+    1.5,
+    4.5
+   ],
+   "size": [
+    1.2,
+    3.0,
+    5.5
+   ],
+   "touches": [
+    "baseboard",
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "wallC_pier_6",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -0.6,
+    4.5,
+    -1.0
+   ],
+   "max": [
+    0.6,
+    7.5,
+    4.5
+   ],
+   "size": [
+    1.2,
+    3.0,
+    5.5
+   ],
+   "touches": [
+    "baseboard",
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "wallC_pier_12",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -0.6,
+    10.5,
+    -1.0
+   ],
+   "max": [
+    0.6,
+    13.5,
+    4.5
+   ],
+   "size": [
+    1.2,
+    3.0,
+    5.5
+   ],
+   "touches": [
+    "baseboard",
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "wallC_pier_18",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -0.6,
+    16.5,
+    -1.0
+   ],
+   "max": [
+    0.6,
+    19.5,
+    4.5
+   ],
+   "size": [
+    1.2,
+    3.0,
+    5.5
+   ],
+   "touches": [
+    "baseboard",
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "wallC_pier_24",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -0.6,
+    22.5,
+    -1.0
+   ],
+   "max": [
+    0.6,
+    25.5,
+    4.5
+   ],
+   "size": [
+    1.2,
+    3.0,
+    5.5
+   ],
+   "touches": [
+    "baseboard",
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "wallC_pier_30",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -0.6,
+    28.5,
+    -1.0
+   ],
+   "max": [
+    0.6,
+    31.5,
+    4.5
+   ],
+   "size": [
+    1.2,
+    3.0,
+    5.5
+   ],
+   "touches": [
+    "baseboard",
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "wallC_pier_36",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -0.6,
+    34.5,
+    -1.0
+   ],
+   "max": [
+    0.6,
+    37.5,
+    4.5
+   ],
+   "size": [
+    1.2,
+    3.0,
+    5.5
+   ],
+   "touches": [
+    "baseboard",
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "wallC_pier_42",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -0.6,
+    40.5,
+    -1.0
+   ],
+   "max": [
+    0.6,
+    43.5,
+    4.5
+   ],
+   "size": [
+    1.2,
+    3.0,
+    5.5
+   ],
+   "touches": [
+    "baseboard",
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "wallC_pier_48",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -0.6,
+    46.5,
+    -1.0
+   ],
+   "max": [
+    0.6,
+    49.5,
+    4.5
+   ],
+   "size": [
+    1.2,
+    3.0,
+    5.5
+   ],
+   "touches": [
+    "baseboard",
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "wallC_pier_54",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -0.6,
+    52.5,
+    -1.0
+   ],
+   "max": [
+    0.6,
+    55.5,
+    4.5
+   ],
+   "size": [
+    1.2,
+    3.0,
+    5.5
+   ],
+   "touches": [
+    "baseboard",
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "wallC_pier_60",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -0.6,
+    58.5,
+    -1.0
+   ],
+   "max": [
+    0.6,
+    60.0,
+    4.5
+   ],
+   "size": [
+    1.2,
+    1.5,
+    5.5
+   ],
+   "touches": [
+    "baseboard",
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "wallC_blind_-39",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -0.6,
+    -40,
+    -1.0
+   ],
+   "max": [
+    0.6,
+    -37.5,
+    4.5
+   ],
+   "size": [
+    1.2,
+    2.5,
+    5.5
+   ],
+   "touches": [
+    "baseboard",
+    "wallC_top",
+    "wallC_pier_-36"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "wallC_top",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -0.6,
+    -40.0,
+    4.5
+   ],
+   "max": [
+    0.6,
+    60.0,
+    10.3405
+   ],
+   "size": [
+    1.2,
+    100.0,
+    5.8405
+   ],
+   "touches": [],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "wallL",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -32.6,
+    -40.0,
+    -1.0
+   ],
+   "max": [
+    -31.4,
+    60.0,
+    10.3405
+   ],
+   "size": [
+    1.2,
+    100.0,
+    11.3405
+   ],
+   "touches": [
+    "baseboard"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "wallR",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    31.4,
+    -40.0,
+    -1.0
+   ],
+   "max": [
+    32.6,
+    60.0,
+    10.3405
+   ],
+   "size": [
+    1.2,
+    100.0,
+    11.3405
+   ],
+   "touches": [
+    "baseboard"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "endwall",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -32.6,
+    60.0,
+    -1.0
+   ],
+   "max": [
+    32.6,
+    60.8,
+    6.0
+   ],
+   "size": [
+    65.2,
+    0.8,
+    7.0
+   ],
+   "touches": [
+    "baseboard",
+    "wallC_top",
+    "wallL",
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "skinL",
+   "group": "roof",
+   "shape": "arch",
+   "cx": -16,
+   "cz": 6.0,
+   "r0": 16.0,
+   "r1": 16.3,
+   "y0": -40.0,
+   "y1": 60.0,
+   "half_x": 15.4,
+   "touches": [
+    "wallC_top",
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "screenL",
+   "group": "roof",
+   "shape": "arch",
+   "cx": -16,
+   "cz": 6.0,
+   "r0": 0,
+   "r1": 16.0,
+   "y0": 60.0,
+   "y1": 60.4,
+   "half_x": 15.4,
+   "touches": [
+    "endwall",
+    "skinL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "ribL_-36",
+   "group": "roof",
+   "shape": "arch",
+   "cx": -16,
+   "cz": 6.0,
+   "r0": 15.55,
+   "r1": 16.0,
+   "y0": -36.14,
+   "y1": -35.86,
+   "half_x": 15.4,
+   "touches": [
+    "skinL",
+    "wallC_top",
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legL_in_-36",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    -1.0,
+    -36.14,
+    6.0
+   ],
+   "max": [
+    -0.6,
+    -35.86,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallC_top",
+    "corbelL_in_-36"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelL_in_-36",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -1.15,
+    -36.32,
+    5.3
+   ],
+   "max": [
+    -0.6,
+    -35.68,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legL_out_-36",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    -31.4,
+    -36.14,
+    6.0
+   ],
+   "max": [
+    -31.0,
+    -35.86,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallL",
+    "corbelL_out_-36"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelL_out_-36",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -31.4,
+    -36.32,
+    5.3
+   ],
+   "max": [
+    -30.85,
+    -35.68,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "ribL_-30",
+   "group": "roof",
+   "shape": "arch",
+   "cx": -16,
+   "cz": 6.0,
+   "r0": 15.55,
+   "r1": 16.0,
+   "y0": -30.14,
+   "y1": -29.86,
+   "half_x": 15.4,
+   "touches": [
+    "skinL",
+    "wallC_top",
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legL_in_-30",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    -1.0,
+    -30.14,
+    6.0
+   ],
+   "max": [
+    -0.6,
+    -29.86,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallC_top",
+    "corbelL_in_-30"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelL_in_-30",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -1.15,
+    -30.32,
+    5.3
+   ],
+   "max": [
+    -0.6,
+    -29.68,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legL_out_-30",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    -31.4,
+    -30.14,
+    6.0
+   ],
+   "max": [
+    -31.0,
+    -29.86,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallL",
+    "corbelL_out_-30"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelL_out_-30",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -31.4,
+    -30.32,
+    5.3
+   ],
+   "max": [
+    -30.85,
+    -29.68,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "ribL_-24",
+   "group": "roof",
+   "shape": "arch",
+   "cx": -16,
+   "cz": 6.0,
+   "r0": 15.55,
+   "r1": 16.0,
+   "y0": -24.14,
+   "y1": -23.86,
+   "half_x": 15.4,
+   "touches": [
+    "skinL",
+    "wallC_top",
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legL_in_-24",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    -1.0,
+    -24.14,
+    6.0
+   ],
+   "max": [
+    -0.6,
+    -23.86,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallC_top",
+    "corbelL_in_-24"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelL_in_-24",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -1.15,
+    -24.32,
+    5.3
+   ],
+   "max": [
+    -0.6,
+    -23.68,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legL_out_-24",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    -31.4,
+    -24.14,
+    6.0
+   ],
+   "max": [
+    -31.0,
+    -23.86,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallL",
+    "corbelL_out_-24"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelL_out_-24",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -31.4,
+    -24.32,
+    5.3
+   ],
+   "max": [
+    -30.85,
+    -23.68,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "ribL_-18",
+   "group": "roof",
+   "shape": "arch",
+   "cx": -16,
+   "cz": 6.0,
+   "r0": 15.55,
+   "r1": 16.0,
+   "y0": -18.14,
+   "y1": -17.86,
+   "half_x": 15.4,
+   "touches": [
+    "skinL",
+    "wallC_top",
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legL_in_-18",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    -1.0,
+    -18.14,
+    6.0
+   ],
+   "max": [
+    -0.6,
+    -17.86,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallC_top",
+    "corbelL_in_-18"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelL_in_-18",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -1.15,
+    -18.32,
+    5.3
+   ],
+   "max": [
+    -0.6,
+    -17.68,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legL_out_-18",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    -31.4,
+    -18.14,
+    6.0
+   ],
+   "max": [
+    -31.0,
+    -17.86,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallL",
+    "corbelL_out_-18"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelL_out_-18",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -31.4,
+    -18.32,
+    5.3
+   ],
+   "max": [
+    -30.85,
+    -17.68,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "ribL_-12",
+   "group": "roof",
+   "shape": "arch",
+   "cx": -16,
+   "cz": 6.0,
+   "r0": 15.55,
+   "r1": 16.0,
+   "y0": -12.14,
+   "y1": -11.86,
+   "half_x": 15.4,
+   "touches": [
+    "skinL",
+    "wallC_top",
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legL_in_-12",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    -1.0,
+    -12.14,
+    6.0
+   ],
+   "max": [
+    -0.6,
+    -11.86,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallC_top",
+    "corbelL_in_-12"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelL_in_-12",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -1.15,
+    -12.32,
+    5.3
+   ],
+   "max": [
+    -0.6,
+    -11.68,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legL_out_-12",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    -31.4,
+    -12.14,
+    6.0
+   ],
+   "max": [
+    -31.0,
+    -11.86,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallL",
+    "corbelL_out_-12"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelL_out_-12",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -31.4,
+    -12.32,
+    5.3
+   ],
+   "max": [
+    -30.85,
+    -11.68,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "ribL_-6",
+   "group": "roof",
+   "shape": "arch",
+   "cx": -16,
+   "cz": 6.0,
+   "r0": 15.55,
+   "r1": 16.0,
+   "y0": -6.14,
+   "y1": -5.86,
+   "half_x": 15.4,
+   "touches": [
+    "skinL",
+    "wallC_top",
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legL_in_-6",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    -1.0,
+    -6.14,
+    6.0
+   ],
+   "max": [
+    -0.6,
+    -5.86,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallC_top",
+    "corbelL_in_-6"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelL_in_-6",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -1.15,
+    -6.32,
+    5.3
+   ],
+   "max": [
+    -0.6,
+    -5.68,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legL_out_-6",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    -31.4,
+    -6.14,
+    6.0
+   ],
+   "max": [
+    -31.0,
+    -5.86,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallL",
+    "corbelL_out_-6"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelL_out_-6",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -31.4,
+    -6.32,
+    5.3
+   ],
+   "max": [
+    -30.85,
+    -5.68,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "ribL_0",
+   "group": "roof",
+   "shape": "arch",
+   "cx": -16,
+   "cz": 6.0,
+   "r0": 15.55,
+   "r1": 16.0,
+   "y0": -0.14,
+   "y1": 0.14,
+   "half_x": 15.4,
+   "touches": [
+    "skinL",
+    "wallC_top",
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legL_in_0",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    -1.0,
+    -0.14,
+    6.0
+   ],
+   "max": [
+    -0.6,
+    0.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallC_top",
+    "corbelL_in_0"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelL_in_0",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -1.15,
+    -0.32,
+    5.3
+   ],
+   "max": [
+    -0.6,
+    0.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legL_out_0",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    -31.4,
+    -0.14,
+    6.0
+   ],
+   "max": [
+    -31.0,
+    0.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallL",
+    "corbelL_out_0"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelL_out_0",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -31.4,
+    -0.32,
+    5.3
+   ],
+   "max": [
+    -30.85,
+    0.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "ribL_6",
+   "group": "roof",
+   "shape": "arch",
+   "cx": -16,
+   "cz": 6.0,
+   "r0": 15.55,
+   "r1": 16.0,
+   "y0": 5.86,
+   "y1": 6.14,
+   "half_x": 15.4,
+   "touches": [
+    "skinL",
+    "wallC_top",
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legL_in_6",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    -1.0,
+    5.86,
+    6.0
+   ],
+   "max": [
+    -0.6,
+    6.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallC_top",
+    "corbelL_in_6"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelL_in_6",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -1.15,
+    5.68,
+    5.3
+   ],
+   "max": [
+    -0.6,
+    6.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legL_out_6",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    -31.4,
+    5.86,
+    6.0
+   ],
+   "max": [
+    -31.0,
+    6.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallL",
+    "corbelL_out_6"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelL_out_6",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -31.4,
+    5.68,
+    5.3
+   ],
+   "max": [
+    -30.85,
+    6.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "ribL_12",
+   "group": "roof",
+   "shape": "arch",
+   "cx": -16,
+   "cz": 6.0,
+   "r0": 15.55,
+   "r1": 16.0,
+   "y0": 11.86,
+   "y1": 12.14,
+   "half_x": 15.4,
+   "touches": [
+    "skinL",
+    "wallC_top",
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legL_in_12",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    -1.0,
+    11.86,
+    6.0
+   ],
+   "max": [
+    -0.6,
+    12.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallC_top",
+    "corbelL_in_12"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelL_in_12",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -1.15,
+    11.68,
+    5.3
+   ],
+   "max": [
+    -0.6,
+    12.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legL_out_12",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    -31.4,
+    11.86,
+    6.0
+   ],
+   "max": [
+    -31.0,
+    12.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallL",
+    "corbelL_out_12"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelL_out_12",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -31.4,
+    11.68,
+    5.3
+   ],
+   "max": [
+    -30.85,
+    12.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "ribL_18",
+   "group": "roof",
+   "shape": "arch",
+   "cx": -16,
+   "cz": 6.0,
+   "r0": 15.55,
+   "r1": 16.0,
+   "y0": 17.86,
+   "y1": 18.14,
+   "half_x": 15.4,
+   "touches": [
+    "skinL",
+    "wallC_top",
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legL_in_18",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    -1.0,
+    17.86,
+    6.0
+   ],
+   "max": [
+    -0.6,
+    18.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallC_top",
+    "corbelL_in_18"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelL_in_18",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -1.15,
+    17.68,
+    5.3
+   ],
+   "max": [
+    -0.6,
+    18.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legL_out_18",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    -31.4,
+    17.86,
+    6.0
+   ],
+   "max": [
+    -31.0,
+    18.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallL",
+    "corbelL_out_18"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelL_out_18",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -31.4,
+    17.68,
+    5.3
+   ],
+   "max": [
+    -30.85,
+    18.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "ribL_24",
+   "group": "roof",
+   "shape": "arch",
+   "cx": -16,
+   "cz": 6.0,
+   "r0": 15.55,
+   "r1": 16.0,
+   "y0": 23.86,
+   "y1": 24.14,
+   "half_x": 15.4,
+   "touches": [
+    "skinL",
+    "wallC_top",
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legL_in_24",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    -1.0,
+    23.86,
+    6.0
+   ],
+   "max": [
+    -0.6,
+    24.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallC_top",
+    "corbelL_in_24"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelL_in_24",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -1.15,
+    23.68,
+    5.3
+   ],
+   "max": [
+    -0.6,
+    24.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legL_out_24",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    -31.4,
+    23.86,
+    6.0
+   ],
+   "max": [
+    -31.0,
+    24.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallL",
+    "corbelL_out_24"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelL_out_24",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -31.4,
+    23.68,
+    5.3
+   ],
+   "max": [
+    -30.85,
+    24.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "ribL_30",
+   "group": "roof",
+   "shape": "arch",
+   "cx": -16,
+   "cz": 6.0,
+   "r0": 15.55,
+   "r1": 16.0,
+   "y0": 29.86,
+   "y1": 30.14,
+   "half_x": 15.4,
+   "touches": [
+    "skinL",
+    "wallC_top",
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legL_in_30",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    -1.0,
+    29.86,
+    6.0
+   ],
+   "max": [
+    -0.6,
+    30.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallC_top",
+    "corbelL_in_30"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelL_in_30",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -1.15,
+    29.68,
+    5.3
+   ],
+   "max": [
+    -0.6,
+    30.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legL_out_30",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    -31.4,
+    29.86,
+    6.0
+   ],
+   "max": [
+    -31.0,
+    30.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallL",
+    "corbelL_out_30"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelL_out_30",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -31.4,
+    29.68,
+    5.3
+   ],
+   "max": [
+    -30.85,
+    30.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "ribL_36",
+   "group": "roof",
+   "shape": "arch",
+   "cx": -16,
+   "cz": 6.0,
+   "r0": 15.55,
+   "r1": 16.0,
+   "y0": 35.86,
+   "y1": 36.14,
+   "half_x": 15.4,
+   "touches": [
+    "skinL",
+    "wallC_top",
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legL_in_36",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    -1.0,
+    35.86,
+    6.0
+   ],
+   "max": [
+    -0.6,
+    36.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallC_top",
+    "corbelL_in_36"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelL_in_36",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -1.15,
+    35.68,
+    5.3
+   ],
+   "max": [
+    -0.6,
+    36.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legL_out_36",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    -31.4,
+    35.86,
+    6.0
+   ],
+   "max": [
+    -31.0,
+    36.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallL",
+    "corbelL_out_36"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelL_out_36",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -31.4,
+    35.68,
+    5.3
+   ],
+   "max": [
+    -30.85,
+    36.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "ribL_42",
+   "group": "roof",
+   "shape": "arch",
+   "cx": -16,
+   "cz": 6.0,
+   "r0": 15.55,
+   "r1": 16.0,
+   "y0": 41.86,
+   "y1": 42.14,
+   "half_x": 15.4,
+   "touches": [
+    "skinL",
+    "wallC_top",
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legL_in_42",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    -1.0,
+    41.86,
+    6.0
+   ],
+   "max": [
+    -0.6,
+    42.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallC_top",
+    "corbelL_in_42"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelL_in_42",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -1.15,
+    41.68,
+    5.3
+   ],
+   "max": [
+    -0.6,
+    42.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legL_out_42",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    -31.4,
+    41.86,
+    6.0
+   ],
+   "max": [
+    -31.0,
+    42.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallL",
+    "corbelL_out_42"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelL_out_42",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -31.4,
+    41.68,
+    5.3
+   ],
+   "max": [
+    -30.85,
+    42.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "ribL_48",
+   "group": "roof",
+   "shape": "arch",
+   "cx": -16,
+   "cz": 6.0,
+   "r0": 15.55,
+   "r1": 16.0,
+   "y0": 47.86,
+   "y1": 48.14,
+   "half_x": 15.4,
+   "touches": [
+    "skinL",
+    "wallC_top",
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legL_in_48",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    -1.0,
+    47.86,
+    6.0
+   ],
+   "max": [
+    -0.6,
+    48.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallC_top",
+    "corbelL_in_48"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelL_in_48",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -1.15,
+    47.68,
+    5.3
+   ],
+   "max": [
+    -0.6,
+    48.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legL_out_48",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    -31.4,
+    47.86,
+    6.0
+   ],
+   "max": [
+    -31.0,
+    48.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallL",
+    "corbelL_out_48"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelL_out_48",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -31.4,
+    47.68,
+    5.3
+   ],
+   "max": [
+    -30.85,
+    48.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "ribL_54",
+   "group": "roof",
+   "shape": "arch",
+   "cx": -16,
+   "cz": 6.0,
+   "r0": 15.55,
+   "r1": 16.0,
+   "y0": 53.86,
+   "y1": 54.14,
+   "half_x": 15.4,
+   "touches": [
+    "skinL",
+    "wallC_top",
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legL_in_54",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    -1.0,
+    53.86,
+    6.0
+   ],
+   "max": [
+    -0.6,
+    54.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallC_top",
+    "corbelL_in_54"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelL_in_54",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -1.15,
+    53.68,
+    5.3
+   ],
+   "max": [
+    -0.6,
+    54.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legL_out_54",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    -31.4,
+    53.86,
+    6.0
+   ],
+   "max": [
+    -31.0,
+    54.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallL",
+    "corbelL_out_54"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelL_out_54",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    -31.4,
+    53.68,
+    5.3
+   ],
+   "max": [
+    -30.85,
+    54.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallL"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "platAL",
+   "group": "platform",
+   "shape": "box",
+   "min": [
+    -9,
+    -40.0,
+    -1.0
+   ],
+   "max": [
+    -0.6,
+    60.0,
+    0.0
+   ],
+   "size": [
+    8.4,
+    100.0,
+    1.0
+   ],
+   "touches": [
+    "baseboard",
+    "wallC_pier_0"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "platBL",
+   "group": "platform",
+   "shape": "box",
+   "min": [
+    -24,
+    -40.0,
+    -1.0
+   ],
+   "max": [
+    -16,
+    60.0,
+    0.0
+   ],
+   "size": [
+    8,
+    100.0,
+    1.0
+   ],
+   "touches": [
+    "baseboard"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "trackL0",
+   "group": "track",
+   "shape": "box",
+   "min": [
+    -11.83,
+    -44,
+    -1.0
+   ],
+   "max": [
+    -9.27,
+    59,
+    -0.92
+   ],
+   "size": [
+    2.56,
+    103,
+    0.08
+   ],
+   "touches": [
+    "baseboard"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "bufferL0",
+   "group": "platform",
+   "shape": "box",
+   "min": [
+    -11.75,
+    59.05,
+    -0.92
+   ],
+   "max": [
+    -9.35,
+    59.95,
+    0.55
+   ],
+   "size": [
+    2.4,
+    0.9,
+    1.47
+   ],
+   "touches": [],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "trackL1",
+   "group": "track",
+   "shape": "box",
+   "min": [
+    -15.48,
+    -44,
+    -1.0
+   ],
+   "max": [
+    -12.92,
+    59,
+    -0.92
+   ],
+   "size": [
+    2.56,
+    103,
+    0.08
+   ],
+   "touches": [
+    "baseboard"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "bufferL1",
+   "group": "platform",
+   "shape": "box",
+   "min": [
+    -15.4,
+    59.05,
+    -0.92
+   ],
+   "max": [
+    -13.0,
+    59.95,
+    0.55
+   ],
+   "size": [
+    2.4,
+    0.9,
+    1.47
+   ],
+   "touches": [],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "trackL2",
+   "group": "track",
+   "shape": "box",
+   "min": [
+    -27.18,
+    -44,
+    -1.0
+   ],
+   "max": [
+    -24.62,
+    59,
+    -0.92
+   ],
+   "size": [
+    2.56,
+    103,
+    0.08
+   ],
+   "touches": [
+    "baseboard"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "bufferL2",
+   "group": "platform",
+   "shape": "box",
+   "min": [
+    -27.1,
+    59.05,
+    -0.92
+   ],
+   "max": [
+    -24.7,
+    59.95,
+    0.55
+   ],
+   "size": [
+    2.4,
+    0.9,
+    1.47
+   ],
+   "touches": [],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "trackL3",
+   "group": "track",
+   "shape": "box",
+   "min": [
+    -30.78,
+    -44,
+    -1.0
+   ],
+   "max": [
+    -28.22,
+    59,
+    -0.92
+   ],
+   "size": [
+    2.56,
+    103,
+    0.08
+   ],
+   "touches": [
+    "baseboard"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "bufferL3",
+   "group": "platform",
+   "shape": "box",
+   "min": [
+    -30.7,
+    59.05,
+    -0.92
+   ],
+   "max": [
+    -28.3,
+    59.95,
+    0.55
+   ],
+   "size": [
+    2.4,
+    0.9,
+    1.47
+   ],
+   "touches": [],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "skinR",
+   "group": "roof",
+   "shape": "arch",
+   "cx": 16,
+   "cz": 6.0,
+   "r0": 16.0,
+   "r1": 16.3,
+   "y0": -40.0,
+   "y1": 60.0,
+   "half_x": 15.4,
+   "touches": [
+    "wallC_top",
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "screenR",
+   "group": "roof",
+   "shape": "arch",
+   "cx": 16,
+   "cz": 6.0,
+   "r0": 0,
+   "r1": 16.0,
+   "y0": 60.0,
+   "y1": 60.4,
+   "half_x": 15.4,
+   "touches": [
+    "endwall",
+    "skinR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "ribR_-36",
+   "group": "roof",
+   "shape": "arch",
+   "cx": 16,
+   "cz": 6.0,
+   "r0": 15.55,
+   "r1": 16.0,
+   "y0": -36.14,
+   "y1": -35.86,
+   "half_x": 15.4,
+   "touches": [
+    "skinR",
+    "wallC_top",
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legR_in_-36",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    0.6,
+    -36.14,
+    6.0
+   ],
+   "max": [
+    1.0,
+    -35.86,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallC_top",
+    "corbelR_in_-36"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelR_in_-36",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    0.6,
+    -36.32,
+    5.3
+   ],
+   "max": [
+    1.15,
+    -35.68,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legR_out_-36",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    31.0,
+    -36.14,
+    6.0
+   ],
+   "max": [
+    31.4,
+    -35.86,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallR",
+    "corbelR_out_-36"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelR_out_-36",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    30.85,
+    -36.32,
+    5.3
+   ],
+   "max": [
+    31.4,
+    -35.68,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "ribR_-30",
+   "group": "roof",
+   "shape": "arch",
+   "cx": 16,
+   "cz": 6.0,
+   "r0": 15.55,
+   "r1": 16.0,
+   "y0": -30.14,
+   "y1": -29.86,
+   "half_x": 15.4,
+   "touches": [
+    "skinR",
+    "wallC_top",
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legR_in_-30",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    0.6,
+    -30.14,
+    6.0
+   ],
+   "max": [
+    1.0,
+    -29.86,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallC_top",
+    "corbelR_in_-30"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelR_in_-30",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    0.6,
+    -30.32,
+    5.3
+   ],
+   "max": [
+    1.15,
+    -29.68,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legR_out_-30",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    31.0,
+    -30.14,
+    6.0
+   ],
+   "max": [
+    31.4,
+    -29.86,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallR",
+    "corbelR_out_-30"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelR_out_-30",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    30.85,
+    -30.32,
+    5.3
+   ],
+   "max": [
+    31.4,
+    -29.68,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "ribR_-24",
+   "group": "roof",
+   "shape": "arch",
+   "cx": 16,
+   "cz": 6.0,
+   "r0": 15.55,
+   "r1": 16.0,
+   "y0": -24.14,
+   "y1": -23.86,
+   "half_x": 15.4,
+   "touches": [
+    "skinR",
+    "wallC_top",
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legR_in_-24",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    0.6,
+    -24.14,
+    6.0
+   ],
+   "max": [
+    1.0,
+    -23.86,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallC_top",
+    "corbelR_in_-24"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelR_in_-24",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    0.6,
+    -24.32,
+    5.3
+   ],
+   "max": [
+    1.15,
+    -23.68,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legR_out_-24",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    31.0,
+    -24.14,
+    6.0
+   ],
+   "max": [
+    31.4,
+    -23.86,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallR",
+    "corbelR_out_-24"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelR_out_-24",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    30.85,
+    -24.32,
+    5.3
+   ],
+   "max": [
+    31.4,
+    -23.68,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "ribR_-18",
+   "group": "roof",
+   "shape": "arch",
+   "cx": 16,
+   "cz": 6.0,
+   "r0": 15.55,
+   "r1": 16.0,
+   "y0": -18.14,
+   "y1": -17.86,
+   "half_x": 15.4,
+   "touches": [
+    "skinR",
+    "wallC_top",
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legR_in_-18",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    0.6,
+    -18.14,
+    6.0
+   ],
+   "max": [
+    1.0,
+    -17.86,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallC_top",
+    "corbelR_in_-18"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelR_in_-18",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    0.6,
+    -18.32,
+    5.3
+   ],
+   "max": [
+    1.15,
+    -17.68,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legR_out_-18",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    31.0,
+    -18.14,
+    6.0
+   ],
+   "max": [
+    31.4,
+    -17.86,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallR",
+    "corbelR_out_-18"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelR_out_-18",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    30.85,
+    -18.32,
+    5.3
+   ],
+   "max": [
+    31.4,
+    -17.68,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "ribR_-12",
+   "group": "roof",
+   "shape": "arch",
+   "cx": 16,
+   "cz": 6.0,
+   "r0": 15.55,
+   "r1": 16.0,
+   "y0": -12.14,
+   "y1": -11.86,
+   "half_x": 15.4,
+   "touches": [
+    "skinR",
+    "wallC_top",
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legR_in_-12",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    0.6,
+    -12.14,
+    6.0
+   ],
+   "max": [
+    1.0,
+    -11.86,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallC_top",
+    "corbelR_in_-12"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelR_in_-12",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    0.6,
+    -12.32,
+    5.3
+   ],
+   "max": [
+    1.15,
+    -11.68,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legR_out_-12",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    31.0,
+    -12.14,
+    6.0
+   ],
+   "max": [
+    31.4,
+    -11.86,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallR",
+    "corbelR_out_-12"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelR_out_-12",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    30.85,
+    -12.32,
+    5.3
+   ],
+   "max": [
+    31.4,
+    -11.68,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "ribR_-6",
+   "group": "roof",
+   "shape": "arch",
+   "cx": 16,
+   "cz": 6.0,
+   "r0": 15.55,
+   "r1": 16.0,
+   "y0": -6.14,
+   "y1": -5.86,
+   "half_x": 15.4,
+   "touches": [
+    "skinR",
+    "wallC_top",
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legR_in_-6",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    0.6,
+    -6.14,
+    6.0
+   ],
+   "max": [
+    1.0,
+    -5.86,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallC_top",
+    "corbelR_in_-6"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelR_in_-6",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    0.6,
+    -6.32,
+    5.3
+   ],
+   "max": [
+    1.15,
+    -5.68,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legR_out_-6",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    31.0,
+    -6.14,
+    6.0
+   ],
+   "max": [
+    31.4,
+    -5.86,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallR",
+    "corbelR_out_-6"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelR_out_-6",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    30.85,
+    -6.32,
+    5.3
+   ],
+   "max": [
+    31.4,
+    -5.68,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "ribR_0",
+   "group": "roof",
+   "shape": "arch",
+   "cx": 16,
+   "cz": 6.0,
+   "r0": 15.55,
+   "r1": 16.0,
+   "y0": -0.14,
+   "y1": 0.14,
+   "half_x": 15.4,
+   "touches": [
+    "skinR",
+    "wallC_top",
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legR_in_0",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    0.6,
+    -0.14,
+    6.0
+   ],
+   "max": [
+    1.0,
+    0.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallC_top",
+    "corbelR_in_0"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelR_in_0",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    0.6,
+    -0.32,
+    5.3
+   ],
+   "max": [
+    1.15,
+    0.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legR_out_0",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    31.0,
+    -0.14,
+    6.0
+   ],
+   "max": [
+    31.4,
+    0.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallR",
+    "corbelR_out_0"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelR_out_0",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    30.85,
+    -0.32,
+    5.3
+   ],
+   "max": [
+    31.4,
+    0.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "ribR_6",
+   "group": "roof",
+   "shape": "arch",
+   "cx": 16,
+   "cz": 6.0,
+   "r0": 15.55,
+   "r1": 16.0,
+   "y0": 5.86,
+   "y1": 6.14,
+   "half_x": 15.4,
+   "touches": [
+    "skinR",
+    "wallC_top",
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legR_in_6",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    0.6,
+    5.86,
+    6.0
+   ],
+   "max": [
+    1.0,
+    6.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallC_top",
+    "corbelR_in_6"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelR_in_6",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    0.6,
+    5.68,
+    5.3
+   ],
+   "max": [
+    1.15,
+    6.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legR_out_6",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    31.0,
+    5.86,
+    6.0
+   ],
+   "max": [
+    31.4,
+    6.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallR",
+    "corbelR_out_6"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelR_out_6",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    30.85,
+    5.68,
+    5.3
+   ],
+   "max": [
+    31.4,
+    6.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "ribR_12",
+   "group": "roof",
+   "shape": "arch",
+   "cx": 16,
+   "cz": 6.0,
+   "r0": 15.55,
+   "r1": 16.0,
+   "y0": 11.86,
+   "y1": 12.14,
+   "half_x": 15.4,
+   "touches": [
+    "skinR",
+    "wallC_top",
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legR_in_12",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    0.6,
+    11.86,
+    6.0
+   ],
+   "max": [
+    1.0,
+    12.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallC_top",
+    "corbelR_in_12"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelR_in_12",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    0.6,
+    11.68,
+    5.3
+   ],
+   "max": [
+    1.15,
+    12.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legR_out_12",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    31.0,
+    11.86,
+    6.0
+   ],
+   "max": [
+    31.4,
+    12.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallR",
+    "corbelR_out_12"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelR_out_12",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    30.85,
+    11.68,
+    5.3
+   ],
+   "max": [
+    31.4,
+    12.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "ribR_18",
+   "group": "roof",
+   "shape": "arch",
+   "cx": 16,
+   "cz": 6.0,
+   "r0": 15.55,
+   "r1": 16.0,
+   "y0": 17.86,
+   "y1": 18.14,
+   "half_x": 15.4,
+   "touches": [
+    "skinR",
+    "wallC_top",
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legR_in_18",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    0.6,
+    17.86,
+    6.0
+   ],
+   "max": [
+    1.0,
+    18.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallC_top",
+    "corbelR_in_18"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelR_in_18",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    0.6,
+    17.68,
+    5.3
+   ],
+   "max": [
+    1.15,
+    18.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legR_out_18",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    31.0,
+    17.86,
+    6.0
+   ],
+   "max": [
+    31.4,
+    18.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallR",
+    "corbelR_out_18"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelR_out_18",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    30.85,
+    17.68,
+    5.3
+   ],
+   "max": [
+    31.4,
+    18.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "ribR_24",
+   "group": "roof",
+   "shape": "arch",
+   "cx": 16,
+   "cz": 6.0,
+   "r0": 15.55,
+   "r1": 16.0,
+   "y0": 23.86,
+   "y1": 24.14,
+   "half_x": 15.4,
+   "touches": [
+    "skinR",
+    "wallC_top",
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legR_in_24",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    0.6,
+    23.86,
+    6.0
+   ],
+   "max": [
+    1.0,
+    24.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallC_top",
+    "corbelR_in_24"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelR_in_24",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    0.6,
+    23.68,
+    5.3
+   ],
+   "max": [
+    1.15,
+    24.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legR_out_24",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    31.0,
+    23.86,
+    6.0
+   ],
+   "max": [
+    31.4,
+    24.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallR",
+    "corbelR_out_24"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelR_out_24",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    30.85,
+    23.68,
+    5.3
+   ],
+   "max": [
+    31.4,
+    24.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "ribR_30",
+   "group": "roof",
+   "shape": "arch",
+   "cx": 16,
+   "cz": 6.0,
+   "r0": 15.55,
+   "r1": 16.0,
+   "y0": 29.86,
+   "y1": 30.14,
+   "half_x": 15.4,
+   "touches": [
+    "skinR",
+    "wallC_top",
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legR_in_30",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    0.6,
+    29.86,
+    6.0
+   ],
+   "max": [
+    1.0,
+    30.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallC_top",
+    "corbelR_in_30"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelR_in_30",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    0.6,
+    29.68,
+    5.3
+   ],
+   "max": [
+    1.15,
+    30.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legR_out_30",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    31.0,
+    29.86,
+    6.0
+   ],
+   "max": [
+    31.4,
+    30.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallR",
+    "corbelR_out_30"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelR_out_30",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    30.85,
+    29.68,
+    5.3
+   ],
+   "max": [
+    31.4,
+    30.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "ribR_36",
+   "group": "roof",
+   "shape": "arch",
+   "cx": 16,
+   "cz": 6.0,
+   "r0": 15.55,
+   "r1": 16.0,
+   "y0": 35.86,
+   "y1": 36.14,
+   "half_x": 15.4,
+   "touches": [
+    "skinR",
+    "wallC_top",
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legR_in_36",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    0.6,
+    35.86,
+    6.0
+   ],
+   "max": [
+    1.0,
+    36.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallC_top",
+    "corbelR_in_36"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelR_in_36",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    0.6,
+    35.68,
+    5.3
+   ],
+   "max": [
+    1.15,
+    36.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legR_out_36",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    31.0,
+    35.86,
+    6.0
+   ],
+   "max": [
+    31.4,
+    36.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallR",
+    "corbelR_out_36"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelR_out_36",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    30.85,
+    35.68,
+    5.3
+   ],
+   "max": [
+    31.4,
+    36.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "ribR_42",
+   "group": "roof",
+   "shape": "arch",
+   "cx": 16,
+   "cz": 6.0,
+   "r0": 15.55,
+   "r1": 16.0,
+   "y0": 41.86,
+   "y1": 42.14,
+   "half_x": 15.4,
+   "touches": [
+    "skinR",
+    "wallC_top",
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legR_in_42",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    0.6,
+    41.86,
+    6.0
+   ],
+   "max": [
+    1.0,
+    42.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallC_top",
+    "corbelR_in_42"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelR_in_42",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    0.6,
+    41.68,
+    5.3
+   ],
+   "max": [
+    1.15,
+    42.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legR_out_42",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    31.0,
+    41.86,
+    6.0
+   ],
+   "max": [
+    31.4,
+    42.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallR",
+    "corbelR_out_42"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelR_out_42",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    30.85,
+    41.68,
+    5.3
+   ],
+   "max": [
+    31.4,
+    42.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "ribR_48",
+   "group": "roof",
+   "shape": "arch",
+   "cx": 16,
+   "cz": 6.0,
+   "r0": 15.55,
+   "r1": 16.0,
+   "y0": 47.86,
+   "y1": 48.14,
+   "half_x": 15.4,
+   "touches": [
+    "skinR",
+    "wallC_top",
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legR_in_48",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    0.6,
+    47.86,
+    6.0
+   ],
+   "max": [
+    1.0,
+    48.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallC_top",
+    "corbelR_in_48"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelR_in_48",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    0.6,
+    47.68,
+    5.3
+   ],
+   "max": [
+    1.15,
+    48.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legR_out_48",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    31.0,
+    47.86,
+    6.0
+   ],
+   "max": [
+    31.4,
+    48.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallR",
+    "corbelR_out_48"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelR_out_48",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    30.85,
+    47.68,
+    5.3
+   ],
+   "max": [
+    31.4,
+    48.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "ribR_54",
+   "group": "roof",
+   "shape": "arch",
+   "cx": 16,
+   "cz": 6.0,
+   "r0": 15.55,
+   "r1": 16.0,
+   "y0": 53.86,
+   "y1": 54.14,
+   "half_x": 15.4,
+   "touches": [
+    "skinR",
+    "wallC_top",
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legR_in_54",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    0.6,
+    53.86,
+    6.0
+   ],
+   "max": [
+    1.0,
+    54.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallC_top",
+    "corbelR_in_54"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelR_in_54",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    0.6,
+    53.68,
+    5.3
+   ],
+   "max": [
+    1.15,
+    54.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallC_top"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "legR_out_54",
+   "group": "roof",
+   "shape": "box",
+   "min": [
+    31.0,
+    53.86,
+    6.0
+   ],
+   "max": [
+    31.4,
+    54.14,
+    8.1
+   ],
+   "size": [
+    0.4,
+    0.28,
+    2.1
+   ],
+   "touches": [
+    "wallR",
+    "corbelR_out_54"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "corbelR_out_54",
+   "group": "wall",
+   "shape": "box",
+   "min": [
+    30.85,
+    53.68,
+    5.3
+   ],
+   "max": [
+    31.4,
+    54.32,
+    6.0
+   ],
+   "size": [
+    0.55,
+    0.64,
+    0.7
+   ],
+   "touches": [
+    "wallR"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "platAR",
+   "group": "platform",
+   "shape": "box",
+   "min": [
+    0.6,
+    -40.0,
+    -1.0
+   ],
+   "max": [
+    9,
+    60.0,
+    0.0
+   ],
+   "size": [
+    8.4,
+    100.0,
+    1.0
+   ],
+   "touches": [
+    "baseboard",
+    "wallC_pier_0"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "platBR",
+   "group": "platform",
+   "shape": "box",
+   "min": [
+    16,
+    -40.0,
+    -1.0
+   ],
+   "max": [
+    24,
+    60.0,
+    0.0
+   ],
+   "size": [
+    8,
+    100.0,
+    1.0
+   ],
+   "touches": [
+    "baseboard"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "trackR0",
+   "group": "track",
+   "shape": "box",
+   "min": [
+    9.22,
+    -44,
+    -1.0
+   ],
+   "max": [
+    11.78,
+    59,
+    -0.92
+   ],
+   "size": [
+    2.56,
+    103,
+    0.08
+   ],
+   "touches": [
+    "baseboard"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "bufferR0",
+   "group": "platform",
+   "shape": "box",
+   "min": [
+    9.3,
+    59.05,
+    -0.92
+   ],
+   "max": [
+    11.7,
+    59.95,
+    0.55
+   ],
+   "size": [
+    2.4,
+    0.9,
+    1.47
+   ],
+   "touches": [],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "trackR1",
+   "group": "track",
+   "shape": "box",
+   "min": [
+    12.92,
+    -44,
+    -1.0
+   ],
+   "max": [
+    15.48,
+    59,
+    -0.92
+   ],
+   "size": [
+    2.56,
+    103,
+    0.08
+   ],
+   "touches": [
+    "baseboard"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "bufferR1",
+   "group": "platform",
+   "shape": "box",
+   "min": [
+    13.0,
+    59.05,
+    -0.92
+   ],
+   "max": [
+    15.4,
+    59.95,
+    0.55
+   ],
+   "size": [
+    2.4,
+    0.9,
+    1.47
+   ],
+   "touches": [],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "trackR2",
+   "group": "track",
+   "shape": "box",
+   "min": [
+    24.62,
+    -44,
+    -1.0
+   ],
+   "max": [
+    27.18,
+    59,
+    -0.92
+   ],
+   "size": [
+    2.56,
+    103,
+    0.08
+   ],
+   "touches": [
+    "baseboard"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "bufferR2",
+   "group": "platform",
+   "shape": "box",
+   "min": [
+    24.7,
+    59.05,
+    -0.92
+   ],
+   "max": [
+    27.1,
+    59.95,
+    0.55
+   ],
+   "size": [
+    2.4,
+    0.9,
+    1.47
+   ],
+   "touches": [],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "trackR3",
+   "group": "track",
+   "shape": "box",
+   "min": [
+    28.22,
+    -44,
+    -1.0
+   ],
+   "max": [
+    30.78,
+    59,
+    -0.92
+   ],
+   "size": [
+    2.56,
+    103,
+    0.08
+   ],
+   "touches": [
+    "baseboard"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "bufferR3",
+   "group": "platform",
+   "shape": "box",
+   "min": [
+    28.3,
+    59.05,
+    -0.92
+   ],
+   "max": [
+    30.7,
+    59.95,
+    0.55
+   ],
+   "size": [
+    2.4,
+    0.9,
+    1.47
+   ],
+   "touches": [],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "track_strip",
+   "group": "track",
+   "shape": "box",
+   "min": [
+    9.22,
+    -160,
+    -1.0
+   ],
+   "max": [
+    11.78,
+    -44,
+    -0.92
+   ],
+   "size": [
+    2.56,
+    116,
+    0.08
+   ],
+   "touches": [
+    "strip",
+    "trackR0"
+   ],
+   "world": "both",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "emu_0",
+   "group": "emu",
+   "shape": "box",
+   "min": [
+    -11.95,
+    -8,
+    -0.92
+   ],
+   "max": [
+    -9.15,
+    14,
+    2.95
+   ],
+   "size": [
+    2.8,
+    22,
+    3.87
+   ],
+   "touches": [
+    "trackL0"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "emu_1",
+   "group": "emu",
+   "shape": "box",
+   "min": [
+    -11.95,
+    14.25,
+    -0.92
+   ],
+   "max": [
+    -9.15,
+    36.2,
+    2.95
+   ],
+   "size": [
+    2.8,
+    21.95,
+    3.87
+   ],
+   "touches": [
+    "trackL0"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "emu_2",
+   "group": "emu",
+   "shape": "box",
+   "min": [
+    -11.95,
+    36.45,
+    -0.92
+   ],
+   "max": [
+    -9.15,
+    58.4,
+    2.95
+   ],
+   "size": [
+    2.8,
+    21.95,
+    3.87
+   ],
+   "touches": [
+    "trackL0"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "solid"
+  },
+  {
+   "id": "eng_wheels",
+   "group": "engine",
+   "shape": "box",
+   "min": [
+    9.64,
+    21.25,
+    -0.92
+   ],
+   "max": [
+    11.36,
+    38.75,
+    -0.47
+   ],
+   "size": [
+    1.72,
+    17.5,
+    0.45
+   ],
+   "touches": [
+    "trackR0"
+   ],
+   "world": "mag",
+   "moves": true,
+   "kind": "solid"
+  },
+  {
+   "id": "eng_frame",
+   "group": "engine",
+   "shape": "box",
+   "min": [
+    9.17,
+    20.0,
+    -0.47
+   ],
+   "max": [
+    11.83,
+    32.4,
+    0.7
+   ],
+   "size": [
+    2.66,
+    12.4,
+    1.17
+   ],
+   "touches": [
+    "eng_wheels"
+   ],
+   "world": "mag",
+   "moves": true,
+   "kind": "solid"
+  },
+  {
+   "id": "eng_boiler",
+   "group": "engine",
+   "shape": "box",
+   "min": [
+    9.55,
+    21.5,
+    0.7
+   ],
+   "max": [
+    11.45,
+    30.4,
+    2.63
+   ],
+   "size": [
+    1.9,
+    8.9,
+    1.93
+   ],
+   "touches": [
+    "eng_frame"
+   ],
+   "world": "mag",
+   "moves": true,
+   "kind": "solid"
+  },
+  {
+   "id": "eng_chimney",
+   "group": "engine",
+   "shape": "box",
+   "min": [
+    10.15,
+    22.4,
+    2.63
+   ],
+   "max": [
+    10.85,
+    23.1,
+    3.03
+   ],
+   "size": [
+    0.7,
+    0.7,
+    0.4
+   ],
+   "touches": [
+    "eng_boiler"
+   ],
+   "world": "mag",
+   "moves": true,
+   "kind": "solid"
+  },
+  {
+   "id": "eng_cab",
+   "group": "engine",
+   "shape": "box",
+   "min": [
+    9.17,
+    30.4,
+    0.7
+   ],
+   "max": [
+    11.83,
+    32.4,
+    2.83
+   ],
+   "size": [
+    2.66,
+    2.0,
+    2.13
+   ],
+   "touches": [
+    "eng_frame",
+    "eng_boiler"
+   ],
+   "world": "mag",
+   "moves": true,
+   "kind": "solid"
+  },
+  {
+   "id": "eng_tender",
+   "group": "engine",
+   "shape": "box",
+   "min": [
+    9.17,
+    32.4,
+    -0.47
+   ],
+   "max": [
+    11.83,
+    39.0,
+    2.33
+   ],
+   "size": [
+    2.66,
+    6.6,
+    2.8
+   ],
+   "touches": [
+    "eng_wheels",
+    "eng_cab"
+   ],
+   "world": "mag",
+   "moves": true,
+   "kind": "solid"
+  },
+  {
+   "id": "coach",
+   "group": "engine",
+   "shape": "box",
+   "min": [
+    9.15,
+    39.2,
+    -0.92
+   ],
+   "max": [
+    11.85,
+    58.5,
+    2.83
+   ],
+   "size": [
+    2.7,
+    19.3,
+    3.75
+   ],
+   "touches": [
+    "trackR0"
+   ],
+   "world": "mag",
+   "moves": true,
+   "kind": "solid"
+  },
+  {
+   "id": "totem_a",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    -7.75,
+    10.89,
+    0
+   ],
+   "max": [
+    -6.85,
+    11.11,
+    3.1
+   ],
+   "size": [
+    0.9,
+    0.22,
+    3.1
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "post"
+  },
+  {
+   "id": "totem_b",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    -7.75,
+    36.89,
+    0
+   ],
+   "max": [
+    -6.85,
+    37.11,
+    3.1
+   ],
+   "size": [
+    0.9,
+    0.22,
+    3.1
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "post"
+  },
+  {
+   "id": "totem_c",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    -2.35,
+    -26.11,
+    0
+   ],
+   "max": [
+    -1.45,
+    -25.89,
+    3.1
+   ],
+   "size": [
+    0.9,
+    0.22,
+    3.1
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "post"
+  },
+  {
+   "id": "bench_0",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    -1.4,
+    -25.0,
+    0
+   ],
+   "max": [
+    -0.7,
+    -23.0,
+    0.85
+   ],
+   "size": [
+    0.7,
+    2.0,
+    0.85
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "furniture"
+  },
+  {
+   "id": "bench_1",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    -1.4,
+    -13.0,
+    0
+   ],
+   "max": [
+    -0.7,
+    -11.0,
+    0.85
+   ],
+   "size": [
+    0.7,
+    2.0,
+    0.85
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "furniture"
+  },
+  {
+   "id": "bench_2",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    -1.4,
+    11.0,
+    0
+   ],
+   "max": [
+    -0.7,
+    13.0,
+    0.85
+   ],
+   "size": [
+    0.7,
+    2.0,
+    0.85
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "furniture"
+  },
+  {
+   "id": "bench_3",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    -1.4,
+    23.0,
+    0
+   ],
+   "max": [
+    -0.7,
+    25.0,
+    0.85
+   ],
+   "size": [
+    0.7,
+    2.0,
+    0.85
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "furniture"
+  },
+  {
+   "id": "bench_4",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    -1.4,
+    35.0,
+    0
+   ],
+   "max": [
+    -0.7,
+    37.0,
+    0.85
+   ],
+   "size": [
+    0.7,
+    2.0,
+    0.85
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "furniture"
+  },
+  {
+   "id": "bin_0",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    -1.2,
+    -19.8,
+    0
+   ],
+   "max": [
+    -0.8,
+    -19.4,
+    0.95
+   ],
+   "size": [
+    0.4,
+    0.4,
+    0.95
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "furniture"
+  },
+  {
+   "id": "bin_1",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    -1.2,
+    7.4,
+    0
+   ],
+   "max": [
+    -0.8,
+    7.8,
+    0.95
+   ],
+   "size": [
+    0.4,
+    0.4,
+    0.95
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "furniture"
+  },
+  {
+   "id": "bin_2",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    -1.2,
+    18.8,
+    0
+   ],
+   "max": [
+    -0.8,
+    19.2,
+    0.95
+   ],
+   "size": [
+    0.4,
+    0.4,
+    0.95
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "furniture"
+  },
+  {
+   "id": "bin_3",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    -1.2,
+    42.8,
+    0
+   ],
+   "max": [
+    -0.8,
+    43.2,
+    0.95
+   ],
+   "size": [
+    0.4,
+    0.4,
+    0.95
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "furniture"
+  },
+  {
+   "id": "post_ord_0",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    -8.27,
+    -32.07,
+    0
+   ],
+   "max": [
+    -8.13,
+    -31.93,
+    4.2
+   ],
+   "size": [
+    0.14,
+    0.14,
+    4.2
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "post"
+  },
+  {
+   "id": "post_ord_1",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    -8.27,
+    -20.07,
+    0
+   ],
+   "max": [
+    -8.13,
+    -19.93,
+    4.2
+   ],
+   "size": [
+    0.14,
+    0.14,
+    4.2
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "post"
+  },
+  {
+   "id": "post_ord_2",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    -4.97,
+    21.93,
+    0
+   ],
+   "max": [
+    -4.83,
+    22.07,
+    4.2
+   ],
+   "size": [
+    0.14,
+    0.14,
+    4.2
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "post"
+  },
+  {
+   "id": "post_ord_3",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    -4.97,
+    33.93,
+    0
+   ],
+   "max": [
+    -4.83,
+    34.07,
+    4.2
+   ],
+   "size": [
+    0.14,
+    0.14,
+    4.2
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "post"
+  },
+  {
+   "id": "post_ord_4",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    -4.97,
+    45.93,
+    0
+   ],
+   "max": [
+    -4.83,
+    46.07,
+    4.2
+   ],
+   "size": [
+    0.14,
+    0.14,
+    4.2
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "post"
+  },
+  {
+   "id": "lamp_post_0",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    7.75,
+    -39.25,
+    0
+   ],
+   "max": [
+    8.25,
+    -38.75,
+    4.0
+   ],
+   "size": [
+    0.5,
+    0.5,
+    4.0
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "lamp_post_1",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    7.75,
+    -27.25,
+    0
+   ],
+   "max": [
+    8.25,
+    -26.75,
+    4.0
+   ],
+   "size": [
+    0.5,
+    0.5,
+    4.0
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "lamp_post_2",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    7.75,
+    -15.25,
+    0
+   ],
+   "max": [
+    8.25,
+    -14.75,
+    4.0
+   ],
+   "size": [
+    0.5,
+    0.5,
+    4.0
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "lamp_post_3",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    7.75,
+    -3.25,
+    0
+   ],
+   "max": [
+    8.25,
+    -2.75,
+    4.0
+   ],
+   "size": [
+    0.5,
+    0.5,
+    4.0
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "lamp_post_4",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    7.75,
+    8.75,
+    0
+   ],
+   "max": [
+    8.25,
+    9.25,
+    4.0
+   ],
+   "size": [
+    0.5,
+    0.5,
+    4.0
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "lamp_post_5",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    7.75,
+    20.75,
+    0
+   ],
+   "max": [
+    8.25,
+    21.25,
+    4.0
+   ],
+   "size": [
+    0.5,
+    0.5,
+    4.0
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "lamp_post_6",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    7.75,
+    32.75,
+    0
+   ],
+   "max": [
+    8.25,
+    33.25,
+    4.0
+   ],
+   "size": [
+    0.5,
+    0.5,
+    4.0
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "lamp_post_7",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    7.75,
+    44.75,
+    0
+   ],
+   "max": [
+    8.25,
+    45.25,
+    4.0
+   ],
+   "size": [
+    0.5,
+    0.5,
+    4.0
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "lamp_post_8",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    7.75,
+    56.75,
+    0
+   ],
+   "max": [
+    8.25,
+    57.25,
+    4.0
+   ],
+   "size": [
+    0.5,
+    0.5,
+    4.0
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "trolley_0",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    1.2,
+    12.3,
+    0
+   ],
+   "max": [
+    2.6,
+    14.5,
+    1.7
+   ],
+   "size": [
+    1.4,
+    2.2,
+    1.7
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "furniture"
+  },
+  {
+   "id": "trolley_1",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    1.1,
+    24.3,
+    0
+   ],
+   "max": [
+    2.5,
+    26.5,
+    1.5
+   ],
+   "size": [
+    1.4,
+    2.2,
+    1.5
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "furniture"
+  },
+  {
+   "id": "trolley_2",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    6.2,
+    28.4,
+    0
+   ],
+   "max": [
+    7.6,
+    30.6,
+    1.6
+   ],
+   "size": [
+    1.4,
+    2.2,
+    1.6
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "furniture"
+  },
+  {
+   "id": "trolley_3",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    1.05,
+    -10.2,
+    0
+   ],
+   "max": [
+    2.35,
+    -8.2,
+    1.4
+   ],
+   "size": [
+    1.3,
+    2.0,
+    1.4
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "furniture"
+  },
+  {
+   "id": "trolley_4",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    6.2,
+    -22.6,
+    0
+   ],
+   "max": [
+    7.6,
+    -20.4,
+    1.6
+   ],
+   "size": [
+    1.4,
+    2.2,
+    1.6
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "furniture"
+  },
+  {
+   "id": "trolley_5",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    1.1,
+    38.9,
+    0
+   ],
+   "max": [
+    2.5,
+    41.1,
+    1.6
+   ],
+   "size": [
+    1.4,
+    2.2,
+    1.6
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "furniture"
+  },
+  {
+   "id": "trunks_0",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    6.55,
+    12.85,
+    0
+   ],
+   "max": [
+    7.45,
+    13.55,
+    0.9
+   ],
+   "size": [
+    0.9,
+    0.7,
+    0.9
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "furniture"
+  },
+  {
+   "id": "trunks_1",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    5.65,
+    19.0,
+    0
+   ],
+   "max": [
+    6.75,
+    19.8,
+    1.1
+   ],
+   "size": [
+    1.1,
+    0.8,
+    1.1
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "furniture"
+  },
+  {
+   "id": "trunks_2",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    0.85,
+    19.0,
+    0
+   ],
+   "max": [
+    1.75,
+    20.2,
+    1.0
+   ],
+   "size": [
+    0.9,
+    1.2,
+    1.0
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "furniture"
+  },
+  {
+   "id": "trunks_3",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    6.95,
+    -7.1,
+    0
+   ],
+   "max": [
+    7.85,
+    -6.1,
+    0.8
+   ],
+   "size": [
+    0.9,
+    1.0,
+    0.8
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "furniture"
+  },
+  {
+   "id": "trunks_4",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    0.8,
+    -21.1,
+    0
+   ],
+   "max": [
+    1.8,
+    -19.9,
+    1.0
+   ],
+   "size": [
+    1.0,
+    1.2,
+    1.0
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "furniture"
+  },
+  {
+   "id": "lampB_0",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    19.75,
+    -33.25,
+    0
+   ],
+   "max": [
+    20.25,
+    -32.75,
+    4.0
+   ],
+   "size": [
+    0.5,
+    0.5,
+    4.0
+   ],
+   "touches": [
+    "platBR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "postB_0",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    -20.07,
+    -33.07,
+    0
+   ],
+   "max": [
+    -19.93,
+    -32.93,
+    4.2
+   ],
+   "size": [
+    0.14,
+    0.14,
+    4.2
+   ],
+   "touches": [
+    "platBL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "post"
+  },
+  {
+   "id": "lampB_1",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    19.75,
+    -21.25,
+    0
+   ],
+   "max": [
+    20.25,
+    -20.75,
+    4.0
+   ],
+   "size": [
+    0.5,
+    0.5,
+    4.0
+   ],
+   "touches": [
+    "platBR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "postB_1",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    -20.07,
+    -21.07,
+    0
+   ],
+   "max": [
+    -19.93,
+    -20.93,
+    4.2
+   ],
+   "size": [
+    0.14,
+    0.14,
+    4.2
+   ],
+   "touches": [
+    "platBL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "post"
+  },
+  {
+   "id": "lampB_2",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    19.75,
+    -9.25,
+    0
+   ],
+   "max": [
+    20.25,
+    -8.75,
+    4.0
+   ],
+   "size": [
+    0.5,
+    0.5,
+    4.0
+   ],
+   "touches": [
+    "platBR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "postB_2",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    -20.07,
+    -9.07,
+    0
+   ],
+   "max": [
+    -19.93,
+    -8.93,
+    4.2
+   ],
+   "size": [
+    0.14,
+    0.14,
+    4.2
+   ],
+   "touches": [
+    "platBL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "post"
+  },
+  {
+   "id": "lampB_3",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    19.75,
+    2.75,
+    0
+   ],
+   "max": [
+    20.25,
+    3.25,
+    4.0
+   ],
+   "size": [
+    0.5,
+    0.5,
+    4.0
+   ],
+   "touches": [
+    "platBR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "postB_3",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    -20.07,
+    2.93,
+    0
+   ],
+   "max": [
+    -19.93,
+    3.07,
+    4.2
+   ],
+   "size": [
+    0.14,
+    0.14,
+    4.2
+   ],
+   "touches": [
+    "platBL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "post"
+  },
+  {
+   "id": "lampB_4",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    19.75,
+    14.75,
+    0
+   ],
+   "max": [
+    20.25,
+    15.25,
+    4.0
+   ],
+   "size": [
+    0.5,
+    0.5,
+    4.0
+   ],
+   "touches": [
+    "platBR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "postB_4",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    -20.07,
+    14.93,
+    0
+   ],
+   "max": [
+    -19.93,
+    15.07,
+    4.2
+   ],
+   "size": [
+    0.14,
+    0.14,
+    4.2
+   ],
+   "touches": [
+    "platBL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "post"
+  },
+  {
+   "id": "lampB_5",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    19.75,
+    26.75,
+    0
+   ],
+   "max": [
+    20.25,
+    27.25,
+    4.0
+   ],
+   "size": [
+    0.5,
+    0.5,
+    4.0
+   ],
+   "touches": [
+    "platBR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "postB_5",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    -20.07,
+    26.93,
+    0
+   ],
+   "max": [
+    -19.93,
+    27.07,
+    4.2
+   ],
+   "size": [
+    0.14,
+    0.14,
+    4.2
+   ],
+   "touches": [
+    "platBL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "post"
+  },
+  {
+   "id": "lampB_6",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    19.75,
+    38.75,
+    0
+   ],
+   "max": [
+    20.25,
+    39.25,
+    4.0
+   ],
+   "size": [
+    0.5,
+    0.5,
+    4.0
+   ],
+   "touches": [
+    "platBR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "postB_6",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    -20.07,
+    38.93,
+    0
+   ],
+   "max": [
+    -19.93,
+    39.07,
+    4.2
+   ],
+   "size": [
+    0.14,
+    0.14,
+    4.2
+   ],
+   "touches": [
+    "platBL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "post"
+  },
+  {
+   "id": "lampB_7",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    19.75,
+    50.75,
+    0
+   ],
+   "max": [
+    20.25,
+    51.25,
+    4.0
+   ],
+   "size": [
+    0.5,
+    0.5,
+    4.0
+   ],
+   "touches": [
+    "platBR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "postB_7",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    -20.07,
+    50.93,
+    0
+   ],
+   "max": [
+    -19.93,
+    51.07,
+    4.2
+   ],
+   "size": [
+    0.14,
+    0.14,
+    4.2
+   ],
+   "touches": [
+    "platBL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "post"
+  },
+  {
+   "id": "benchBo_0",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    -20.35,
+    -28.0,
+    0
+   ],
+   "max": [
+    -19.65,
+    -26.0,
+    0.85
+   ],
+   "size": [
+    0.7,
+    2.0,
+    0.85
+   ],
+   "touches": [
+    "platBL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "furniture"
+  },
+  {
+   "id": "trunksB_0",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    19.1,
+    -27.6,
+    0
+   ],
+   "max": [
+    20.1,
+    -26.4,
+    1.0
+   ],
+   "size": [
+    1.0,
+    1.2,
+    1.0
+   ],
+   "touches": [
+    "platBR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "furniture"
+  },
+  {
+   "id": "benchBo_1",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    -20.35,
+    -4.0,
+    0
+   ],
+   "max": [
+    -19.65,
+    -2.0,
+    0.85
+   ],
+   "size": [
+    0.7,
+    2.0,
+    0.85
+   ],
+   "touches": [
+    "platBL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "furniture"
+  },
+  {
+   "id": "trunksB_1",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    19.1,
+    -3.6,
+    0
+   ],
+   "max": [
+    20.1,
+    -2.4,
+    1.0
+   ],
+   "size": [
+    1.0,
+    1.2,
+    1.0
+   ],
+   "touches": [
+    "platBR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "furniture"
+  },
+  {
+   "id": "benchBo_2",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    -20.35,
+    20.0,
+    0
+   ],
+   "max": [
+    -19.65,
+    22.0,
+    0.85
+   ],
+   "size": [
+    0.7,
+    2.0,
+    0.85
+   ],
+   "touches": [
+    "platBL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "furniture"
+  },
+  {
+   "id": "trunksB_2",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    19.1,
+    20.4,
+    0
+   ],
+   "max": [
+    20.1,
+    21.6,
+    1.0
+   ],
+   "size": [
+    1.0,
+    1.2,
+    1.0
+   ],
+   "touches": [
+    "platBR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "furniture"
+  },
+  {
+   "id": "benchBo_3",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    -20.35,
+    44.0,
+    0
+   ],
+   "max": [
+    -19.65,
+    46.0,
+    0.85
+   ],
+   "size": [
+    0.7,
+    2.0,
+    0.85
+   ],
+   "touches": [
+    "platBL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "furniture"
+  },
+  {
+   "id": "trunksB_3",
+   "group": "props",
+   "shape": "box",
+   "min": [
+    19.1,
+    44.4,
+    0
+   ],
+   "max": [
+    20.1,
+    45.6,
+    1.0
+   ],
+   "size": [
+    1.0,
+    1.2,
+    1.0
+   ],
+   "touches": [
+    "platBR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "furniture"
+  },
+  {
+   "id": "hang_0_-30",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    7.55,
+    -30.45,
+    9.3
+   ],
+   "max": [
+    8.45,
+    -29.55,
+    9.9
+   ],
+   "size": [
+    0.9,
+    0.9,
+    0.6
+   ],
+   "touches": [],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "hang_1_-30",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    15.55,
+    -30.45,
+    9.3
+   ],
+   "max": [
+    16.45,
+    -29.55,
+    9.9
+   ],
+   "size": [
+    0.9,
+    0.9,
+    0.6
+   ],
+   "touches": [],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "hang_2_-30",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    23.55,
+    -30.45,
+    9.3
+   ],
+   "max": [
+    24.45,
+    -29.55,
+    9.9
+   ],
+   "size": [
+    0.9,
+    0.9,
+    0.6
+   ],
+   "touches": [],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "hang_0_-18",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    7.55,
+    -18.45,
+    9.3
+   ],
+   "max": [
+    8.45,
+    -17.55,
+    9.9
+   ],
+   "size": [
+    0.9,
+    0.9,
+    0.6
+   ],
+   "touches": [],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "hang_1_-18",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    15.55,
+    -18.45,
+    9.3
+   ],
+   "max": [
+    16.45,
+    -17.55,
+    9.9
+   ],
+   "size": [
+    0.9,
+    0.9,
+    0.6
+   ],
+   "touches": [],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "hang_2_-18",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    23.55,
+    -18.45,
+    9.3
+   ],
+   "max": [
+    24.45,
+    -17.55,
+    9.9
+   ],
+   "size": [
+    0.9,
+    0.9,
+    0.6
+   ],
+   "touches": [],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "hang_0_-6",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    7.55,
+    -6.45,
+    9.3
+   ],
+   "max": [
+    8.45,
+    -5.55,
+    9.9
+   ],
+   "size": [
+    0.9,
+    0.9,
+    0.6
+   ],
+   "touches": [],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "hang_1_-6",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    15.55,
+    -6.45,
+    9.3
+   ],
+   "max": [
+    16.45,
+    -5.55,
+    9.9
+   ],
+   "size": [
+    0.9,
+    0.9,
+    0.6
+   ],
+   "touches": [],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "hang_2_-6",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    23.55,
+    -6.45,
+    9.3
+   ],
+   "max": [
+    24.45,
+    -5.55,
+    9.9
+   ],
+   "size": [
+    0.9,
+    0.9,
+    0.6
+   ],
+   "touches": [],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "hang_0_6",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    7.55,
+    5.55,
+    9.3
+   ],
+   "max": [
+    8.45,
+    6.45,
+    9.9
+   ],
+   "size": [
+    0.9,
+    0.9,
+    0.6
+   ],
+   "touches": [],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "hang_1_6",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    15.55,
+    5.55,
+    9.3
+   ],
+   "max": [
+    16.45,
+    6.45,
+    9.9
+   ],
+   "size": [
+    0.9,
+    0.9,
+    0.6
+   ],
+   "touches": [],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "hang_2_6",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    23.55,
+    5.55,
+    9.3
+   ],
+   "max": [
+    24.45,
+    6.45,
+    9.9
+   ],
+   "size": [
+    0.9,
+    0.9,
+    0.6
+   ],
+   "touches": [],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "hang_0_18",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    7.55,
+    17.55,
+    9.3
+   ],
+   "max": [
+    8.45,
+    18.45,
+    9.9
+   ],
+   "size": [
+    0.9,
+    0.9,
+    0.6
+   ],
+   "touches": [],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "hang_1_18",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    15.55,
+    17.55,
+    9.3
+   ],
+   "max": [
+    16.45,
+    18.45,
+    9.9
+   ],
+   "size": [
+    0.9,
+    0.9,
+    0.6
+   ],
+   "touches": [],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "hang_2_18",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    23.55,
+    17.55,
+    9.3
+   ],
+   "max": [
+    24.45,
+    18.45,
+    9.9
+   ],
+   "size": [
+    0.9,
+    0.9,
+    0.6
+   ],
+   "touches": [],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "hang_0_30",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    7.55,
+    29.55,
+    9.3
+   ],
+   "max": [
+    8.45,
+    30.45,
+    9.9
+   ],
+   "size": [
+    0.9,
+    0.9,
+    0.6
+   ],
+   "touches": [],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "hang_1_30",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    15.55,
+    29.55,
+    9.3
+   ],
+   "max": [
+    16.45,
+    30.45,
+    9.9
+   ],
+   "size": [
+    0.9,
+    0.9,
+    0.6
+   ],
+   "touches": [],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "hang_2_30",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    23.55,
+    29.55,
+    9.3
+   ],
+   "max": [
+    24.45,
+    30.45,
+    9.9
+   ],
+   "size": [
+    0.9,
+    0.9,
+    0.6
+   ],
+   "touches": [],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "hang_0_42",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    7.55,
+    41.55,
+    9.3
+   ],
+   "max": [
+    8.45,
+    42.45,
+    9.9
+   ],
+   "size": [
+    0.9,
+    0.9,
+    0.6
+   ],
+   "touches": [],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "hang_1_42",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    15.55,
+    41.55,
+    9.3
+   ],
+   "max": [
+    16.45,
+    42.45,
+    9.9
+   ],
+   "size": [
+    0.9,
+    0.9,
+    0.6
+   ],
+   "touches": [],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "hang_2_42",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    23.55,
+    41.55,
+    9.3
+   ],
+   "max": [
+    24.45,
+    42.45,
+    9.9
+   ],
+   "size": [
+    0.9,
+    0.9,
+    0.6
+   ],
+   "touches": [],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "hang_0_54",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    7.55,
+    53.55,
+    9.3
+   ],
+   "max": [
+    8.45,
+    54.45,
+    9.9
+   ],
+   "size": [
+    0.9,
+    0.9,
+    0.6
+   ],
+   "touches": [],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "hang_1_54",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    15.55,
+    53.55,
+    9.3
+   ],
+   "max": [
+    16.45,
+    54.45,
+    9.9
+   ],
+   "size": [
+    0.9,
+    0.9,
+    0.6
+   ],
+   "touches": [],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "hang_2_54",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    23.55,
+    53.55,
+    9.3
+   ],
+   "max": [
+    24.45,
+    54.45,
+    9.9
+   ],
+   "size": [
+    0.9,
+    0.9,
+    0.6
+   ],
+   "touches": [],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "globeL_-36",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    -1.35,
+    -36.25,
+    3.15
+   ],
+   "max": [
+    -0.6,
+    -35.75,
+    3.95
+   ],
+   "size": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "touches": [
+    "wallC_pier_-36"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "globeR_-36",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    0.6,
+    -36.25,
+    3.15
+   ],
+   "max": [
+    1.35,
+    -35.75,
+    3.95
+   ],
+   "size": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "touches": [
+    "wallC_pier_-36"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "globeL_-30",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    -1.35,
+    -30.25,
+    3.15
+   ],
+   "max": [
+    -0.6,
+    -29.75,
+    3.95
+   ],
+   "size": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "touches": [
+    "wallC_pier_-30"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "globeR_-30",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    0.6,
+    -30.25,
+    3.15
+   ],
+   "max": [
+    1.35,
+    -29.75,
+    3.95
+   ],
+   "size": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "touches": [
+    "wallC_pier_-30"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "globeL_-24",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    -1.35,
+    -24.25,
+    3.15
+   ],
+   "max": [
+    -0.6,
+    -23.75,
+    3.95
+   ],
+   "size": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "touches": [
+    "wallC_pier_-24"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "globeR_-24",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    0.6,
+    -24.25,
+    3.15
+   ],
+   "max": [
+    1.35,
+    -23.75,
+    3.95
+   ],
+   "size": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "touches": [
+    "wallC_pier_-24"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "globeL_-18",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    -1.35,
+    -18.25,
+    3.15
+   ],
+   "max": [
+    -0.6,
+    -17.75,
+    3.95
+   ],
+   "size": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "touches": [
+    "wallC_pier_-18"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "globeR_-18",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    0.6,
+    -18.25,
+    3.15
+   ],
+   "max": [
+    1.35,
+    -17.75,
+    3.95
+   ],
+   "size": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "touches": [
+    "wallC_pier_-18"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "globeL_-12",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    -1.35,
+    -12.25,
+    3.15
+   ],
+   "max": [
+    -0.6,
+    -11.75,
+    3.95
+   ],
+   "size": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "touches": [
+    "wallC_pier_-12"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "globeR_-12",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    0.6,
+    -12.25,
+    3.15
+   ],
+   "max": [
+    1.35,
+    -11.75,
+    3.95
+   ],
+   "size": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "touches": [
+    "wallC_pier_-12"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "globeL_-6",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    -1.35,
+    -6.25,
+    3.15
+   ],
+   "max": [
+    -0.6,
+    -5.75,
+    3.95
+   ],
+   "size": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "touches": [
+    "wallC_pier_-6"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "globeR_-6",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    0.6,
+    -6.25,
+    3.15
+   ],
+   "max": [
+    1.35,
+    -5.75,
+    3.95
+   ],
+   "size": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "touches": [
+    "wallC_pier_-6"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "globeL_6",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    -1.35,
+    5.75,
+    3.15
+   ],
+   "max": [
+    -0.6,
+    6.25,
+    3.95
+   ],
+   "size": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "touches": [
+    "wallC_pier_6"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "globeR_6",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    0.6,
+    5.75,
+    3.15
+   ],
+   "max": [
+    1.35,
+    6.25,
+    3.95
+   ],
+   "size": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "touches": [
+    "wallC_pier_6"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "globeL_12",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    -1.35,
+    11.75,
+    3.15
+   ],
+   "max": [
+    -0.6,
+    12.25,
+    3.95
+   ],
+   "size": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "touches": [
+    "wallC_pier_12"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "globeR_12",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    0.6,
+    11.75,
+    3.15
+   ],
+   "max": [
+    1.35,
+    12.25,
+    3.95
+   ],
+   "size": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "touches": [
+    "wallC_pier_12"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "globeL_18",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    -1.35,
+    17.75,
+    3.15
+   ],
+   "max": [
+    -0.6,
+    18.25,
+    3.95
+   ],
+   "size": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "touches": [
+    "wallC_pier_18"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "globeR_18",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    0.6,
+    17.75,
+    3.15
+   ],
+   "max": [
+    1.35,
+    18.25,
+    3.95
+   ],
+   "size": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "touches": [
+    "wallC_pier_18"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "globeL_24",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    -1.35,
+    23.75,
+    3.15
+   ],
+   "max": [
+    -0.6,
+    24.25,
+    3.95
+   ],
+   "size": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "touches": [
+    "wallC_pier_24"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "globeR_24",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    0.6,
+    23.75,
+    3.15
+   ],
+   "max": [
+    1.35,
+    24.25,
+    3.95
+   ],
+   "size": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "touches": [
+    "wallC_pier_24"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "globeL_30",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    -1.35,
+    29.75,
+    3.15
+   ],
+   "max": [
+    -0.6,
+    30.25,
+    3.95
+   ],
+   "size": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "touches": [
+    "wallC_pier_30"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "globeR_30",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    0.6,
+    29.75,
+    3.15
+   ],
+   "max": [
+    1.35,
+    30.25,
+    3.95
+   ],
+   "size": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "touches": [
+    "wallC_pier_30"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "globeL_36",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    -1.35,
+    35.75,
+    3.15
+   ],
+   "max": [
+    -0.6,
+    36.25,
+    3.95
+   ],
+   "size": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "touches": [
+    "wallC_pier_36"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "globeR_36",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    0.6,
+    35.75,
+    3.15
+   ],
+   "max": [
+    1.35,
+    36.25,
+    3.95
+   ],
+   "size": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "touches": [
+    "wallC_pier_36"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "globeL_42",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    -1.35,
+    41.75,
+    3.15
+   ],
+   "max": [
+    -0.6,
+    42.25,
+    3.95
+   ],
+   "size": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "touches": [
+    "wallC_pier_42"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "globeR_42",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    0.6,
+    41.75,
+    3.15
+   ],
+   "max": [
+    1.35,
+    42.25,
+    3.95
+   ],
+   "size": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "touches": [
+    "wallC_pier_42"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "globeL_48",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    -1.35,
+    47.75,
+    3.15
+   ],
+   "max": [
+    -0.6,
+    48.25,
+    3.95
+   ],
+   "size": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "touches": [
+    "wallC_pier_48"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "globeR_48",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    0.6,
+    47.75,
+    3.15
+   ],
+   "max": [
+    1.35,
+    48.25,
+    3.95
+   ],
+   "size": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "touches": [
+    "wallC_pier_48"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "globeL_54",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    -1.35,
+    53.75,
+    3.15
+   ],
+   "max": [
+    -0.6,
+    54.25,
+    3.95
+   ],
+   "size": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "touches": [
+    "wallC_pier_54"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "globeR_54",
+   "group": "lamps",
+   "shape": "box",
+   "min": [
+    0.6,
+    53.75,
+    3.15
+   ],
+   "max": [
+    1.35,
+    54.25,
+    3.95
+   ],
+   "size": [
+    0.75,
+    0.5,
+    0.8
+   ],
+   "touches": [
+    "wallC_pier_54"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "lamp"
+  },
+  {
+   "id": "sign_934",
+   "group": "sign",
+   "shape": "box",
+   "min": [
+    4.2,
+    17.94,
+    4.5
+   ],
+   "max": [
+    7.4,
+    18.06,
+    6.5
+   ],
+   "size": [
+    3.2,
+    0.12,
+    2.0
+   ],
+   "touches": [
+    "sign_rods"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "sign"
+  },
+  {
+   "id": "sign_rods",
+   "group": "sign",
+   "shape": "box",
+   "min": [
+    4.6,
+    17.97,
+    6.5
+   ],
+   "max": [
+    7.0,
+    18.03,
+    16.4
+   ],
+   "size": [
+    2.4,
+    0.06,
+    9.9
+   ],
+   "touches": [
+    "sign_934"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "wire"
+  },
+  {
+   "id": "fig_ord_0",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    -8.53,
+    -7.73,
+    0
+   ],
+   "max": [
+    -7.87,
+    -7.07,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_ord_1",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    -7.83,
+    -6.23,
+    0
+   ],
+   "max": [
+    -7.17,
+    -5.57,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_ord_2",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    -8.23,
+    -1.93,
+    0
+   ],
+   "max": [
+    -7.57,
+    -1.27,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_ord_3",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    -7.73,
+    -0.13,
+    0
+   ],
+   "max": [
+    -7.07,
+    0.53,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_ord_4",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    -2.03,
+    8.57,
+    0
+   ],
+   "max": [
+    -1.37,
+    9.23,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_ord_5",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    -2.93,
+    9.37,
+    0
+   ],
+   "max": [
+    -2.27,
+    10.03,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_ord_6",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    -6.83,
+    4.87,
+    0
+   ],
+   "max": [
+    -6.17,
+    5.53,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_ord_7",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    -4.63,
+    12.27,
+    0
+   ],
+   "max": [
+    -3.97,
+    12.93,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_ord_8",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    -8.03,
+    15.07,
+    0
+   ],
+   "max": [
+    -7.37,
+    15.73,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_ord_9",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    -2.63,
+    16.07,
+    0
+   ],
+   "max": [
+    -1.97,
+    16.73,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_ord_10",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    -6.33,
+    17.97,
+    0
+   ],
+   "max": [
+    -5.67,
+    18.63,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_ord_11",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    -3.73,
+    21.37,
+    0
+   ],
+   "max": [
+    -3.07,
+    22.03,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_ord_12",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    -7.73,
+    23.67,
+    0
+   ],
+   "max": [
+    -7.07,
+    24.33,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_ord_13",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    -2.23,
+    27.87,
+    0
+   ],
+   "max": [
+    -1.57,
+    28.53,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_ord_14",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    -5.73,
+    29.17,
+    0
+   ],
+   "max": [
+    -5.07,
+    29.83,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_ord_15",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    -7.93,
+    32.47,
+    0
+   ],
+   "max": [
+    -7.27,
+    33.13,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_ord_16",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    -3.93,
+    37.87,
+    0
+   ],
+   "max": [
+    -3.27,
+    38.53,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_ord_17",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    -6.53,
+    41.67,
+    0
+   ],
+   "max": [
+    -5.87,
+    42.33,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_ord_18",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    -2.53,
+    47.97,
+    0
+   ],
+   "max": [
+    -1.87,
+    48.63,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_ord_19",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    -7.33,
+    50.17,
+    0
+   ],
+   "max": [
+    -6.67,
+    50.83,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_ord_20",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    -2.33,
+    -16.73,
+    0
+   ],
+   "max": [
+    -1.67,
+    -16.07,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_ord_21",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    -1.83,
+    -29.73,
+    0
+   ],
+   "max": [
+    -1.17,
+    -29.07,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_ord_22",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    -3.33,
+    -33.33,
+    0
+   ],
+   "max": [
+    -2.67,
+    -32.67,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_ord_23",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    -2.53,
+    -34.13,
+    0
+   ],
+   "max": [
+    -1.87,
+    -33.47,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_ord_24",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    -21.93,
+    -20.33,
+    0
+   ],
+   "max": [
+    -21.27,
+    -19.67,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platBL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_ord_25",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    -18.33,
+    7.67,
+    0
+   ],
+   "max": [
+    -17.67,
+    8.33,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platBL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_ord_26",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    -21.53,
+    29.67,
+    0
+   ],
+   "max": [
+    -20.87,
+    30.33,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platBL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_ord_27",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    -18.13,
+    30.87,
+    0
+   ],
+   "max": [
+    -17.47,
+    31.53,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platBL"
+   ],
+   "world": "ord",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_mag_0",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    7.97,
+    7.27,
+    0
+   ],
+   "max": [
+    8.63,
+    7.93,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_mag_1",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    4.67,
+    14.27,
+    0
+   ],
+   "max": [
+    5.33,
+    14.93,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_mag_2",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    1.07,
+    8.87,
+    0
+   ],
+   "max": [
+    1.73,
+    9.53,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_mag_3",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    1.97,
+    16.57,
+    0
+   ],
+   "max": [
+    2.63,
+    17.23,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_mag_4",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    2.87,
+    21.27,
+    0
+   ],
+   "max": [
+    3.53,
+    21.93,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_mag_5",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    1.07,
+    15.67,
+    0
+   ],
+   "max": [
+    1.73,
+    16.33,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_mag_6",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    4.67,
+    23.87,
+    0
+   ],
+   "max": [
+    5.33,
+    24.53,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_mag_7",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    7.57,
+    25.07,
+    0
+   ],
+   "max": [
+    8.23,
+    25.73,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_mag_8",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    3.67,
+    29.87,
+    0
+   ],
+   "max": [
+    4.33,
+    30.53,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_mag_9",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    2.07,
+    33.27,
+    0
+   ],
+   "max": [
+    2.73,
+    33.93,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_mag_10",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    7.37,
+    35.17,
+    0
+   ],
+   "max": [
+    8.03,
+    35.83,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_mag_11",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    5.27,
+    37.87,
+    0
+   ],
+   "max": [
+    5.93,
+    38.53,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_mag_12",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    2.97,
+    44.67,
+    0
+   ],
+   "max": [
+    3.63,
+    45.33,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_mag_13",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    7.17,
+    47.67,
+    0
+   ],
+   "max": [
+    7.83,
+    48.33,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_mag_14",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    7.77,
+    2.07,
+    0
+   ],
+   "max": [
+    8.43,
+    2.73,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_mag_15",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    7.07,
+    1.07,
+    0
+   ],
+   "max": [
+    7.73,
+    1.73,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_mag_16",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    7.47,
+    -11.83,
+    0
+   ],
+   "max": [
+    8.13,
+    -11.17,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_mag_17",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    0.97,
+    -14.53,
+    0
+   ],
+   "max": [
+    1.63,
+    -13.87,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_mag_18",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    6.97,
+    -17.33,
+    0
+   ],
+   "max": [
+    7.63,
+    -16.67,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_mag_19",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    1.17,
+    -26.73,
+    0
+   ],
+   "max": [
+    1.83,
+    -26.07,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_mag_20",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    6.37,
+    -31.33,
+    0
+   ],
+   "max": [
+    7.03,
+    -30.67,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_mag_21",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    7.27,
+    -32.13,
+    0
+   ],
+   "max": [
+    7.93,
+    -31.47,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platAR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_mag_22",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    17.67,
+    -14.33,
+    0
+   ],
+   "max": [
+    18.33,
+    -13.67,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platBR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_mag_23",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    21.37,
+    8.67,
+    0
+   ],
+   "max": [
+    22.03,
+    9.33,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platBR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_mag_24",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    17.87,
+    32.67,
+    0
+   ],
+   "max": [
+    18.53,
+    33.33,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platBR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "figure"
+  },
+  {
+   "id": "fig_mag_25",
+   "group": "figures",
+   "shape": "box",
+   "min": [
+    21.67,
+    -27.33,
+    0
+   ],
+   "max": [
+    22.33,
+    -26.67,
+    1.78
+   ],
+   "size": [
+    0.66,
+    0.66,
+    1.78
+   ],
+   "touches": [
+    "platBR"
+   ],
+   "world": "mag",
+   "moves": false,
+   "kind": "figure"
+  }
+ ]
+}
