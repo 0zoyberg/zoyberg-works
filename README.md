@@ -30,3 +30,4 @@ Heavy files (final `.mp4` and `.blend`) are attached to the [Releases](../../rel
 | `fridge-307` | A cat steals ham from a fridge at 3:07 am: 10.75 s film, Blender Python only, Claude Opus 5.6. All prompts and the critic's rounds are in the folder |
 | `bridge-guard` | Four AIs on an emergency call watch the real 1940 Tacoma Narrows Bridge film. Scripted reactions, 48 s, Python + ffmpeg, no 3D. Prompt and code are in the folder |
 | `montazh-kit` | Editing and sound scripts shared by all works |
+| `coventry-hud` | Coventry Cathedral ruins, bombed in 1940: stained glass, oak doors and a 2,343-slate roof added inside a real 27 s video. Python and Blender only, no video model, Claude Opus 5.6. The doors and roof are a concept. The reusable prompt is `2026-12-29-coventry-hud-prompt.md` |
