@@ -27,7 +27,7 @@ You have one video of a ruined building: src/clip.mp4. Rebuild what is missing i
 ## Run
 
 1. Put the clip in `src/` (Pexels video 30083088, scaled to 2560x1440).
-2. `python sfm.py`, then `python align.py`: camera.
+2. Save every 4th frame: `mkdir -p sfm/img out/bl && ffmpeg -i src/coventry-1440.mp4 -vf "select='not(mod(n,4))',scale=1600:900" -fps_mode vfr -start_number 0 -q:v 2 sfm/img/%04d.jpg`. Then `python sfm.py` and `python align.py`: camera. Needs `pycolmap`, `opencv-python`, `scipy`, `pillow`.
 3. `blender -b -P build_bl.py -- 76 585 1 out/bl`: doors and roof.
 4. `python film.py seg 0 820 out/film.mp4`: glass, masks, labels. `END=PASSED` sets the last word.
 5. `python sound.py`, then join sound and picture with ffmpeg.
