@@ -32,3 +32,4 @@ Heavy files (final `.mp4` and `.blend`) are attached to the [Releases](../../rel
 | `montazh-kit` | Editing and sound scripts shared by all works |
 | `coventry-hud` | Coventry Cathedral ruins, bombed in 1940: stained glass, oak doors and a 2,343-slate roof added inside a real 27 s video. Python and Blender only, no video model, Claude Opus 5.6. The doors and roof are a concept. The reusable prompt is `2026-12-29-coventry-hud-prompt.md` |
 | `demolition-2026` | Four towers shaped like 2026, only the 6 is demolished and a 7 is left: 15 s New Year film, Blender Python only, Claude Opus 5.6. Prompt, grey test, code and sound are in the folder |
+| `lighthouse-wave` | A lighthouse and a 60 m wave, 11 s split screen: the same prompt in Claude chat and in Claude Code, both Claude Opus 5.6. Blender Python only, one run each. Prompt and both scripts are in the folder |
